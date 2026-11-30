@@ -41,6 +41,7 @@ jobs:
         continue-on-error: true   # se Instagram nol rispuint, il sît al ven publicât istès
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: "17841461935175506"   # @retfurlane
           IG_ESCLUDI: "#nosit"      # peraulis che a escludin un post / parole che escludono un post
           IG_MAX_POST: "24"
         run: python inzorne_instagram.py
@@ -65,8 +66,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
           NEW=$(python inzorne_instagram.py --rinnove-token)
-          echo "::add-mask::$NEW"
-          test -n "$NEW" && gh secret set IG_TOKEN --body "$NEW" --repo "$GITHUB_REPOSITORY"
+          if [ -n "$NEW" ]; then
+            echo "::add-mask::$NEW"
+            gh secret set IG_TOKEN --body "$NEW" --repo "$GITHUB_REPOSITORY"
+          fi
 
       - uses: actions/configure-pages@v5
 
