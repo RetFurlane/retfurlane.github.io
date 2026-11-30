@@ -49,7 +49,7 @@ jobs:
         run: |
           git config user.name "Rêt Furlane bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add novitats.json assets/ig
+          git add --all novitats.json assets
           if git diff --cached --quiet; then
             echo "Nissune novitât."
           else
