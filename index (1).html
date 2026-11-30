@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="fur" data-lang="fur">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rêt Furlane</title>
+<meta name="description" content="Rêt Furlane APS: la rêt des associazions furlanis par la lenghe e la comunitât furlane.">
+<link rel="icon" href="logo-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caladea:wght@700&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE institutional and warm: the public face of an association, same voice as its own decks
+   IDEA the Rêt's presentation "Il furlan vuê": navy title slides, white content slides, pale blue cards, gold accents
+   PICTURE the logo at the centre of a living network of sport, culture, music and Pro Loco clusters, on navy
+   COLOUR navy #1E3F86 dominant, white and pale blue #EEF2FA support, gold #E3A72F accent, cream #F6E3B4 callouts
+   TYPE Cambria (Caladea) 700 for titles + Calibri (Carlito) for text, as in the deck
+   LAYOUT navy hero: title across the top, network wide beneath with a cream callout beside; phone: title, network, callout */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10162a);--ink:light-dark(#1a2238,#e8edf9);--head:light-dark(#1e3f86,#b3c7f2);--soft:light-dark(#5b6475,#a3acbf);--card:light-dark(#eef2fa,#19223f);--line:light-dark(#d5dcea,#2a3558);--blu:#1e3f86;--blu2:#2e6bc6;--oro:#e3a72f;--crem:#f6e3b4;--dk:#1a2238;--lt:#ffffff}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Calibri,Carlito,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+html[data-lang=fur] .it,html[data-lang=it] .fur{display:none}
+a{color:inherit}
+img{max-width:100%}
+h1,h2,h3{font-family:Cambria,Caladea,Georgia,serif;font-weight:700;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,5.6vw,68px);max-width:16ch;margin-bottom:clamp(20px,3vw,34px);color:#fff}
+h2{font-size:clamp(32px,3.8vw,46px);margin-bottom:16px;color:var(--head)}
+h3{font-size:23px;margin-bottom:8px;color:var(--head)}
+p{margin:0 0 12px;max-width:66ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.bar{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding-block:8px}
+.brand{display:flex;align-items:center;gap:10px;font:700 23px/1 Cambria,Caladea,Georgia,serif;color:var(--head);text-decoration:none;margin-right:auto}
+.brand img{width:44px;height:44px;flex:none}
+nav{display:flex;gap:2px 20px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:700;padding:10px 0}
+nav a:hover{color:var(--blu2);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.lang{display:flex;border:2px solid var(--head);border-radius:999px;overflow:hidden;flex:none}
+.lang button{font:700 15px Calibri,Carlito,sans-serif;border:0;background:transparent;color:var(--head);padding:0 14px;min-height:40px;min-width:48px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--head);color:var(--bg)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+.hero{background:var(--blu);color:#fff}
+.sub{color:var(--oro);font-size:clamp(19px,1.8vw,23px);font-weight:700;margin:-14px 0 clamp(20px,3vw,32px)}
+.herogrid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(16px,2.4vw,28px)}
+.fig{position:relative;min-height:420px;background:#183574;border-radius:10px;overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+#net .l{stroke:#fff;stroke-width:1.2;opacity:.38}
+#net .x{stroke:#fff;stroke-width:1.2;stroke-dasharray:3 5;opacity:.35}
+#net .h{stroke:#fff;stroke-width:2.5;opacity:.85}
+#net .f{stroke:var(--oro);stroke-width:3;stroke-dasharray:6 26;animation:flow 2.4s linear infinite}
+#net .lab{font:700 19px Cambria,Caladea,Georgia,serif;fill:#fff;paint-order:stroke;stroke:#183574;stroke-width:6px;stroke-linejoin:round}
+@keyframes flow{to{stroke-dashoffset:-64}}
+@media(prefers-reduced-motion:reduce){#net .f{animation:none}}
+.panel{background:var(--crem);color:var(--dk);padding:clamp(22px,3vw,34px);border-radius:10px;display:flex;flex-direction:column;gap:20px}
+.panel p{font-size:20px;line-height:1.45;margin:0}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--oro);color:var(--dk);border:2px solid var(--oro);cursor:pointer;font-size:17px;font-family:inherit}
+.btn.blu{background:var(--blu);border-color:var(--blu);color:#fff}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn:hover{filter:brightness(1.07)}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.lead{font-size:20px}
+.boxes{display:grid;gap:12px}
+.box{background:var(--card);border-radius:10px;padding:18px 22px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.ico{width:44px;height:44px;border-radius:50%;background:var(--blu);display:grid;place-items:center}
+.ico svg{width:22px;height:22px}
+.box strong{display:block;font:700 22px/1.15 Cambria,Caladea,Georgia,serif;color:var(--head);margin-bottom:3px}
+.box div>span{display:block}
+.pale{background:var(--card)}
+.props{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:10px}
+.prop{background:var(--bg);border-radius:10px;padding:clamp(20px,2.6vw,30px)}
+.status{display:inline-block;background:var(--crem);color:var(--dk);font-weight:700;font-size:15px;padding:3px 12px;border-radius:999px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:14px 0 0}
+.chips li{border:2px solid var(--line);border-radius:999px;padding:3px 12px;font-weight:700;font-size:15px}
+.newshead{display:flex;justify-content:space-between;align-items:baseline;gap:8px 20px;flex-wrap:wrap}
+.igl{font-weight:700;color:var(--head)}
+.news{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.card{background:var(--card);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{aspect-ratio:1/1;background:var(--blu);display:grid;place-items:center;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .mark{width:38%;height:auto;opacity:.95}
+.body{padding:16px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:15px;color:var(--soft);font-weight:700}
+.tag{background:var(--bg);color:var(--head);border-radius:999px;padding:1px 10px}
+.body h3{font-size:22px;margin:0}
+.body p{margin:0;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.body a.more{margin-top:auto;padding-top:6px;font-weight:700;color:var(--blu2)}
+.more-wrap{margin-top:22px}
+.empty{padding:22px;background:var(--card);border-radius:10px}
+.navy{background:var(--blu);color:#fff}
+.navy h2{color:#fff}
+.navy .chips li{border-color:var(--oro);color:var(--oro)}
+.steps{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:center;background:#183574;border-radius:10px;padding:14px 18px;font-size:18px}
+.steps svg{width:44px;height:44px}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:18px}
+.mail a{font-weight:700;font-size:19px;overflow-wrap:anywhere}
+.copy{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;font:700 15px Calibri,Carlito,sans-serif;cursor:pointer}
+.ok{color:var(--oro);font-weight:700}
+footer{background:var(--dk);color:#e8edf9}
+footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+footer strong{display:block;font:700 20px/1.2 Cambria,Caladea,Georgia,serif;margin-bottom:4px;color:#fff}
+.fbrand{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center}
+.fbrand img{width:64px;height:64px}
+footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-size:14px;color:#a3acbf}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start;margin-top:8px}
+.mapwrap{position:relative;background:var(--card);border-radius:10px;padding:clamp(8px,1.5vw,16px)}
+#mape{display:block;width:100%;height:auto}
+#mape path{fill:var(--bg);stroke:var(--line);stroke-width:.8;cursor:pointer;transition:fill .15s}
+#mape path.a1{fill:#f3d58f}
+#mape path.a2{fill:#e3a72f}
+#mape path.a4{fill:#b9821a}
+#mape path:hover{stroke:var(--blu);stroke-width:2}
+#mape path.sel{fill:var(--blu);stroke:var(--blu)}
+#mape path.hit{stroke:var(--blu2);stroke-width:2.4}
+.tip{position:absolute;pointer-events:none;background:var(--dk);color:#fff;font-size:15px;font-weight:700;padding:5px 10px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-130%);opacity:0;transition:opacity .1s}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;margin:10px 4px 2px;padding:0;font-size:15px;color:var(--soft);font-weight:700}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid var(--line)}
+.side{display:flex;flex-direction:column;gap:14px}
+.stat{font:700 clamp(26px,3vw,34px)/1.1 Cambria,Caladea,Georgia,serif;color:var(--head)}
+.stat small{display:block;font:400 16px Calibri,Carlito,sans-serif;color:var(--soft);margin-top:4px}
+.search label{display:block;font-weight:700;margin-bottom:6px}
+.search input{width:100%;min-height:46px;font:17px Calibri,Carlito,sans-serif;padding:0 14px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.search input:focus{outline:3px solid var(--oro);outline-offset:1px;border-color:var(--blu)}
+.pan{background:var(--card);border-radius:10px;padding:18px 20px}
+.pan h3{margin-bottom:6px}
+.pan .prov{color:var(--soft);font-weight:700;font-size:15px;margin-bottom:10px}
+.alist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.alist li{background:var(--bg);border-radius:8px;padding:10px 14px}
+.alist strong{display:block}
+.alist span{font-size:15px;color:var(--soft)}
+.clist{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.clist button{font:700 15px Calibri,Carlito,sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.clist button:hover{border-color:var(--blu)}
+.clist b{color:var(--head);margin-left:4px}
+.back{align-self:flex-start;font:700 15px Calibri,Carlito,sans-serif;background:none;border:0;color:var(--blu2);cursor:pointer;padding:6px 0;min-height:40px}
+.mapnote{font-size:14px;color:var(--soft)}
+@media(max-width:860px){.mapgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.news{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.herogrid,.two,.props{grid-template-columns:minmax(0,1fr)}.fig{min-height:330px}}
+@media(max-width:760px){nav{order:3;flex-basis:100%}.lang{order:2}}
+@media(max-width:600px){.news{grid-template-columns:minmax(0,1fr)}footer .cols{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="logo-64.png" alt="" width="44" height="44">Rêt Furlane</a>
+    <nav aria-label="Menu">
+      <a href="#cui"><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span></a>
+      <a href="#propuestis"><span class="fur">Propuestis</span><span class="it">Proposte</span></a>
+      <a href="#mape-sez"><span class="fur">Mape</span><span class="it">Mappa</span></a>
+      <a href="#novitats"><span class="fur">Novitâts</span><span class="it">Novità</span></a>
+      <a href="#aderis"><span class="fur">Aderìs</span><span class="it">Aderisci</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Lenghe / Lingua">
+      <button type="button" id="l-fur" data-l="fur" aria-pressed="true">FUR</button>
+      <button type="button" id="l-it" data-l="it" aria-pressed="false">IT</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="band hero">
+    <div class="wrap">
+      <h1><span class="fur">La rêt des associazions furlanis</span><span class="it">La rete delle associazioni friulane</span></h1>
+      <p class="sub"><span class="fur">Lenghe, dirits e rapresentance pe comunitât furlane</span><span class="it">Lingua, diritti e rappresentanza per la comunità friulana</span></p>
+      <div class="herogrid">
+        <div class="fig"><svg id="net" role="img" aria-label="Rêt Furlane"></svg></div>
+        <div class="panel">
+          <p class="fur">Une associazion di promozion sociâl che e met in rêt associazions sportivis, culturâls, musicâls e Pro Loco, par dâ plui fuarce e plui vôs ae comunitât linguistiche furlane.</p>
+          <p class="it">Un'associazione di promozione sociale che mette in rete associazioni sportive, culturali, musicali e Pro Loco, per dare più forza e più voce alla comunità linguistica friulana.</p>
+          <div class="ctas">
+            <a class="btn blu" href="#aderis"><span class="fur">Aderìs ae Rêt</span><span class="it">Aderisci alla Rete</span></a>
+            <a class="btn ghost" href="#propuestis"><span class="fur">Lis propuestis</span><span class="it">Le proposte</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="cui">
+    <div class="wrap two">
+      <div>
+        <h2><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span></h2>
+        <p class="lead fur">La Rêt Furlane e je nassude dentri di ASF – Associazion Sportive Furlane, tant che Rêt Civiche Sportive Furlane. Vuê e je une associazion di promozion sociâl vierte a dutis lis realtâts associativis dal Friûl: sport, culture, musiche e Pro Loco.</p>
+        <p class="lead it">La Rêt Furlane nasce all'interno di ASF – Associazion Sportive Furlane, come Rêt Civiche Sportive Furlane. Oggi è un'associazione di promozione sociale aperta a tutte le realtà associative del Friuli: sport, cultura, musica e Pro Loco.</p>
+        <p class="fur">La comunitât furlane e je la minorance linguistiche plui grande tra Trentin-Sudtirol, Val d'Aoste e Friûl-Vignesie Julie, ma no à une rêt di rapresentance come chês dai sudtirolês, dai valdostans o dai slovens. La Rêt e nas par jemplâ chest vueit e par fevelâ cun dutis lis fuarcis politichis, cence jessi un partît.</p>
+        <p class="it">La comunità friulana è la minoranza linguistica più grande tra Trentino-Alto Adige, Valle d'Aosta e Friuli-Venezia Giulia, ma non ha una rete di rappresentanza come quelle di sudtirolesi, valdostani o sloveni. La Rete nasce per colmare questo vuoto e per dialogare con tutte le forze politiche, senza essere un partito.</p>
+      </div>
+      <div class="boxes">
+        <div class="box"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="12" r="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="12" r="5" fill="none" stroke="#e3a72f" stroke-width="2"/></svg></span><div><strong><span class="fur">Partners, no socis</span><span class="it">Partner, non soci</span></strong><span class="fur">Lis associazions a aderissin come partners e a restin indipendentis.</span><span class="it">Le associazioni aderiscono come partner e restano indipendenti.</span></div></div>
+        <div class="box"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#e3a72f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong><span class="fur">Di bant e cence impegn</span><span class="it">Gratis e senza impegno</span></strong><span class="fur">L'acuardi di partenariât nol coste nuie e nol oblee a nuie.</span><span class="it">L'accordo di partenariato non costa nulla e non obbliga a nulla.</span></div></div>
+        <div class="box"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h3l6-4v14l-6-4H4z" fill="#fff"/><path d="M16 9c1.3 1.6 1.3 4.4 0 6M18.5 6.5c2.6 3 2.6 8 0 11" fill="none" stroke="#e3a72f" stroke-width="2" stroke-linecap="round"/></svg></span><div><strong><span class="fur">Une vôs sole</span><span class="it">Una voce sola</span></strong><span class="fur">Une rêt che e fevele cu lis istituzions e cun dutis lis fuarcis politichis.</span><span class="it">Una rete che dialoga con le istituzioni e con tutte le forze politiche.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band pale" id="propuestis">
+    <div class="wrap">
+      <h2><span class="fur">Lis nestris propuestis</span><span class="it">Le nostre proposte</span></h2>
+      <p class="lead"><span class="fur">Dôs propuestis concretis: une pe scuele e une pal studi des minorancis.</span><span class="it">Due proposte concrete: una per la scuola e una per lo studio delle minoranze.</span></p>
+      <div class="props">
+        <article class="prop">
+          <span class="status"><span class="fur">Document in preparazion</span><span class="it">Documento in preparazione</span></span>
+          <h3><span class="fur">Il furlan te scuele</span><span class="it">Il friulano nella scuola</span></h3>
+          <p class="fur">Al è il prin pont de Rêt. O prontìn une propueste pe Regjon e pai conseîrs regjonâi cun dôs liniis: rinfuarçâ l'insegnament opzionâl che al esist vuê e vierzi scuelis e sezions bilengâls e imersivis.</p>
+          <p class="it">È il primo punto della Rete. Stiamo preparando una proposta per la Regione e i consiglieri regionali con due linee: rafforzare l'insegnamento opzionale che esiste oggi e aprire scuole e sezioni bilingui e immersive.</p>
+          <ul class="chips fur"><li>Infanzie</li><li>Primarie</li><li>Secondarie di prin grât</li><li>Secondarie di secont grât</li><li>Formazion dai insegnants</li></ul>
+          <ul class="chips it"><li>Infanzia</li><li>Primaria</li><li>Secondaria di primo grado</li><li>Secondaria di secondo grado</li><li>Formazione degli insegnanti</li></ul>
+        </article>
+        <article class="prop">
+          <span class="status"><span class="fur">In elaborazion</span><span class="it">In elaborazione</span></span>
+          <h3><span class="fur">Un centri pes minorancis linguistichis</span><span class="it">Un centro per le minoranze linguistiche</span></h3>
+          <p class="fur">A Udin, un centri internazionâl dedicât aes minorancis linguistichis. Ae Universitât dal Friûl, un cors che al studie lis minorancis in dutis lis lôr dimensions.</p>
+          <p class="it">A Udine, un centro internazionale dedicato alle minoranze linguistiche. All'Università di Udine, un corso che studi le minoranze in tutte le loro dimensioni.</p>
+          <ul class="chips fur"><li>Storie</li><li>Dirits</li><li>Politichis</li><li>Popolazions</li></ul>
+          <ul class="chips it"><li>Storia</li><li>Diritti</li><li>Politiche</li><li>Popolazioni</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="novitats">
+    <div class="wrap">
+      <div class="newshead">
+        <h2><span class="fur">Novitâts</span><span class="it">Novità</span></h2>
+        <a class="igl" href="https://www.instagram.com/retfurlane/"><span class="fur">Ancje su Instagram</span><span class="it">Anche su Instagram</span> @retfurlane</a>
+      </div>
+      <ul class="news" id="newslist"></ul>
+      <div class="more-wrap" id="morewrap" hidden><button type="button" class="btn blu" id="more"><span class="fur">Altris novitâts</span><span class="it">Altre novità</span></button></div>
+    </div>
+  </section>
+
+  <section class="band" id="mape-sez">
+    <div class="wrap">
+      <h2><span class="fur">La Rêt sul teritori</span><span class="it">La Rete sul territorio</span></h2>
+      <p class="lead"><span class="fur">Lis associazions partners de Rêt, Comun par Comun. Frache suntun Comun par viodi cualis che a son.</span><span class="it">Le associazioni partner della Rete, Comune per Comune. Clicca su un Comune per vedere quali sono.</span></p>
+      <div class="mapgrid">
+        <div>
+          <div class="mapwrap" id="mapwrap"><svg id="mape" role="group" aria-label="Mape dai Comuns / Mappa dei Comuni"></svg><div class="tip" id="tip"></div></div>
+          <ul class="legend">
+            <li><i style="background:var(--bg)"></i><span class="fur">Nissune</span><span class="it">Nessuna</span></li>
+            <li><i style="background:#f3d58f"></i>1</li>
+            <li><i style="background:#e3a72f"></i>2–3</li>
+            <li><i style="background:#b9821a"></i><span class="fur">4 o plui</span><span class="it">4 o più</span></li>
+          </ul>
+        </div>
+        <div class="side">
+          <div class="stat" id="mstat"></div>
+          <div class="search">
+            <label for="mcir"><span class="fur">Cîr un Comun</span><span class="it">Cerca un Comune</span></label>
+            <input id="mcir" type="search" list="mlist" autocomplete="off">
+            <datalist id="mlist"></datalist>
+          </div>
+          <div class="pan" id="mpan"></div>
+          <p class="mapnote" id="mnote"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band navy" id="aderis">
+    <div class="wrap two">
+      <div>
+        <h2><span class="fur">Puarte la tô associazion te Rêt</span><span class="it">Porta la tua associazione nella Rete</span></h2>
+        <p class="lead fur">Associazions sportivis, culturâls, musicâls e Pro Loco a puedin deventâ partners de Rêt Furlane cuntun acuardi di partenariât di bant. No si devente socis e no si cjape nissun impegn.</p>
+        <p class="lead it">Associazioni sportive, culturali, musicali e Pro Loco possono diventare partner della Rêt Furlane con un accordo di partenariato gratuito. Non si diventa soci e non si prende alcun impegno.</p>
+        <ul class="chips fur"><li>Sport</li><li>Culture</li><li>Musiche</li><li>Pro Loco</li></ul>
+        <ul class="chips it"><li>Sport</li><li>Cultura</li><li>Musica</li><li>Pro Loco</li></ul>
+      </div>
+      <div>
+        <ul class="steps">
+          <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="10" y="5" width="24" height="34" rx="3" fill="none" stroke="#e3a72f" stroke-width="3"/><path d="M16 15h12M16 22h12M16 29h7" stroke="#e3a72f" stroke-width="3" stroke-linecap="round"/></svg><span><span class="fur">Jemple il modul: a bastin 3 minûts</span><span class="it">Compila il modulo: bastano 3 minuti</span></span></li>
+          <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="16" cy="22" r="10" fill="none" stroke="#e3a72f" stroke-width="3"/><circle cx="28" cy="22" r="10" fill="none" stroke="#e3a72f" stroke-width="3"/></svg><span><span class="fur">O sotscrivìn l'acuardi di partenariât, di bant</span><span class="it">Sottoscriviamo l'accordo di partenariato, gratuito</span></span></li>
+          <li><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M7 9h30v20H20l-8 7v-7H7z" fill="none" stroke="#e3a72f" stroke-width="3" stroke-linejoin="round"/></svg><span><span class="fur">O presentìn la tô associazion sui social de Rêt</span><span class="it">Presentiamo la tua associazione sui social della Rete</span></span></li>
+        </ul>
+        <a class="btn" href="https://forms.gle/pUQpv2MvZqTGbr2d9"><span class="fur">Cemût aderî (3 minûts)</span><span class="it">Come aderire (3 minuti)</span></a>
+        <div class="mail">
+          <span><span class="fur">Par informazions:</span><span class="it">Per informazioni:</span></span>
+          <a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a>
+          <button type="button" class="copy" id="copy"><span class="fur">Copie</span><span class="it">Copia</span></button>
+          <span class="ok" id="copied" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="cols">
+      <div class="fbrand"><img src="logo-64.png" alt="" width="64" height="64"><div><strong>Rêt Furlane APS</strong><span class="fur">Associazion di promozion sociâl</span><span class="it">Associazione di promozione sociale</span></div></div>
+      <div><strong><span class="fur">Contats</span><span class="it">Contatti</span></strong><a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a></div>
+      <div><strong>Social</strong><a href="https://www.instagram.com/retfurlane/">Instagram @retfurlane</a></div>
+    </div>
+    <p class="note"><span class="fur">Prototip dal sît: tescj e dâts di controlâ prime de publicazion.</span><span class="it">Prototipo del sito: testi e dati da verificare prima della pubblicazione.</span></p>
+  </div>
+</footer>
+
+<script>
+{
+  const root = document.documentElement;
+  const svg = document.getElementById('net');
+  const MESI = {
+    fur: ['Zenâr','Fevrâr','Març','Avrîl','Mai','Jugn','Lui','Avost','Setembar','Otubar','Novembar','Dicembar'],
+    it: ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre']
+  };
+  const CATS = { fur: ['Sport','Culture','Musiche','Pro Loco'], it: ['Sport','Cultura','Musica','Pro Loco'] };
+  const TXT = {
+    fur: { ig: 'Instagram', see: 'Viôt il post', inFur: 'par furlan', empty: 'Lis novitâts a rivaran ca di pôc.' },
+    it: { ig: 'Instagram', see: 'Vedi il post', inFur: 'in friulano', empty: 'Le novità arriveranno a breve.' }
+  };
+  const PAGE = 6;
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const safeUrl = u => /^(https:\/\/|assets\/)/.test(String(u || '')) ? String(u) : '';
+  let lang = 'fur';
+  let shown = PAGE;
+  let news = [];
+  try { const s = localStorage.getItem('ret-lang'); if (s === 'it' || s === 'fur') lang = s; } catch (e) {}
+
+  const fmt = d => {
+    const [y, m, day] = String(d).split('-');
+    const mo = MESI[lang][Number(m) - 1] || '';
+    if (day) return lang === 'fur' ? `${Number(day)} di ${mo} dal ${y}` : `${Number(day)} ${mo} ${y}`;
+    return lang === 'fur' ? `${mo} dal ${y}` : `${mo} ${y}`;
+  };
+
+  const renderNews = () => {
+    const list = document.getElementById('newslist');
+    const T = TXT[lang];
+    const items = news.slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    if (!items.length) { list.innerHTML = `<li class="empty">${esc(T.empty)}</li>`; return; }
+    list.innerHTML = items.slice(0, shown).map(n => {
+      const own = n[lang];
+      const t = own || n.fur || {};
+      const img = safeUrl(n.img);
+      const link = safeUrl(n.link);
+      const thumb = img
+        ? `<img src="${esc(img)}" alt="" loading="lazy">`
+        : `<img class="mark" src="logo.png" alt="">`;
+      const tags = (n.src === 'ig' ? `<span class="tag">${esc(T.ig)}</span>` : '') +
+        (!own && lang === 'it' ? `<span class="tag">${esc(T.inFur)}</span>` : '');
+      return `<li class="card"><div class="thumb">${thumb}</div><div class="body">` +
+        `<div class="meta"><time datetime="${esc(n.date)}">${esc(fmt(n.date))}</time>${tags}</div>` +
+        `<h3>${esc(t.t)}</h3>${t.x ? `<p>${esc(t.x)}</p>` : ''}` +
+        (link ? `<a class="more" href="${esc(link)}">${esc(T.see)}</a>` : '') +
+        `</div></li>`;
+    }).join('');
+    document.getElementById('morewrap').hidden = items.length <= shown;
+  };
+
+  const draw = () => {
+    const W = svg.clientWidth, H = svg.clientHeight;
+    if (!W || !H) return;
+    let seed = 11;
+    const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+    const cx = W / 2, cy = H / 2;
+    const dx = Math.min(W * 0.31, 280), dy = H * 0.27;
+    const r = Math.max(34, Math.min(W * 0.14, H * 0.24, 96));
+    const hubR = Math.max(46, Math.min(Math.min(W, H) * 0.2, 92));
+    const cats = [[-1,-1],[1,-1],[-1,1],[1,1]].map(([sx, sy], i) => ({ x: cx + sx * dx, y: cy + sy * dy, sx, sy, i }));
+    const small = [];
+    let lines = '', hubs = '', dots = '', labels = '';
+    cats.forEach(c => {
+      const n = W < 520 ? 6 : 9;
+      const base = c.sx < 0 ? Math.PI : 0;
+      for (let k = 0; k < n; k++) {
+        const a = base + (rnd() - 0.5) * 1.9;
+        const d = r * (0.62 + rnd() * 0.45);
+        const x = Math.max(9, Math.min(W - 9, c.x + Math.cos(a) * d));
+        const y = Math.max(9, Math.min(H - 9, c.y + Math.sin(a) * d));
+        small.push({ x, y, c: c.i, rad: 3 + rnd() * 3.5, gold: rnd() < 0.35 });
+        lines += `<line class="l" x1="${c.x}" y1="${c.y}" x2="${x}" y2="${y}"/>`;
+      }
+    });
+    const link = (a, b) => {
+      const A = small.filter(s => s.c === a).sort((p, q) => Math.abs(p.y - cats[b].y) - Math.abs(q.y - cats[b].y)).slice(0, 2);
+      const B = small.filter(s => s.c === b);
+      A.forEach(p => {
+        let best = B[0], bd = Infinity;
+        B.forEach(q => { const dd = (p.x - q.x) ** 2 + (p.y - q.y) ** 2; if (dd < bd) { bd = dd; best = q; } });
+        if (best) lines += `<line class="x" x1="${p.x}" y1="${p.y}" x2="${best.x}" y2="${best.y}"/>`;
+      });
+    };
+    link(0, 2); link(1, 3);
+    cats.forEach(c => {
+      hubs += `<line class="h" x1="${c.x}" y1="${c.y}" x2="${cx}" y2="${cy}"/><line class="f" x1="${c.x}" y1="${c.y}" x2="${cx}" y2="${cy}"/>`;
+    });
+    small.forEach(s => {
+      dots += `<circle cx="${s.x}" cy="${s.y}" r="${s.rad}" fill="${s.gold ? '#e3a72f' : '#ffffff'}"/>`;
+    });
+    cats.forEach(c => {
+      dots += `<circle cx="${c.x}" cy="${c.y}" r="15" fill="#ffffff"/><circle cx="${c.x}" cy="${c.y}" r="7" fill="#e3a72f"/>`;
+      const ly = c.sy < 0 ? c.y - 27 : c.y + 42;
+      labels += `<text class="lab" x="${c.x}" y="${ly}" text-anchor="middle">${esc(CATS[lang][c.i])}</text>`;
+    });
+    const hub = `<circle cx="${cx}" cy="${cy}" r="${hubR + 7}" fill="#ffffff"/>` +
+      `<image href="logo.png" x="${cx - hubR}" y="${cy - hubR}" width="${hubR * 2}" height="${hubR * 2}"/>`;
+    svg.innerHTML = lines + hubs + dots + hub + labels;
+    svg.setAttribute('aria-label', lang === 'fur'
+      ? 'Il logo de Rêt Furlane tal mieç, colegât a associazions di sport, culture, musiche e Pro Loco'
+      : 'Il logo della Rêt Furlane al centro, collegato ad associazioni di sport, cultura, musica e Pro Loco');
+  };
+
+  const setLang = l => {
+    lang = l;
+    root.dataset.lang = l;
+    root.lang = l;
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === l)));
+    try { localStorage.setItem('ret-lang', l); } catch (e) {}
+    document.getElementById('copied').textContent = '';
+    renderNews();
+    draw();
+    document.dispatchEvent(new Event('ret-lang'));
+  };
+
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
+  document.getElementById('more').addEventListener('click', () => { shown += PAGE; renderNews(); });
+
+  document.getElementById('copy').addEventListener('click', async () => {
+    const out = document.getElementById('copied');
+    try {
+      await navigator.clipboard.writeText('retfurlane@gmail.com');
+      out.textContent = lang === 'fur' ? 'Copiade' : 'Copiata';
+    } catch (e) {
+      out.textContent = lang === 'fur' ? 'Copiile a man' : 'Copiala a mano';
+    }
+  });
+
+  const ro = new ResizeObserver(draw);
+  ro.observe(svg);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
+  setLang(lang);
+
+  fetch('novitats.json', { cache: 'no-store' })
+    .then(r => r.ok ? r.json() : [])
+    .then(d => { news = Array.isArray(d) ? d : []; renderNews(); })
+    .catch(() => renderNews());
+}
+</script>
+<script>
+{
+  const svg = document.getElementById('mape');
+  const tip = document.getElementById('tip');
+  const wrap = document.getElementById('mapwrap');
+  const pan = document.getElementById('mpan');
+  const inp = document.getElementById('mcir');
+  const L = () => document.documentElement.dataset.lang === 'it' ? 'it' : 'fur';
+  const T = {
+    fur: { stat: (a, c) => `${a} associazions<small>in ${c} Comuns dal Friûl</small>`, pick: 'Comuns cun associazions de Rêt',
+      hint: 'Frache suntun Comun te mape o cîrilu chi parsore.', none: 'Ancjemò nissune associazion de Rêt chi. La tô e podarès jessi la prime!',
+      join: 'Aderìs ae Rêt', back: '← Ducj i Comuns', out: 'Fûr de mape', upd: 'Inzornât ai', one: 'associazion', many: 'associazions', err: 'La mape no je disponibile in chest moment.' },
+    it: { stat: (a, c) => `${a} associazioni<small>in ${c} Comuni del Friuli</small>`, pick: 'Comuni con associazioni della Rete',
+      hint: 'Clicca su un Comune nella mappa o cercalo qui sopra.', none: 'Ancora nessuna associazione della Rete qui. La tua potrebbe essere la prima!',
+      join: 'Aderisci alla Rete', back: '← Tutti i Comuni', out: 'Fuori mappa', upd: 'Aggiornato al', one: 'associazione', many: 'associazioni', err: 'La mappa non è disponibile in questo momento.' }
+  };
+  const PROV = { UD: 'Udin / Udine', PN: 'Pordenon / Pordenone', GO: 'Gurize / Gorizia', VE: 'Portogruarês / Portogruarese' };
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const norm = s => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  let C = [], A = [], byC = {}, sel = null, upd = '';
+
+  const cls = n => n >= 4 ? 'a4' : n >= 2 ? 'a2' : n === 1 ? 'a1' : '';
+  const list = (as) => `<ul class="alist">${as.map(a => `<li><strong>${esc(a.n)}</strong><span>${esc([a.g, a.s].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`;
+
+  const renderPanel = () => {
+    const t = T[L()];
+    const withA = C.filter(c => byC[c.id]).sort((x, y) => byC[y.id].length - byC[x.id].length || x.n.localeCompare(y.n));
+    document.getElementById('mstat').innerHTML = t.stat(A.length, withA.length);
+    if (sel) {
+      const c = C.find(x => x.id === sel); const as = byC[sel] || [];
+      pan.innerHTML = `<button type="button" class="back" id="mback">${esc(t.back)}</button><h3>${esc(c.n)}</h3><p class="prov">${esc(PROV[c.p] || c.p)} · ${as.length} ${esc(as.length === 1 ? t.one : t.many)}</p>` +
+        (as.length ? list(as) : `<p>${esc(t.none)}</p><a class="btn blu" href="#aderis">${esc(t.join)}</a>`);
+      document.getElementById('mback').addEventListener('click', () => pick(null));
+    } else {
+      const out = A.filter(a => !a.c);
+      pan.innerHTML = `<h3>${esc(t.pick)}</h3><p class="prov">${esc(t.hint)}</p>` +
+        `<ul class="clist">${withA.map(c => `<li><button type="button" data-id="${esc(c.id)}">${esc(c.n)}<b>${byC[c.id].length}</b></button></li>`).join('')}</ul>` +
+        (out.length ? `<h3 style="margin-top:16px">${esc(t.out)}</h3>${list(out.map(a => ({ ...a, s: [a.s, a.cr].filter(Boolean).join(' · ') })))}` : '');
+      pan.querySelectorAll('.clist button').forEach(b => b.addEventListener('click', () => pick(b.dataset.id)));
+    }
+    document.getElementById('mnote').textContent = upd ? `${t.upd} ${upd.split('-').reverse().join('/')}` : '';
+  };
+
+  const pick = id => {
+    sel = id;
+    svg.querySelectorAll('path.sel').forEach(p => p.classList.remove('sel'));
+    if (id) { const p = svg.querySelector(`path[data-id="${id}"]`); if (p) { p.classList.add('sel'); p.parentNode.appendChild(p); } }
+    renderPanel();
+  };
+
+  const draw = (geo) => {
+    svg.setAttribute('viewBox', `0 0 ${geo.w} ${geo.h}`);
+    svg.innerHTML = C.map(c => `<path d="${c.d}" data-id="${esc(c.id)}" class="${cls((byC[c.id] || []).length)}"><title>${esc(c.n)}</title></path>`).join('');
+    document.getElementById('mlist').innerHTML = C.map(c => `<option value="${esc(c.n)}"></option>`).join('');
+  };
+
+  svg.addEventListener('click', e => { const p = e.target.closest('path'); if (p) pick(p.dataset.id === sel ? null : p.dataset.id); });
+  svg.addEventListener('mousemove', e => {
+    const p = e.target.closest('path');
+    if (!p) { tip.style.opacity = 0; return; }
+    const c = C.find(x => x.id === p.dataset.id); const n = (byC[c.id] || []).length;
+    const r = wrap.getBoundingClientRect();
+    tip.textContent = n ? `${c.n} · ${n}` : c.n;
+    tip.style.left = `${e.clientX - r.left}px`; tip.style.top = `${e.clientY - r.top}px`; tip.style.opacity = 1;
+  });
+  svg.addEventListener('mouseleave', () => { tip.style.opacity = 0; });
+  inp.addEventListener('input', () => {
+    const q = norm(inp.value);
+    svg.querySelectorAll('path.hit').forEach(p => p.classList.remove('hit'));
+    if (!q) return;
+    const exact = C.find(c => norm(c.n) === q);
+    if (exact) { pick(exact.id); return; }
+    if (q.length >= 3) C.filter(c => norm(c.n).includes(q)).forEach(c => { const p = svg.querySelector(`path[data-id="${c.id}"]`); if (p) p.classList.add('hit'); });
+  });
+  document.addEventListener('ret-lang', () => { if (C.length) renderPanel(); });
+
+  Promise.all([
+    fetch('comuns.json').then(r => r.json()),
+    fetch('associazions.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : { a: [] }).catch(() => ({ a: [] }))
+  ]).then(([geo, as]) => {
+    C = geo.c || []; A = Array.isArray(as.a) ? as.a : []; upd = as.agg || '';
+    byC = {}; A.forEach(a => { if (a.c) (byC[a.c] = byC[a.c] || []).push(a); });
+    draw(geo); renderPanel();
+  }).catch(() => { pan.textContent = T[L()].err; });
+}
+</script>
+</body>
+</html>
