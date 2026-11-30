@@ -7,7 +7,8 @@ Al dopre dome la librarie standard di Python (nissune instalazion).
 Usa solo la libreria standard di Python (nessuna installazione).
 
 Variabilis di ambient / Variabili d'ambiente:
-  IG_TOKEN        token di acès long di Instagram (obligatori / obbligatorio)
+  IG_TOKEN        token di acès (obligatori / obbligatorio)
+  IG_USER_ID      id dal account Instagram (facoltatîf: si lu cjate di bessôl)
   IG_API_VERSION  version de API (default v26.0)
   IG_MAX_POST     trops post leî (default 24)
   IG_ESCLUDI      peraulis che a escludin un post, separadis di virgulis (default "#nosit")
@@ -32,7 +33,8 @@ ROOT = HERE.parent if HERE.name == "scripts" else HERE
 DATA = ROOT / "novitats.json"
 IMGDIR = ROOT / "assets" / "ig"
 VERSION = os.environ.get("IG_API_VERSION", "v26.0")
-API = f"https://graph.instagram.com/{VERSION}"
+HOST_FB = f"https://graph.facebook.com/{VERSION}"   # API setup with Unified login (aps gnovis)
+HOST_IG = f"https://graph.instagram.com/{VERSION}"  # API setup with Instagram login (aps vecjis)
 FIELDS = ("id,caption,media_type,media_url,thumbnail_url,permalink,timestamp,"
           "children{media_type,media_url,thumbnail_url}")
 MAX_POST = int(os.environ.get("IG_MAX_POST", "24"))
@@ -46,6 +48,10 @@ def ferme(msg):
     sys.exit(1)
 
 
+class ErorAPI(Exception):
+    pass
+
+
 def get_json(url, params=None):
     if params:
         url = url + ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
@@ -56,15 +62,50 @@ def get_json(url, params=None):
     except urllib.error.HTTPError as e:
         body = e.read().decode("utf-8", "replace")
         # Il token nol ven mai stampât / Il token non viene mai stampato
-        ferme(f"Instagram al à rispuindût {e.code}: {body[:400]}")
+        raise ErorAPI(f"Meta al à rispuindût {e.code}: {body[:400]}")
     except urllib.error.URLError as e:
-        ferme(f"Conession falide: {e.reason}")
+        raise ErorAPI(f"Conession falide: {e.reason}")
+
+
+def prin_id(obj):
+    """Prin camp "id" cjatât (ancje dentri di ogjets nidificâts)."""
+    if isinstance(obj, dict):
+        if obj.get("id"):
+            return str(obj["id"])
+        for v in obj.values():
+            r = prin_id(v)
+            if r:
+                return r
+    if isinstance(obj, list):
+        for v in obj:
+            r = prin_id(v)
+            if r:
+                return r
+    return None
+
+
+def trove_account(token):
+    """Torne (host, id dal account). Prime al prove cul Unified login, po cul Instagram login."""
+    uid = os.environ.get("IG_USER_ID", "").strip()
+    if uid:
+        return HOST_FB, uid
+    try:
+        r = get_json(f"{HOST_FB}/me/assigned_instagram_accounts", {"access_token": token})
+        uid = prin_id(r.get("data", []))
+        if uid:
+            print(f"Account Instagram cjatât (Unified login): {uid}")
+            return HOST_FB, uid
+        print("Nissun account assegnât cul Unified login, o prov cul Instagram login.")
+    except ErorAPI as e:
+        print(f"Unified login no disponibil ({e}); o prov cul Instagram login.")
+    return HOST_IG, "me"
 
 
 def lei_post(token):
     """Torne i ultins MAX_POST post dal account."""
     out = []
-    url = f"{API}/me/media"
+    host, uid = trove_account(token)
+    url = f"{host}/{uid}/media"
     params = {"fields": FIELDS, "limit": min(MAX_POST, 50), "access_token": token}
     while url and len(out) < MAX_POST:
         page = get_json(url, params)
@@ -186,11 +227,17 @@ def inzorne(posts, disc=True):
 
 
 def rinnove_token(token):
-    r = get_json("https://graph.instagram.com/refresh_access_token",
-                 {"grant_type": "ig_refresh_token", "access_token": token})
+    """Dome pai token dal Instagram login. Cul Unified login nol stampe nuie e nol cambie nuie."""
+    try:
+        r = get_json("https://graph.instagram.com/refresh_access_token",
+                     {"grant_type": "ig_refresh_token", "access_token": token})
+    except ErorAPI:
+        print("Token no rinovabil cun chest sisteme (Unified login): nol covente.", file=sys.stderr)
+        return
     nuf = r.get("access_token")
     if not nuf:
-        ferme("Instagram nol à tornât un token gnûf.")
+        print("Nissun token gnûf.", file=sys.stderr)
+        return
     giorni = int(r.get("expires_in", 0)) // 86400
     print(f"Token rinovât, al scjât ca di {giorni} dîs.", file=sys.stderr)
     print(nuf)
@@ -212,7 +259,11 @@ def main():
     if a.rinnove_token:
         rinnove_token(token)
         return
-    inzorne(lei_post(token))
+    try:
+        posts = lei_post(token)
+    except ErorAPI as e:
+        ferme(str(e))
+    inzorne(posts)
 
 
 if __name__ == "__main__":
