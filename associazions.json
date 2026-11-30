@@ -2,11 +2,193 @@
  "agg": "2026-11-30",
  "a": [
   {
+   "n": "APD RIZZI UDINE",
+   "g": "",
+   "s": "Pallavolo",
+   "c": null,
+   "cr": "Rizzi (Udine)"
+  },
+  {
+   "n": "APE FUN CLUB PANTIANICCO",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": "030058",
+   "cr": "Mereto di Tomba"
+  },
+  {
    "n": "Asd Pallavolo Faedis",
    "g": "ASD",
    "s": "Bale a svual (pallavolo)",
    "c": "030036",
    "cr": "Faedis"
+  },
+  {
+   "n": "ASF",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": null,
+   "cr": "Rizzi (Udine)"
+  },
+  {
+   "n": "ASS.CULT.F.A.M. FURLANS A MANETE",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": "030101",
+   "cr": "San Giovanni al Natisone"
+  },
+  {
+   "n": "ASS.CULT.INNIO'",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": "030083",
+   "cr": "Premariacco"
+  },
+  {
+   "n": "ASU 1875",
+   "g": "",
+   "s": "Ginnastica",
+   "c": "030129",
+   "cr": "Udine"
+  },
+  {
+   "n": "ATLETICA 2000",
+   "g": "",
+   "s": "Atletica",
+   "c": "030027",
+   "cr": "Codroipo"
+  },
+  {
+   "n": "BLESSANESE",
+   "g": "",
+   "s": "Calcio",
+   "c": null,
+   "cr": "Blessano"
+  },
+  {
+   "n": "BOCCIOFILA DEL VARMO",
+   "g": "",
+   "s": "Altri sport",
+   "c": "030130",
+   "cr": "Varmo"
+  },
+  {
+   "n": "BORDANO",
+   "g": "",
+   "s": "Calcio",
+   "c": "030012",
+   "cr": "Bordano"
+  },
+  {
+   "n": "CAI CERVIGNANO",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": null,
+   "cr": "Cervignano"
+  },
+  {
+   "n": "CDA VOLLEY",
+   "g": "",
+   "s": "Pallavolo",
+   "c": "030114",
+   "cr": "Talmassons"
+  },
+  {
+   "n": "CHEI DI CULUGNE",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": null,
+   "cr": "Colugna (Udine)"
+  },
+  {
+   "n": "CIRC.CULTUR.RICR TRIVIGNANO",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": null,
+   "cr": "Trivignano"
+  },
+  {
+   "n": "CJARLINSMUZANE",
+   "g": "",
+   "s": "Calcio",
+   "c": "030018",
+   "cr": "Carlino"
+  },
+  {
+   "n": "CODROIPO",
+   "g": "",
+   "s": "Calcio",
+   "c": "030027",
+   "cr": "Codroipo"
+  },
+  {
+   "n": "COLLOREDO DI M.",
+   "g": "",
+   "s": "Calcio",
+   "c": null,
+   "cr": "Colloredo di Montalbano"
+  },
+  {
+   "n": "COMETA AZZURRA",
+   "g": "",
+   "s": "Calcio",
+   "c": "030114",
+   "cr": "Talmassons"
+  },
+  {
+   "n": "COMUNALE POCENIA",
+   "g": "",
+   "s": "Calcio",
+   "c": "030075",
+   "cr": "Pocenia"
+  },
+  {
+   "n": "DEPORTIVO JUNIOR",
+   "g": "",
+   "s": "Calcio",
+   "c": "030118",
+   "cr": "Tavagnacco"
+  },
+  {
+   "n": "DOLEGNANO",
+   "g": "",
+   "s": "Pattinaggio",
+   "c": null,
+   "cr": "Dolegnano"
+  },
+  {
+   "n": "FACTORY VOLLEY",
+   "g": "",
+   "s": "Sport",
+   "c": "030036",
+   "cr": "Faedis"
+  },
+  {
+   "n": "FOGOLAR FURLAN BUENOS AIRES",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": null,
+   "cr": "Buenos Aires"
+  },
+  {
+   "n": "FRIÛL81 SOFTBALL",
+   "g": "",
+   "s": "Altri sport",
+   "c": null,
+   "cr": "Castions delle Mura"
+  },
+  {
+   "n": "FULGOR GODIA",
+   "g": "",
+   "s": "Calcio",
+   "c": null,
+   "cr": "Godia"
+  },
+  {
+   "n": "GIOVENTU' MANIAGHESE CALCIO AMATORI",
+   "g": "",
+   "s": "Calcio",
+   "c": "093025",
+   "cr": "Maniago"
   },
   {
    "n": "GIOVINS DI SCLUSE APS",
@@ -16,6 +198,111 @@
    "cr": "CHIUSAFORTE"
   },
   {
+   "n": "IST LADIN FURLAN",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": "030109",
+   "cr": "Sedegliano"
+  },
+  {
+   "n": "LAME FRIULANE",
+   "g": "",
+   "s": "Scherma",
+   "c": "030099",
+   "cr": "San Daniele del Friuli"
+  },
+  {
+   "n": "LIBERTAS CERESETTO",
+   "g": "",
+   "s": "Altri sport",
+   "c": null,
+   "cr": "Ceresetto"
+  },
+  {
+   "n": "LIBERTAS FRIUL PALMANOVA",
+   "g": "",
+   "s": "Atletica",
+   "c": "030070",
+   "cr": "Palmanova"
+  },
+  {
+   "n": "MADRACS",
+   "g": "",
+   "s": "Altri sport",
+   "c": "030129",
+   "cr": "Udine"
+  },
+  {
+   "n": "MALISANA",
+   "g": "",
+   "s": "Calcio",
+   "c": null,
+   "cr": "Malisana"
+  },
+  {
+   "n": "MERETO CALCIO",
+   "g": "",
+   "s": "Calcio",
+   "c": "030058",
+   "cr": "Mereto di Tomba"
+  },
+  {
+   "n": "MOGGESE",
+   "g": "",
+   "s": "Calcio",
+   "c": "030059",
+   "cr": "Moggio Udinese"
+  },
+  {
+   "n": "NIU' TEAM",
+   "g": "",
+   "s": "Atletica",
+   "c": null,
+   "cr": "Feletto Umberto"
+  },
+  {
+   "n": "OVARESE",
+   "g": "",
+   "s": "Calcio",
+   "c": "030067",
+   "cr": "Ovaro"
+  },
+  {
+   "n": "PAGNACCO",
+   "g": "",
+   "s": "Calcio",
+   "c": "030068",
+   "cr": "Pagnacco"
+  },
+  {
+   "n": "PASIANESE ACADEMY",
+   "g": "",
+   "s": "Sport",
+   "c": "030072",
+   "cr": "Pasian di Prato"
+  },
+  {
+   "n": "PÊL E PLUME",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": "030010",
+   "cr": "Bertiolo"
+  },
+  {
+   "n": "PINTE & SPALTI",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": "030123",
+   "cr": "Torviscosa"
+  },
+  {
+   "n": "PRO LOCO TEOR",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": null,
+   "cr": "Teor"
+  },
+  {
    "n": "Quello che le montagne restituiscono",
    "g": "Associazion culturâl",
    "s": "Culture / associazionisim",
@@ -23,11 +310,95 @@
    "cr": "Pontebba"
   },
   {
+   "n": "RIVOLTO",
+   "g": "",
+   "s": "Calcio",
+   "c": null,
+   "cr": "Rivolto"
+  },
+  {
+   "n": "RUGBY UDINE",
+   "g": "",
+   "s": "Rugby",
+   "c": "030129",
+   "cr": "Udine"
+  },
+  {
+   "n": "RYUGIN JU JITSU",
+   "g": "",
+   "s": "Altri sport",
+   "c": "030027",
+   "cr": "Codroipo"
+  },
+  {
+   "n": "SANTA MARIA LA LONGA",
+   "g": "",
+   "s": "Calcio",
+   "c": "030104",
+   "cr": "Santa Maria la Longa"
+  },
+  {
+   "n": "SHIN DOJO FRIULI",
+   "g": "",
+   "s": "Altri sport",
+   "c": "030010",
+   "cr": "Bertiolo"
+  },
+  {
+   "n": "SPILIMBERGO",
+   "g": "",
+   "s": "Calcio",
+   "c": "093044",
+   "cr": "Spilimbergo"
+  },
+  {
    "n": "Tàis & Tròis",
    "g": "Altri",
    "s": "Atletiche",
    "c": "030133",
    "cr": "villa santina"
+  },
+  {
+   "n": "TREPPO GRANDE",
+   "g": "",
+   "s": "Calcio",
+   "c": "030126",
+   "cr": "Treppo Grande"
+  },
+  {
+   "n": "UEB CIVIDALE",
+   "g": "",
+   "s": "Basket",
+   "c": "030026",
+   "cr": "Cividale del Friuli"
+  },
+  {
+   "n": "UNION MARTIGNACCO",
+   "g": "",
+   "s": "Calcio",
+   "c": "030057",
+   "cr": "Martignacco"
+  },
+  {
+   "n": "US LAVARIANESE",
+   "g": "",
+   "s": "Atletica",
+   "c": null,
+   "cr": "Lavariano"
+  },
+  {
+   "n": "VESPA CLUB UDINE",
+   "g": "",
+   "s": "Cultura / associazionismo",
+   "c": "030129",
+   "cr": "Udine"
+  },
+  {
+   "n": "ZIO PINO BASKIN",
+   "g": "",
+   "s": "Altri sport",
+   "c": "030129",
+   "cr": "Udine"
   }
  ]
 }
