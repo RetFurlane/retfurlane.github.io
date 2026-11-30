@@ -46,6 +46,12 @@ jobs:
           IG_MAX_POST: "24"
         run: python inzorne_instagram.py
 
+      - name: Lei lis associazions de Rêt (schede Public)
+        continue-on-error: true
+        env:
+          RET_CSV_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRXOdwG6Rb6LddEQP144EO_l1W31F7uUC65i8UDncigXA_JshegitEcRcm0vSY3H_sGh3yYwDQDfmnS/pub?gid=790669558&single=true&output=csv"
+        run: python inzorne_associazions.py
+
       - name: Salve lis novitâts tal archivi
         run: |
           git config user.name "Rêt Furlane bot"
