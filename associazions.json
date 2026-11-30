@@ -6,7 +6,7 @@
    "g": "",
    "s": "Pallavolo",
    "c": null,
-   "cr": "Rizzi (Udine)"
+   "cr": "Rizzi Frazione (Udine)"
   },
   {
    "n": "APE FUN CLUB PANTIANICCO",
@@ -27,7 +27,7 @@
    "g": "",
    "s": "Cultura / associazionismo",
    "c": null,
-   "cr": "Rizzi (Udine)"
+   "cr": "Rizzi Frazione (Udine)"
   },
   {
    "n": "ASS.CULT.F.A.M. FURLANS A MANETE",
@@ -62,7 +62,7 @@
    "g": "",
    "s": "Calcio",
    "c": null,
-   "cr": "Blessano"
+   "cr": "Blessano Frazione (Basiliano)"
   },
   {
    "n": "BOCCIOFILA DEL VARMO",
@@ -82,8 +82,8 @@
    "n": "CAI CERVIGNANO",
    "g": "",
    "s": "Cultura / associazionismo",
-   "c": null,
-   "cr": "Cervignano"
+   "c": "030023",
+   "cr": "Cervignano del Friuli"
   },
   {
    "n": "CDA VOLLEY",
@@ -97,14 +97,14 @@
    "g": "",
    "s": "Cultura / associazionismo",
    "c": null,
-   "cr": "Colugna (Udine)"
+   "cr": "Colugna Frazione (Tavagnacco)"
   },
   {
    "n": "CIRC.CULTUR.RICR TRIVIGNANO",
    "g": "",
    "s": "Cultura / associazionismo",
-   "c": null,
-   "cr": "Trivignano"
+   "c": "030128",
+   "cr": "Trivignano Udinese"
   },
   {
    "n": "CJARLINSMUZANE",
@@ -153,7 +153,7 @@
    "g": "",
    "s": "Pattinaggio",
    "c": null,
-   "cr": "Dolegnano"
+   "cr": "Dolegnano Frazione (San Giovanni al Natisone)"
   },
   {
    "n": "FACTORY VOLLEY",
@@ -174,14 +174,14 @@
    "g": "",
    "s": "Altri sport",
    "c": null,
-   "cr": "Castions delle Mura"
+   "cr": "Castions delle Mura Frazione (Bagnaria Arsa)"
   },
   {
    "n": "FULGOR GODIA",
    "g": "",
    "s": "Calcio",
    "c": null,
-   "cr": "Godia"
+   "cr": "Godia Frazione (Udine)"
   },
   {
    "n": "GIOVENTU' MANIAGHESE CALCIO AMATORI",
@@ -216,7 +216,7 @@
    "g": "",
    "s": "Altri sport",
    "c": null,
-   "cr": "Ceresetto"
+   "cr": "Ceresetto Frazione (Martignacco)"
   },
   {
    "n": "LIBERTAS FRIUL PALMANOVA",
@@ -237,7 +237,7 @@
    "g": "",
    "s": "Calcio",
    "c": null,
-   "cr": "Malisana"
+   "cr": "Malisana Frazione (Torviscosa)"
   },
   {
    "n": "MERETO CALCIO",
@@ -258,7 +258,7 @@
    "g": "",
    "s": "Atletica",
    "c": null,
-   "cr": "Feletto Umberto"
+   "cr": "Feletto Umberto Frazione (Tavagnacco)"
   },
   {
    "n": "OVARESE",
@@ -299,8 +299,8 @@
    "n": "PRO LOCO TEOR",
    "g": "",
    "s": "Cultura / associazionismo",
-   "c": null,
-   "cr": "Teor"
+   "c": "030188",
+   "cr": "Rivignano Teor"
   },
   {
    "n": "Quello che le montagne restituiscono",
@@ -314,7 +314,7 @@
    "g": "",
    "s": "Calcio",
    "c": null,
-   "cr": "Rivolto"
+   "cr": "Rivolto Frazione (Codroipo)"
   },
   {
    "n": "RUGBY UDINE",
@@ -384,7 +384,7 @@
    "g": "",
    "s": "Atletica",
    "c": null,
-   "cr": "Lavariano"
+   "cr": "Lavariano Frazione (Mortegliano)"
   },
   {
    "n": "VESPA CLUB UDINE",
