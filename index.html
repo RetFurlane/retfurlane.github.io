@@ -107,6 +107,39 @@ footer strong{display:block;font:700 20px/1.2 Cambria,Caladea,Georgia,serif;marg
 .fbrand{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center}
 .fbrand img{width:64px;height:64px}
 footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-size:14px;color:#a3acbf}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start;margin-top:8px}
+.mapwrap{position:relative;background:var(--card);border-radius:10px;padding:clamp(8px,1.5vw,16px)}
+#mape{display:block;width:100%;height:auto}
+#mape path{fill:var(--bg);stroke:var(--line);stroke-width:.8;cursor:pointer;transition:fill .15s}
+#mape path.a1{fill:#f3d58f}
+#mape path.a2{fill:#e3a72f}
+#mape path.a4{fill:#b9821a}
+#mape path:hover{stroke:var(--blu);stroke-width:2}
+#mape path.sel{fill:var(--blu);stroke:var(--blu)}
+#mape path.hit{stroke:var(--blu2);stroke-width:2.4}
+.tip{position:absolute;pointer-events:none;background:var(--dk);color:#fff;font-size:15px;font-weight:700;padding:5px 10px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-130%);opacity:0;transition:opacity .1s}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;margin:10px 4px 2px;padding:0;font-size:15px;color:var(--soft);font-weight:700}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid var(--line)}
+.side{display:flex;flex-direction:column;gap:14px}
+.stat{font:700 clamp(26px,3vw,34px)/1.1 Cambria,Caladea,Georgia,serif;color:var(--head)}
+.stat small{display:block;font:400 16px Calibri,Carlito,sans-serif;color:var(--soft);margin-top:4px}
+.search label{display:block;font-weight:700;margin-bottom:6px}
+.search input{width:100%;min-height:46px;font:17px Calibri,Carlito,sans-serif;padding:0 14px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.search input:focus{outline:3px solid var(--oro);outline-offset:1px;border-color:var(--blu)}
+.pan{background:var(--card);border-radius:10px;padding:18px 20px}
+.pan h3{margin-bottom:6px}
+.pan .prov{color:var(--soft);font-weight:700;font-size:15px;margin-bottom:10px}
+.alist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.alist li{background:var(--bg);border-radius:8px;padding:10px 14px}
+.alist strong{display:block}
+.alist span{font-size:15px;color:var(--soft)}
+.clist{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.clist button{font:700 15px Calibri,Carlito,sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.clist button:hover{border-color:var(--blu)}
+.clist b{color:var(--head);margin-left:4px}
+.back{align-self:flex-start;font:700 15px Calibri,Carlito,sans-serif;background:none;border:0;color:var(--blu2);cursor:pointer;padding:6px 0;min-height:40px}
+.mapnote{font-size:14px;color:var(--soft)}
+@media(max-width:860px){.mapgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.news{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.herogrid,.two,.props{grid-template-columns:minmax(0,1fr)}.fig{min-height:330px}}
 @media(max-width:760px){nav{order:3;flex-basis:100%}.lang{order:2}}
@@ -121,6 +154,7 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
     <nav aria-label="Menu">
       <a href="#cui"><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span></a>
       <a href="#propuestis"><span class="fur">Propuestis</span><span class="it">Proposte</span></a>
+      <a href="#mape-sez"><span class="fur">Mape</span><span class="it">Mappa</span></a>
       <a href="#novitats"><span class="fur">Novitâts</span><span class="it">Novità</span></a>
       <a href="#aderis"><span class="fur">Aderìs</span><span class="it">Aderisci</span></a>
     </nav>
@@ -200,6 +234,34 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
       </div>
       <ul class="news" id="newslist"></ul>
       <div class="more-wrap" id="morewrap" hidden><button type="button" class="btn blu" id="more"><span class="fur">Altris novitâts</span><span class="it">Altre novità</span></button></div>
+    </div>
+  </section>
+
+  <section class="band" id="mape-sez">
+    <div class="wrap">
+      <h2><span class="fur">La Rêt sul teritori</span><span class="it">La Rete sul territorio</span></h2>
+      <p class="lead"><span class="fur">Lis associazions partners de Rêt, Comun par Comun. Frache suntun Comun par viodi cualis che a son.</span><span class="it">Le associazioni partner della Rete, Comune per Comune. Clicca su un Comune per vedere quali sono.</span></p>
+      <div class="mapgrid">
+        <div>
+          <div class="mapwrap" id="mapwrap"><svg id="mape" role="group" aria-label="Mape dai Comuns / Mappa dei Comuni"></svg><div class="tip" id="tip"></div></div>
+          <ul class="legend">
+            <li><i style="background:var(--bg)"></i><span class="fur">Nissune</span><span class="it">Nessuna</span></li>
+            <li><i style="background:#f3d58f"></i>1</li>
+            <li><i style="background:#e3a72f"></i>2–3</li>
+            <li><i style="background:#b9821a"></i><span class="fur">4 o plui</span><span class="it">4 o più</span></li>
+          </ul>
+        </div>
+        <div class="side">
+          <div class="stat" id="mstat"></div>
+          <div class="search">
+            <label for="mcir"><span class="fur">Cîr un Comun</span><span class="it">Cerca un Comune</span></label>
+            <input id="mcir" type="search" list="mlist" autocomplete="off">
+            <datalist id="mlist"></datalist>
+          </div>
+          <div class="pan" id="mpan"></div>
+          <p class="mapnote" id="mnote"></p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -355,6 +417,7 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
     document.getElementById('copied').textContent = '';
     renderNews();
     draw();
+    document.dispatchEvent(new Event('ret-lang'));
   };
 
   document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
@@ -379,6 +442,92 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
     .then(r => r.ok ? r.json() : [])
     .then(d => { news = Array.isArray(d) ? d : []; renderNews(); })
     .catch(() => renderNews());
+}
+</script>
+<script>
+{
+  const svg = document.getElementById('mape');
+  const tip = document.getElementById('tip');
+  const wrap = document.getElementById('mapwrap');
+  const pan = document.getElementById('mpan');
+  const inp = document.getElementById('mcir');
+  const L = () => document.documentElement.dataset.lang === 'it' ? 'it' : 'fur';
+  const T = {
+    fur: { stat: (a, c) => `${a} associazions<small>in ${c} Comuns dal Friûl</small>`, pick: 'Comuns cun associazions de Rêt',
+      hint: 'Frache suntun Comun te mape o cîrilu chi parsore.', none: 'Ancjemò nissune associazion de Rêt chi. La tô e podarès jessi la prime!',
+      join: 'Aderìs ae Rêt', back: '← Ducj i Comuns', out: 'Fûr de mape', upd: 'Inzornât ai', one: 'associazion', many: 'associazions', err: 'La mape no je disponibile in chest moment.' },
+    it: { stat: (a, c) => `${a} associazioni<small>in ${c} Comuni del Friuli</small>`, pick: 'Comuni con associazioni della Rete',
+      hint: 'Clicca su un Comune nella mappa o cercalo qui sopra.', none: 'Ancora nessuna associazione della Rete qui. La tua potrebbe essere la prima!',
+      join: 'Aderisci alla Rete', back: '← Tutti i Comuni', out: 'Fuori mappa', upd: 'Aggiornato al', one: 'associazione', many: 'associazioni', err: 'La mappa non è disponibile in questo momento.' }
+  };
+  const PROV = { UD: 'Udin / Udine', PN: 'Pordenon / Pordenone', GO: 'Gurize / Gorizia', VE: 'Portogruarês / Portogruarese' };
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const norm = s => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  let C = [], A = [], byC = {}, sel = null, upd = '';
+
+  const cls = n => n >= 4 ? 'a4' : n >= 2 ? 'a2' : n === 1 ? 'a1' : '';
+  const list = (as) => `<ul class="alist">${as.map(a => `<li><strong>${esc(a.n)}</strong><span>${esc([a.g, a.s].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`;
+
+  const renderPanel = () => {
+    const t = T[L()];
+    const withA = C.filter(c => byC[c.id]).sort((x, y) => byC[y.id].length - byC[x.id].length || x.n.localeCompare(y.n));
+    document.getElementById('mstat').innerHTML = t.stat(A.filter(a => a.c).length, withA.length);
+    if (sel) {
+      const c = C.find(x => x.id === sel); const as = byC[sel] || [];
+      pan.innerHTML = `<button type="button" class="back" id="mback">${esc(t.back)}</button><h3>${esc(c.n)}</h3><p class="prov">${esc(PROV[c.p] || c.p)} · ${as.length} ${esc(as.length === 1 ? t.one : t.many)}</p>` +
+        (as.length ? list(as) : `<p>${esc(t.none)}</p><a class="btn blu" href="#aderis">${esc(t.join)}</a>`);
+      document.getElementById('mback').addEventListener('click', () => pick(null));
+    } else {
+      const out = A.filter(a => !a.c);
+      pan.innerHTML = `<h3>${esc(t.pick)}</h3><p class="prov">${esc(t.hint)}</p>` +
+        `<ul class="clist">${withA.map(c => `<li><button type="button" data-id="${esc(c.id)}">${esc(c.n)}<b>${byC[c.id].length}</b></button></li>`).join('')}</ul>` +
+        (out.length ? `<h3 style="margin-top:16px">${esc(t.out)}</h3>${list(out.map(a => ({ ...a, s: [a.s, a.cr].filter(Boolean).join(' · ') })))}` : '');
+      pan.querySelectorAll('.clist button').forEach(b => b.addEventListener('click', () => pick(b.dataset.id)));
+    }
+    document.getElementById('mnote').textContent = upd ? `${t.upd} ${upd.split('-').reverse().join('/')}` : '';
+  };
+
+  const pick = id => {
+    sel = id;
+    svg.querySelectorAll('path.sel').forEach(p => p.classList.remove('sel'));
+    if (id) { const p = svg.querySelector(`path[data-id="${id}"]`); if (p) { p.classList.add('sel'); p.parentNode.appendChild(p); } }
+    renderPanel();
+  };
+
+  const draw = (geo) => {
+    svg.setAttribute('viewBox', `0 0 ${geo.w} ${geo.h}`);
+    svg.innerHTML = C.map(c => `<path d="${c.d}" data-id="${esc(c.id)}" class="${cls((byC[c.id] || []).length)}"><title>${esc(c.n)}</title></path>`).join('');
+    document.getElementById('mlist').innerHTML = C.map(c => `<option value="${esc(c.n)}"></option>`).join('');
+  };
+
+  svg.addEventListener('click', e => { const p = e.target.closest('path'); if (p) pick(p.dataset.id === sel ? null : p.dataset.id); });
+  svg.addEventListener('mousemove', e => {
+    const p = e.target.closest('path');
+    if (!p) { tip.style.opacity = 0; return; }
+    const c = C.find(x => x.id === p.dataset.id); const n = (byC[c.id] || []).length;
+    const r = wrap.getBoundingClientRect();
+    tip.textContent = n ? `${c.n} · ${n}` : c.n;
+    tip.style.left = `${e.clientX - r.left}px`; tip.style.top = `${e.clientY - r.top}px`; tip.style.opacity = 1;
+  });
+  svg.addEventListener('mouseleave', () => { tip.style.opacity = 0; });
+  inp.addEventListener('input', () => {
+    const q = norm(inp.value);
+    svg.querySelectorAll('path.hit').forEach(p => p.classList.remove('hit'));
+    if (!q) return;
+    const exact = C.find(c => norm(c.n) === q);
+    if (exact) { pick(exact.id); return; }
+    if (q.length >= 3) C.filter(c => norm(c.n).includes(q)).forEach(c => { const p = svg.querySelector(`path[data-id="${c.id}"]`); if (p) p.classList.add('hit'); });
+  });
+  document.addEventListener('ret-lang', () => { if (C.length) renderPanel(); });
+
+  Promise.all([
+    fetch('comuns.json').then(r => r.json()),
+    fetch('associazions.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : { a: [] }).catch(() => ({ a: [] }))
+  ]).then(([geo, as]) => {
+    C = geo.c || []; A = Array.isArray(as.a) ? as.a : []; upd = as.agg || '';
+    byC = {}; A.forEach(a => { if (a.c) (byC[a.c] = byC[a.c] || []).push(a); });
+    draw(geo); renderPanel();
+  }).catch(() => { pan.textContent = T[L()].err; });
 }
 </script>
 </body>
