@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rêt Furlane</title>
 <meta name="description" content="Rêt Furlane APS: la rêt des associazions furlanis par la lenghe e la comunitât furlane.">
-<link rel="icon" href="assets/logo-64.png">
+<link rel="icon" href="logo-64.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caladea:wght@700&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
@@ -117,7 +117,7 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
 
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top"><img src="assets/logo-64.png" alt="" width="44" height="44">Rêt Furlane</a>
+    <a class="brand" href="#top"><img src="logo-64.png" alt="" width="44" height="44">Rêt Furlane</a>
     <nav aria-label="Menu">
       <a href="#cui"><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span></a>
       <a href="#propuestis"><span class="fur">Propuestis</span><span class="it">Proposte</span></a>
@@ -233,7 +233,7 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
 <footer class="band">
   <div class="wrap">
     <div class="cols">
-      <div class="fbrand"><img src="assets/logo-64.png" alt="" width="64" height="64"><div><strong>Rêt Furlane APS</strong><span class="fur">Associazion di promozion sociâl</span><span class="it">Associazione di promozione sociale</span></div></div>
+      <div class="fbrand"><img src="logo-64.png" alt="" width="64" height="64"><div><strong>Rêt Furlane APS</strong><span class="fur">Associazion di promozion sociâl</span><span class="it">Associazione di promozione sociale</span></div></div>
       <div><strong><span class="fur">Contats</span><span class="it">Contatti</span></strong><a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a></div>
       <div><strong>Social</strong><a href="https://www.instagram.com/retfurlane/">Instagram @retfurlane</a></div>
     </div>
@@ -281,7 +281,7 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
       const link = safeUrl(n.link);
       const thumb = img
         ? `<img src="${esc(img)}" alt="" loading="lazy">`
-        : `<img class="mark" src="assets/logo.png" alt="">`;
+        : `<img class="mark" src="logo.png" alt="">`;
       const tags = (n.src === 'ig' ? `<span class="tag">${esc(T.ig)}</span>` : '') +
         (!own && lang === 'it' ? `<span class="tag">${esc(T.inFur)}</span>` : '');
       return `<li class="card"><div class="thumb">${thumb}</div><div class="body">` +
@@ -339,7 +339,7 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
       labels += `<text class="lab" x="${c.x}" y="${ly}" text-anchor="middle">${esc(CATS[lang][c.i])}</text>`;
     });
     const hub = `<circle cx="${cx}" cy="${cy}" r="${hubR + 7}" fill="#ffffff"/>` +
-      `<image href="assets/logo.png" x="${cx - hubR}" y="${cy - hubR}" width="${hubR * 2}" height="${hubR * 2}"/>`;
+      `<image href="logo.png" x="${cx - hubR}" y="${cy - hubR}" width="${hubR * 2}" height="${hubR * 2}"/>`;
     svg.innerHTML = lines + hubs + dots + hub + labels;
     svg.setAttribute('aria-label', lang === 'fur'
       ? 'Il logo de Rêt Furlane tal mieç, colegât a associazions di sport, culture, musiche e Pro Loco'

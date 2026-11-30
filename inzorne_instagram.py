@@ -13,9 +13,9 @@ Variabilis di ambient / Variabili d'ambiente:
   IG_ESCLUDI      peraulis che a escludin un post, separadis di virgulis (default "#nosit")
 
 Usi / Uso:
-  python scripts/inzorne_instagram.py                  lei i post e inzorne novitats.json
-  python scripts/inzorne_instagram.py --mock prove.json   prove cun dâts fints, cence internet
-  python scripts/inzorne_instagram.py --rinnove-token  rinnove il token e lu scrîf sul stdout
+  python inzorne_instagram.py                  lei i post e inzorne novitats.json
+  python inzorne_instagram.py --mock prove.json   prove cun dâts fints, cence internet
+  python inzorne_instagram.py --rinnove-token  rinnove il token e lu scrîf sul stdout
 """
 import argparse
 import json
@@ -27,7 +27,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = HERE.parent if HERE.name == "scripts" else HERE
 DATA = ROOT / "novitats.json"
 IMGDIR = ROOT / "assets" / "ig"
 VERSION = os.environ.get("IG_API_VERSION", "v26.0")
