@@ -226,17 +226,6 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
     </div>
   </section>
 
-  <section class="band" id="novitats">
-    <div class="wrap">
-      <div class="newshead">
-        <h2><span class="fur">Novitâts</span><span class="it">Novità</span></h2>
-        <a class="igl" href="https://www.instagram.com/retfurlane/"><span class="fur">Ancje su Instagram</span><span class="it">Anche su Instagram</span> @retfurlane</a>
-      </div>
-      <ul class="news" id="newslist"></ul>
-      <div class="more-wrap" id="morewrap" hidden><button type="button" class="btn blu" id="more"><span class="fur">Altris novitâts</span><span class="it">Altre novità</span></button></div>
-    </div>
-  </section>
-
   <section class="band" id="mape-sez">
     <div class="wrap">
       <h2><span class="fur">La Rêt sul teritori</span><span class="it">La Rete sul territorio</span></h2>
@@ -262,6 +251,17 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
           <p class="mapnote" id="mnote"></p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="band" id="novitats">
+    <div class="wrap">
+      <div class="newshead">
+        <h2><span class="fur">Novitâts</span><span class="it">Novità</span></h2>
+        <a class="igl" href="https://www.instagram.com/retfurlane/"><span class="fur">Ancje su Instagram</span><span class="it">Anche su Instagram</span> @retfurlane</a>
+      </div>
+      <ul class="news" id="newslist"></ul>
+      <div class="more-wrap" id="morewrap" hidden><button type="button" class="btn blu" id="more"><span class="fur">Viôt altris novitâts</span><span class="it">Vedi altre novità</span></button></div>
     </div>
   </section>
 
@@ -299,7 +299,7 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
       <div><strong><span class="fur">Contats</span><span class="it">Contatti</span></strong><a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a></div>
       <div><strong>Social</strong><a href="https://www.instagram.com/retfurlane/">Instagram @retfurlane</a></div>
     </div>
-    <p class="note"><span class="fur">Rêt Furlane APS - Plaçâl Val dal But, 8 - Riçs (Udin)</span><span class="it">Rêt Furlane APS - Piazzale Valle del But, 8 - Rizzi (Udine)</span></p>
+    <p class="note">Rêt Furlane APS - Plaçâl Val dal But, 8 - Riçs (Udin)</p>
   </div>
 </footer>
 
@@ -316,11 +316,12 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
     fur: { ig: 'Instagram', see: 'Viôt il post', inFur: 'par furlan', empty: 'Lis novitâts a rivaran ca di pôc.' },
     it: { ig: 'Instagram', see: 'Vedi il post', inFur: 'in friulano', empty: 'Le novità arriveranno a breve.' }
   };
-  const PAGE = 6;
+  const small = window.matchMedia('(max-width:600px)');
+  const PAGE = () => (small.matches ? 3 : 6);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safeUrl = u => /^(https:\/\/|assets\/)/.test(String(u || '')) ? String(u) : '';
   let lang = 'fur';
-  let shown = PAGE;
+  let shown = PAGE();
   let news = [];
   try { const s = localStorage.getItem('ret-lang'); if (s === 'it' || s === 'fur') lang = s; } catch (e) {}
 
@@ -421,7 +422,8 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
   };
 
   document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
-  document.getElementById('more').addEventListener('click', () => { shown += PAGE; renderNews(); });
+  document.getElementById('more').addEventListener('click', () => { shown += PAGE(); renderNews(); });
+  try { small.addEventListener('change', () => { shown = Math.max(PAGE(), Math.min(shown, PAGE())); renderNews(); }); } catch (e) {}
 
   document.getElementById('copy').addEventListener('click', async () => {
     const out = document.getElementById('copied');
