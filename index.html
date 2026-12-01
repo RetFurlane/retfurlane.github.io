@@ -166,6 +166,8 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
 .srcs a{color:var(--blu2);font-weight:700}
 .ok2{display:inline-block;align-self:flex-start;background:var(--blu);color:#fff;font-weight:700;font-size:15px;padding:3px 12px;border-radius:999px;margin-bottom:10px}
 .rcard .chips li{border-color:#d9c38f;background:#fff}
+.resgrid.one{grid-template-columns:minmax(0,1fr)}
+@media(min-width:861px){.resgrid.one .rcard{flex-direction:row}.resgrid.one .rphoto{flex:0 0 52%;aspect-ratio:auto;min-height:340px}}
 @media(max-width:860px){.resgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.news{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.herogrid,.two,.props{grid-template-columns:minmax(0,1fr)}.fig{min-height:330px}}
@@ -233,17 +235,7 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
     <div class="wrap">
       <h2><span class="fur">I nestris risultâts</span><span class="it">I nostri risultati</span></h2>
       <p class="lead"><span class="fur">Acuardis concrets che a puartin il furlan te vite di ogni dì.</span><span class="it">Accordi concreti che portano il friulano nella vita di ogni giorno.</span></p>
-      <div class="resgrid">
-        <article class="rcard">
-          <div class="rphoto"><img src="risultat-net.jpg" alt="" loading="lazy"></div>
-          <div class="rbody">
-            <span class="ok2"><span class="fur">Acuardi fat · Novembar 2026</span><span class="it">Accordo raggiunto · Novembre 2026</span></span>
-            <h3><span class="fur">La app des scovacis e fevelarà furlan</span><span class="it">L'app dei rifiuti parlerà friulano</span></h3>
-            <p class="fur">Cun NET e la Societât Filologjiche Furlane, la Rêt Furlane e à otignût che la app di NET pe racuelte des scovacis e sedi disponibile ancje par furlan.</p>
-            <p class="it">Con NET e la Società Filologica Friulana, la Rêt Furlane ha ottenuto che l'app di NET per la raccolta dei rifiuti sia disponibile anche in friulano.</p>
-            <div class="partners"><img src="logo-net.png" alt="NET" width="100" height="26"><ul class="chips" style="margin:0"><li><span class="fur">Societât Filologjiche Furlane</span><span class="it">Società Filologica Friulana</span></li></ul></div>
-          </div>
-        </article>
+      <div class="resgrid one">
         <article class="rcard">
           <div class="rphoto"><img src="risultat-ueb.jpg" alt="" loading="lazy"></div>
           <div class="rbody">
