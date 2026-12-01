@@ -41,6 +41,16 @@ ALIAS = {
     "meret di tombe": "Mereto di Tomba", "faedis": "Faedis",
 }
 
+# Frazions -> Comun (si pues zontâ altris; tal fuei si pues ancje scrivi "Frazion (Comun)")
+# Frazioni -> Comune (se ne possono aggiungere; nel foglio si può anche scrivere "Frazione (Comune)")
+FRAZIONS = {
+    "godia": "Udine", "rizzi": "Udine", "malisana": "Torviscosa", "blessano": "Basiliano",
+    "rivolto": "Codroipo", "castions delle mura": "Bagnaria Arsa", "ceresetto": "Martignacco",
+    "colugna": "Tavagnacco", "feletto umberto": "Tavagnacco", "lavariano": "Mortegliano",
+    "dolegnano": "San Giovanni al Natisone", "pantianicco": "Mereto di Tomba",
+    "colloredo di montalbano": "Colloredo di Monte Albano", "teor": "Rivignano Teor", "rivignano": "Rivignano Teor",
+}
+
 
 def norm(s):
     s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode()
@@ -53,12 +63,30 @@ def indis_comuns():
     idx = {}
     for c in data["c"]:
         idx[norm(c["n"])] = c["id"]
+        if c.get("f"):  # non furlan uficiâl
+            idx.setdefault(norm(c["f"]), c["id"])
         for part in re.split(r"-", c["n"]):  # nons bilengâi: "Doberdò del Lago-Doberdob"
             idx.setdefault(norm(part), c["id"])
-    for k, v in ALIAS.items():
+    for k, v in list(ALIAS.items()) + list(FRAZIONS.items()):
         if norm(v) in idx:
             idx.setdefault(norm(k), idx[norm(v)])
     return idx
+
+
+def cjate_comun(testo, idx):
+    """Cîr il Comun: non precîs, frazion, "Frazion (Comun)", o prin toc univoc ("Cervignano")."""
+    t = norm(testo)
+    if not t:
+        return None
+    if t in idx:
+        return idx[t]
+    m = re.match(r"^(.*?)\s*\((.*)\)\s*$", testo or "")
+    if m:
+        for part in (m.group(1), m.group(2)):  # prime la frazion, po il Comun tra parentesis
+            if norm(part) in idx:
+                return idx[norm(part)]
+    cand = {v for k, v in idx.items() if k.startswith(t + " ")}
+    return cand.pop() if len(cand) == 1 else None
 
 
 def lei_csv(url):
@@ -96,7 +124,7 @@ def main():
             continue
         viodudis.add(norm(non))
         comun = (r.get("Comun") or "").strip()
-        cid = idx.get(norm(comun))
+        cid = cjate_comun(comun, idx)
         if comun and not cid:
             no_cjatats.append(f"{non} ({comun})")
         out.append({"n": non, "g": (r.get("Gjenar") or "").strip(), "s": (r.get("Setor") or "").strip(),

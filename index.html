@@ -460,7 +460,8 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
       hint: 'Clicca su un Comune nella mappa o cercalo qui sopra.', none: 'Ancora nessuna associazione della Rete qui. La tua potrebbe essere la prima!',
       join: 'Aderisci alla Rete', back: '← Tutti i Comuni', out: 'Fuori mappa', upd: 'Aggiornato al', one: 'associazione', many: 'associazioni', err: 'La mappa non è disponibile in questo momento.' }
   };
-  const PROV = { UD: 'Udin / Udine', PN: 'Pordenon / Pordenone', GO: 'Gurize / Gorizia', VE: 'Portogruarês / Portogruarese' };
+  const PROV = { UD: 'Provincie di Udin', PN: 'Provincie di Pordenon', GO: 'Provincie di Gurize', VE: 'Portogruarês' };
+  const nm = c => c.f || c.n;
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const norm = s => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   let C = [], A = [], byC = {}, sel = null, upd = '';
@@ -470,17 +471,17 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
 
   const renderPanel = () => {
     const t = T[L()];
-    const withA = C.filter(c => byC[c.id]).sort((x, y) => byC[y.id].length - byC[x.id].length || x.n.localeCompare(y.n));
-    document.getElementById('mstat').innerHTML = t.stat(A.filter(a => a.c).length, withA.length);
+    const withA = C.filter(c => byC[c.id]).sort((x, y) => byC[y.id].length - byC[x.id].length || nm(x).localeCompare(nm(y)));
+    document.getElementById('mstat').innerHTML = t.stat(A.length, withA.length);
     if (sel) {
       const c = C.find(x => x.id === sel); const as = byC[sel] || [];
-      pan.innerHTML = `<button type="button" class="back" id="mback">${esc(t.back)}</button><h3>${esc(c.n)}</h3><p class="prov">${esc(PROV[c.p] || c.p)} · ${as.length} ${esc(as.length === 1 ? t.one : t.many)}</p>` +
+      pan.innerHTML = `<button type="button" class="back" id="mback">${esc(t.back)}</button><h3>${esc(nm(c))}</h3><p class="prov">${esc(PROV[c.p] || c.p)} · ${as.length} ${esc(as.length === 1 ? t.one : t.many)}</p>` +
         (as.length ? list(as) : `<p>${esc(t.none)}</p><a class="btn blu" href="#aderis">${esc(t.join)}</a>`);
       document.getElementById('mback').addEventListener('click', () => pick(null));
     } else {
       const out = A.filter(a => !a.c);
       pan.innerHTML = `<h3>${esc(t.pick)}</h3><p class="prov">${esc(t.hint)}</p>` +
-        `<ul class="clist">${withA.map(c => `<li><button type="button" data-id="${esc(c.id)}">${esc(c.n)}<b>${byC[c.id].length}</b></button></li>`).join('')}</ul>` +
+        `<ul class="clist">${withA.map(c => `<li><button type="button" data-id="${esc(c.id)}">${esc(nm(c))}<b>${byC[c.id].length}</b></button></li>`).join('')}</ul>` +
         (out.length ? `<h3 style="margin-top:16px">${esc(t.out)}</h3>${list(out.map(a => ({ ...a, s: [a.s, a.cr].filter(Boolean).join(' · ') })))}` : '');
       pan.querySelectorAll('.clist button').forEach(b => b.addEventListener('click', () => pick(b.dataset.id)));
     }
@@ -496,8 +497,8 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
 
   const draw = (geo) => {
     svg.setAttribute('viewBox', `0 0 ${geo.w} ${geo.h}`);
-    svg.innerHTML = C.map(c => `<path d="${c.d}" data-id="${esc(c.id)}" class="${cls((byC[c.id] || []).length)}"><title>${esc(c.n)}</title></path>`).join('');
-    document.getElementById('mlist').innerHTML = C.map(c => `<option value="${esc(c.n)}"></option>`).join('');
+    svg.innerHTML = C.map(c => `<path d="${c.d}" data-id="${esc(c.id)}" class="${cls((byC[c.id] || []).length)}"><title>${esc(nm(c))}</title></path>`).join('');
+    document.getElementById('mlist').innerHTML = C.slice().sort((x, y) => nm(x).localeCompare(nm(y))).map(c => `<option value="${esc(nm(c))}">${c.f ? esc(c.n) : ''}</option>`).join('');
   };
 
   svg.addEventListener('click', e => { const p = e.target.closest('path'); if (p) pick(p.dataset.id === sel ? null : p.dataset.id); });
@@ -506,7 +507,7 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
     if (!p) { tip.style.opacity = 0; return; }
     const c = C.find(x => x.id === p.dataset.id); const n = (byC[c.id] || []).length;
     const r = wrap.getBoundingClientRect();
-    tip.textContent = n ? `${c.n} · ${n}` : c.n;
+    tip.textContent = n ? `${nm(c)} · ${n}` : nm(c);
     tip.style.left = `${e.clientX - r.left}px`; tip.style.top = `${e.clientY - r.top}px`; tip.style.opacity = 1;
   });
   svg.addEventListener('mouseleave', () => { tip.style.opacity = 0; });
@@ -514,9 +515,9 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
     const q = norm(inp.value);
     svg.querySelectorAll('path.hit').forEach(p => p.classList.remove('hit'));
     if (!q) return;
-    const exact = C.find(c => norm(c.n) === q);
+    const exact = C.find(c => norm(nm(c)) === q || norm(c.n) === q);
     if (exact) { pick(exact.id); return; }
-    if (q.length >= 3) C.filter(c => norm(c.n).includes(q)).forEach(c => { const p = svg.querySelector(`path[data-id="${c.id}"]`); if (p) p.classList.add('hit'); });
+    if (q.length >= 3) C.filter(c => norm(nm(c)).includes(q) || norm(c.n).includes(q)).forEach(c => { const p = svg.querySelector(`path[data-id="${c.id}"]`); if (p) p.classList.add('hit'); });
   });
   document.addEventListener('ret-lang', () => { if (C.length) renderPanel(); });
 
