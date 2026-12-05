@@ -1,5 +1,5 @@
 {
- "agg": "2026-12-01",
+ "agg": "2026-12-05",
  "a": [
   {
    "n": "APD RIZZI UDINE",
@@ -364,6 +364,13 @@
    "s": "Calcio",
    "c": "030126",
    "cr": "Treppo Grande"
+  },
+  {
+   "n": "U.S.Amaro",
+   "g": "ASD",
+   "s": "Balon",
+   "c": "030002",
+   "cr": "Amaro"
   },
   {
    "n": "UEB CIVIDALE",
