@@ -52,10 +52,10 @@ jobs:
           RET_CSV_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRXOdwG6Rb6LddEQP144EO_l1W31F7uUC65i8UDncigXA_JshegitEcRcm0vSY3H_sGh3yYwDQDfmnS/pub?gid=790669558&single=true&output=csv"
         run: python inzorne_associazions.py
 
-      - name: Lei l'agjende (schede Agjende)
+      - name: Lei l'agjende (schede Agjende + modul Agjende furlane)
         continue-on-error: true
         env:
-          AGJENDE_CSV_URL: ""   # colegament CSV de schede Agjende publicade sul web
+          AGJENDE_CSV_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRXOdwG6Rb6LddEQP144EO_l1W31F7uUC65i8UDncigXA_JshegitEcRcm0vSY3H_sGh3yYwDQDfmnS/pub?gid=170077163&single=true&output=csv https://docs.google.com/spreadsheets/d/e/2PACX-1vRHG9R0GyeSNG4gfXIkOWs02H-JcvGS_K4mnk0q-BkvTnoAYU2HUfMtEjXPDPZFze2veW7naaYsufl2/pub?gid=93797798&single=true&output=csv"
         run: python inzorne_agjende.py
 
       - name: Salve lis novitâts tal archivi
