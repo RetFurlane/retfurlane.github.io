@@ -89,6 +89,21 @@ def cjate_comun(testo, idx):
     return cand.pop() if len(cand) == 1 else None
 
 
+def slug(s):
+    """Non dal file dal logo: «ASD Pallavolo Faedis» -> «asd-pallavolo-faedis»."""
+    return norm(s).replace(" ", "-")
+
+
+def social(v, kind):
+    """Al ten dome colegaments vêrs (https://…) o non utent Instagram scrit cun @."""
+    v = (v or "").strip()
+    if re.match(r"^https?://", v, re.I):
+        return v
+    if kind == "instagram" and re.fullmatch(r"@[A-Za-z0-9._]{2,30}", v):
+        return "https://www.instagram.com/" + v[1:] + "/"
+    return ""
+
+
 def lei_csv(url):
     req = urllib.request.Request(url, headers={"User-Agent": "ret-furlane-sit"})
     with urllib.request.urlopen(req, timeout=60) as r:
@@ -128,7 +143,8 @@ def main():
         if comun and not cid:
             no_cjatats.append(f"{non} ({comun})")
         out.append({"n": non, "g": (r.get("Gjenar") or "").strip(), "s": (r.get("Setor") or "").strip(),
-                    "c": cid, "cr": comun})
+                    "c": cid, "cr": comun, "id": slug(non),
+                    "fb": social(r.get("Facebook"), "facebook"), "ig": social(r.get("Instagram"), "instagram")})
     out.sort(key=lambda x: norm(x["n"]))
 
     try:

@@ -1,0 +1,194 @@
+/* Rêt Furlane – stîl comun */
+/* VOICE institutional and warm: the public face of an association, same voice as its own decks
+   IDEA the Rêt's presentation "Il furlan vuê": navy title slides, white content slides, pale blue cards, gold accents
+   PICTURE the logo at the centre of a living network of sport, culture, music and Pro Loco clusters, on navy
+   COLOUR navy #1E3F86 dominant, white and pale blue #EEF2FA support, gold #E3A72F accent, cream #F6E3B4 callouts
+   TYPE Cambria (Caladea) 700 for titles + Calibri (Carlito) for text, as in the deck
+   LAYOUT navy hero: title across the top, network wide beneath with a cream callout beside; phone: title, network, callout */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10162a);--ink:light-dark(#1a2238,#e8edf9);--head:light-dark(#1e3f86,#b3c7f2);--soft:light-dark(#5b6475,#a3acbf);--card:light-dark(#eef2fa,#19223f);--line:light-dark(#d5dcea,#2a3558);--blu:#1e3f86;--blu2:#2e6bc6;--oro:#e3a72f;--crem:#f6e3b4;--dk:#1a2238;--lt:#ffffff}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Calibri,Carlito,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+html[data-lang=fur] .it,html[data-lang=it] .fur{display:none}
+a{color:inherit}
+img{max-width:100%}
+h1,h2,h3{font-family:Cambria,Caladea,Georgia,serif;font-weight:700;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,5.6vw,68px);max-width:16ch;margin-bottom:clamp(20px,3vw,34px);color:#fff}
+h2{font-size:clamp(32px,3.8vw,46px);margin-bottom:16px;color:var(--head)}
+h3{font-size:23px;margin-bottom:8px;color:var(--head)}
+p{margin:0 0 12px;max-width:66ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.bar{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding-block:8px}
+.brand{display:flex;align-items:center;gap:10px;font:700 23px/1 Cambria,Caladea,Georgia,serif;color:var(--head);text-decoration:none;margin-right:auto}
+.brand img{width:44px;height:44px;flex:none}
+nav{display:flex;gap:2px 20px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:700;padding:10px 0}
+nav a:hover{color:var(--blu2);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.lang{display:flex;border:2px solid var(--head);border-radius:999px;overflow:hidden;flex:none}
+.lang button{font:700 15px Calibri,Carlito,sans-serif;border:0;background:transparent;color:var(--head);padding:0 14px;min-height:40px;min-width:48px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--head);color:var(--bg)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+.hero{background:var(--blu);color:#fff}
+.sub{color:var(--oro);font-size:clamp(19px,1.8vw,23px);font-weight:700;margin:-14px 0 clamp(20px,3vw,32px)}
+.herogrid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(16px,2.4vw,28px)}
+.fig{position:relative;min-height:420px;background:#183574;border-radius:10px;overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+#net .l{stroke:#fff;stroke-width:1.2;opacity:.38}
+#net .x{stroke:#fff;stroke-width:1.2;stroke-dasharray:3 5;opacity:.35}
+#net .h{stroke:#fff;stroke-width:2.5;opacity:.85}
+#net .f{stroke:var(--oro);stroke-width:3;stroke-dasharray:6 26;animation:flow 2.4s linear infinite}
+#net .lab{font:700 19px Cambria,Caladea,Georgia,serif;fill:#fff;paint-order:stroke;stroke:#183574;stroke-width:6px;stroke-linejoin:round}
+@keyframes flow{to{stroke-dashoffset:-64}}
+@media(prefers-reduced-motion:reduce){#net .f{animation:none}}
+.panel{background:var(--crem);color:var(--dk);padding:clamp(22px,3vw,34px);border-radius:10px;display:flex;flex-direction:column;gap:20px}
+.panel p{font-size:20px;line-height:1.45;margin:0}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--oro);color:var(--dk);border:2px solid var(--oro);cursor:pointer;font-size:17px;font-family:inherit}
+.btn.blu{background:var(--blu);border-color:var(--blu);color:#fff}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn:hover{filter:brightness(1.07)}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.lead{font-size:20px}
+.boxes{display:grid;gap:12px}
+.box{background:var(--card);border-radius:10px;padding:18px 22px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.ico{width:44px;height:44px;border-radius:50%;background:var(--blu);display:grid;place-items:center}
+.ico svg{width:22px;height:22px}
+.box strong{display:block;font:700 22px/1.15 Cambria,Caladea,Georgia,serif;color:var(--head);margin-bottom:3px}
+.box div>span{display:block}
+.pale{background:var(--card)}
+.props{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:10px}
+.prop{background:var(--bg);border-radius:10px;padding:clamp(20px,2.6vw,30px)}
+.status{display:inline-block;background:var(--crem);color:var(--dk);font-weight:700;font-size:15px;padding:3px 12px;border-radius:999px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:14px 0 0}
+.chips li{border:2px solid var(--line);border-radius:999px;padding:3px 12px;font-weight:700;font-size:15px}
+.newshead{display:flex;justify-content:space-between;align-items:baseline;gap:8px 20px;flex-wrap:wrap}
+.igl{font-weight:700;color:var(--head)}
+.news{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.card{background:var(--card);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{aspect-ratio:1/1;background:var(--blu);display:grid;place-items:center;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .mark{width:38%;height:auto;opacity:.95}
+.body{padding:16px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:15px;color:var(--soft);font-weight:700}
+.tag{background:var(--bg);color:var(--head);border-radius:999px;padding:1px 10px}
+.body h3{font-size:22px;margin:0}
+.body p{margin:0;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.body a.more{margin-top:auto;padding-top:6px;font-weight:700;color:var(--blu2)}
+.more-wrap{margin-top:22px}
+.empty{padding:22px;background:var(--card);border-radius:10px}
+.navy{background:var(--blu);color:#fff}
+.navy h2{color:#fff}
+.navy .chips li{border-color:var(--oro);color:var(--oro)}
+.steps{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:center;background:#183574;border-radius:10px;padding:14px 18px;font-size:18px}
+.steps svg{width:44px;height:44px}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:18px}
+.mail a{font-weight:700;font-size:19px;overflow-wrap:anywhere}
+.copy{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;font:700 15px Calibri,Carlito,sans-serif;cursor:pointer}
+.ok{color:var(--oro);font-weight:700}
+footer{background:var(--dk);color:#e8edf9}
+footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+footer strong{display:block;font:700 20px/1.2 Cambria,Caladea,Georgia,serif;margin-bottom:4px;color:#fff}
+.fbrand{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center}
+.fbrand img{width:64px;height:64px}
+footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-size:14px;color:#a3acbf}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start;margin-top:8px}
+.mapwrap{position:relative;background:var(--card);border-radius:10px;padding:clamp(8px,1.5vw,16px)}
+#mape{display:block;width:100%;height:auto}
+#mape path{fill:var(--bg);stroke:var(--line);stroke-width:.8;cursor:pointer;transition:fill .15s}
+#mape path.a1{fill:#f3d58f}
+#mape path.a2{fill:#e3a72f}
+#mape path.a4{fill:#b9821a}
+#mape path:hover{stroke:var(--blu);stroke-width:2}
+#mape path.sel{fill:var(--blu);stroke:var(--blu)}
+#mape path.hit{stroke:var(--blu2);stroke-width:2.4}
+.tip{position:absolute;pointer-events:none;background:var(--dk);color:#fff;font-size:15px;font-weight:700;padding:5px 10px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-130%);opacity:0;transition:opacity .1s}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;margin:10px 4px 2px;padding:0;font-size:15px;color:var(--soft);font-weight:700}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid var(--line)}
+.side{display:flex;flex-direction:column;gap:14px}
+.stat{font:700 clamp(26px,3vw,34px)/1.1 Cambria,Caladea,Georgia,serif;color:var(--head)}
+.stat small{display:block;font:400 16px Calibri,Carlito,sans-serif;color:var(--soft);margin-top:4px}
+.search label{display:block;font-weight:700;margin-bottom:6px}
+.search input{width:100%;min-height:46px;font:17px Calibri,Carlito,sans-serif;padding:0 14px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.search input:focus{outline:3px solid var(--oro);outline-offset:1px;border-color:var(--blu)}
+.pan{background:var(--card);border-radius:10px;padding:18px 20px}
+.pan h3{margin-bottom:6px}
+.pan .prov{color:var(--soft);font-weight:700;font-size:15px;margin-bottom:10px}
+.alist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.alist li{background:var(--bg);border-radius:8px;padding:10px 14px}
+.alist strong{display:block}
+.alist span{font-size:15px;color:var(--soft)}
+.clist{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.clist button{font:700 15px Calibri,Carlito,sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.clist button:hover{border-color:var(--blu)}
+.clist b{color:var(--head);margin-left:4px}
+.back{align-self:flex-start;font:700 15px Calibri,Carlito,sans-serif;background:none;border:0;color:var(--blu2);cursor:pointer;padding:6px 0;min-height:40px}
+.mapnote{font-size:14px;color:var(--soft)}
+@media(max-width:860px){.mapgrid{grid-template-columns:minmax(0,1fr)}}
+.res{background:var(--crem);color:var(--dk)}
+.res h2{color:var(--blu)}
+.resgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:10px}
+.rcard{background:#fffaf0;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(26,34,56,.08)}
+.rphoto{aspect-ratio:16/9;background:#1e3f86;overflow:hidden}
+.rphoto img{width:100%;height:100%;object-fit:cover;display:block}
+.rbody{padding:clamp(18px,2.4vw,28px);display:flex;flex-direction:column;flex:1}
+.rcard h3{color:var(--blu);font-size:clamp(22px,2.2vw,27px)}
+.rcard p{margin:0 0 10px}
+.partners{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:auto;padding-top:8px}
+.partners img{height:26px;width:auto;display:block}
+.srcs{font-size:15px;color:#5b6475;margin-top:12px}
+.srcs a{color:var(--blu2);font-weight:700}
+.ok2{display:inline-block;align-self:flex-start;background:var(--blu);color:#fff;font-weight:700;font-size:15px;padding:3px 12px;border-radius:999px;margin-bottom:10px}
+.rcard .chips li{border-color:#d9c38f;background:#fff}
+.resgrid.one{grid-template-columns:minmax(0,1fr)}
+@media(min-width:861px){.resgrid.one .rcard{flex-direction:row}.resgrid.one .rphoto{flex:0 0 52%;aspect-ratio:auto;min-height:340px}}
+@media(max-width:860px){.resgrid{grid-template-columns:minmax(0,1fr)}}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
+.filt button{font:700 15px Calibri,Carlito,sans-serif;min-height:40px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--blu);border-color:var(--blu);color:#fff}
+.pwall{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.pcard{background:var(--bg);border-radius:10px;padding:14px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center}
+.plogo{width:56px;height:56px;border-radius:50%;overflow:hidden;background:#fff;border:1px solid var(--line);display:grid;place-items:center}
+.plogo img{width:100%;height:100%;object-fit:contain}
+.pini{width:56px;height:56px;border-radius:50%;background:var(--blu);color:#fff;display:grid;place-items:center;font:700 18px Cambria,Caladea,Georgia,serif}
+.pcard strong{display:block;font-size:16px;line-height:1.25;overflow-wrap:anywhere}
+.pcard small{display:block;color:var(--soft);font-size:14px;margin-top:2px}
+.psoc{display:flex;gap:10px;margin-top:4px}
+.psoc a{font-size:14px;font-weight:700;color:var(--blu2)}
+.pmore{margin-top:18px}
+.agj{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:12px}
+.agj li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center;background:var(--card);border-radius:10px;padding:14px 18px}
+.agd{background:var(--blu);color:#fff;border-radius:8px;text-align:center;padding:8px 4px;line-height:1.05}
+.agd b{display:block;font:700 34px Cambria,Caladea,Georgia,serif}
+.agd span{display:block;font-size:14px;font-weight:700;color:var(--oro);margin-top:2px}
+.agj h3{margin:0 0 4px;font-size:22px}
+.agj p{margin:0;color:var(--soft);font-weight:700;font-size:15px}
+.agj a{font-weight:700;color:var(--blu2)}
+.agempty{background:var(--card);border-radius:10px;padding:18px 20px}
+@media(max-width:1000px){.pwall{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.pwall{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.pwall{grid-template-columns:minmax(0,1fr)}.agj li{grid-template-columns:72px minmax(0,1fr);gap:12px}.agd b{font-size:28px}}
+@media(max-width:900px){.news{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.herogrid,.two,.props{grid-template-columns:minmax(0,1fr)}.fig{min-height:330px}}
+@media(max-width:760px){nav{order:3;flex-basis:100%}.lang{order:2}}
+@media(max-width:600px){.news{grid-template-columns:minmax(0,1fr)}footer .cols{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}}
+
+nav a[aria-current=page]{color:var(--blu2);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.phead{background:var(--blu);color:#fff;padding-block:clamp(28px,4vw,48px)}
+.phead h1{margin:0 0 8px;font-size:clamp(36px,5vw,58px)}
+.phead p{color:#dfe6f6;font-size:19px;margin:0}
+.seeall{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-weight:700;color:var(--blu2);font-size:18px}
+.hnumband{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hnum{display:flex;gap:clamp(20px,4vw,48px);flex-wrap:wrap}
+.hnum div{min-width:0}
+.hnum b{display:block;font:700 clamp(54px,7vw,84px)/1 Cambria,Caladea,Georgia,serif;color:var(--blu)}
+.hnum span{display:block;font-weight:700;color:var(--soft);font-size:18px;margin-top:4px}
+.hmapimg{display:block;border-radius:10px;overflow:hidden;background:var(--card);padding:10px}
+.hmapimg svg{display:block;width:100%;height:auto}
+.hmapimg path{fill:var(--bg);stroke:var(--line);stroke-width:.8}
+.hmapimg path.on{fill:#e3a72f;stroke:#b9821a}
+@media(max-width:860px){.hnumband{grid-template-columns:minmax(0,1fr)}}
