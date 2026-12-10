@@ -4,7 +4,7 @@
   {
    "n": "APD RIZZI UDINE",
    "g": "",
-   "s": "Pallavolo",
+   "s": "Bale a svual",
    "c": "030129",
    "cr": "Udine",
    "id": "apd-rizzi-udine",
@@ -14,7 +14,7 @@
   {
    "n": "APE FUN CLUB PANTIANICCO",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": "030058",
    "cr": "Mereto di Tomba",
    "id": "ape-fun-club-pantianicco",
@@ -24,7 +24,7 @@
   {
    "n": "ASF",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": "030129",
    "cr": "Udine",
    "id": "asf",
@@ -34,7 +34,7 @@
   {
    "n": "ASS.CULT.F.A.M. FURLANS A MANETE",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": "030101",
    "cr": "San Giovanni al Natisone",
    "id": "ass-cult-f-a-m-furlans-a-manete",
@@ -44,7 +44,7 @@
   {
    "n": "ASS.CULT.INNIO'",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": "030083",
    "cr": "Premariacco",
    "id": "ass-cult-innio",
@@ -54,7 +54,7 @@
   {
    "n": "ASU 1875",
    "g": "",
-   "s": "Ginnastica",
+   "s": "Gjinastiche",
    "c": "030129",
    "cr": "Udine",
    "id": "asu-1875",
@@ -64,7 +64,7 @@
   {
    "n": "ATLETICA 2000",
    "g": "",
-   "s": "Atletica",
+   "s": "Atletiche",
    "c": "030027",
    "cr": "Codroipo",
    "id": "atletica-2000",
@@ -74,7 +74,7 @@
   {
    "n": "BLESSANESE",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030009",
    "cr": "(Basiliano",
    "id": "blessanese",
@@ -84,7 +84,7 @@
   {
    "n": "BLU TEAM",
    "g": "",
-   "s": "Pallavolo",
+   "s": "Bale a svual",
    "c": "030074",
    "cr": "Pavia di Udine",
    "id": "blu-team",
@@ -94,7 +94,7 @@
   {
    "n": "BOCCIOFILA DEL VARMO",
    "g": "",
-   "s": "Altri sport",
+   "s": "Altris sports",
    "c": "030130",
    "cr": "Varmo",
    "id": "bocciofila-del-varmo",
@@ -104,7 +104,7 @@
   {
    "n": "BORDANO",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030012",
    "cr": "Bordano",
    "id": "bordano",
@@ -114,7 +114,7 @@
   {
    "n": "CAI CERVIGNANO",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": "030023",
    "cr": "Cervignano del Friuli",
    "id": "cai-cervignano",
@@ -124,7 +124,7 @@
   {
    "n": "CDA VOLLEY",
    "g": "",
-   "s": "Pallavolo",
+   "s": "Bale a svual",
    "c": "030114",
    "cr": "Talmassons",
    "id": "cda-volley",
@@ -134,7 +134,7 @@
   {
    "n": "CHEI DI CULUGNE",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": "030118",
    "cr": "Tavagnacco",
    "id": "chei-di-culugne",
@@ -144,7 +144,7 @@
   {
    "n": "CIRC.CULTUR.RICR TRIVIGNANO",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": "030128",
    "cr": "Trivignano Udinese",
    "id": "circ-cultur-ricr-trivignano",
@@ -154,7 +154,7 @@
   {
    "n": "CJARLINSMUZANE",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030018",
    "cr": "Carlino",
    "id": "cjarlinsmuzane",
@@ -164,7 +164,7 @@
   {
    "n": "CODROIPO",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030027",
    "cr": "Codroipo",
    "id": "codroipo",
@@ -174,7 +174,7 @@
   {
    "n": "COLLOREDO DI M.",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030028",
    "cr": "Colloredo di Montalbano",
    "id": "colloredo-di-m",
@@ -184,7 +184,7 @@
   {
    "n": "COMETA AZZURRA",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030114",
    "cr": "Talmassons",
    "id": "cometa-azzurra",
@@ -194,7 +194,7 @@
   {
    "n": "COMUNALE POCENIA",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030075",
    "cr": "Pocenia",
    "id": "comunale-pocenia",
@@ -204,7 +204,7 @@
   {
    "n": "DEPORTIVO JUNIOR",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030118",
    "cr": "Tavagnacco",
    "id": "deportivo-junior",
@@ -214,7 +214,7 @@
   {
    "n": "DOLEGNANO",
    "g": "",
-   "s": "Pattinaggio",
+   "s": "Patinaç",
    "c": "030101",
    "cr": "San Giovanni al Natisone",
    "id": "dolegnano",
@@ -244,7 +244,7 @@
   {
    "n": "FOGOLAR FURLAN BUENOS AIRES",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": null,
    "cr": "Buenos Aires",
    "id": "fogolar-furlan-buenos-aires",
@@ -254,7 +254,7 @@
   {
    "n": "FRIÛL81 SOFTBALL",
    "g": "",
-   "s": "Altri sport",
+   "s": "Altris sports",
    "c": "030008",
    "cr": "Bagnaria Arsa",
    "id": "friul81-softball",
@@ -264,7 +264,7 @@
   {
    "n": "FULGOR GODIA",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030129",
    "cr": "Udine",
    "id": "fulgor-godia",
@@ -274,7 +274,7 @@
   {
    "n": "GIOVENTU' MANIAGHESE CALCIO AMATORI",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "093025",
    "cr": "Maniago",
    "id": "gioventu-maniaghese-calcio-amatori",
@@ -294,7 +294,7 @@
   {
    "n": "IST LADIN FURLAN",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": "030109",
    "cr": "Sedegliano",
    "id": "ist-ladin-furlan",
@@ -304,7 +304,7 @@
   {
    "n": "LAME FRIULANE",
    "g": "",
-   "s": "Scherma",
+   "s": "Scherme",
    "c": "030099",
    "cr": "San Daniele del Friuli",
    "id": "lame-friulane",
@@ -314,7 +314,7 @@
   {
    "n": "LIBERTAS CERESETTO",
    "g": "",
-   "s": "Altri sport",
+   "s": "Altris sports",
    "c": "030057",
    "cr": "Martignacco",
    "id": "libertas-ceresetto",
@@ -324,7 +324,7 @@
   {
    "n": "LIBERTAS FRIUL PALMANOVA",
    "g": "",
-   "s": "Atletica",
+   "s": "Atletiche",
    "c": "030070",
    "cr": "Palmanova",
    "id": "libertas-friul-palmanova",
@@ -334,7 +334,7 @@
   {
    "n": "MADRACS",
    "g": "",
-   "s": "Altri sport",
+   "s": "Altris sports",
    "c": "030129",
    "cr": "Udine",
    "id": "madracs",
@@ -344,7 +344,7 @@
   {
    "n": "MALISANA",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030123",
    "cr": "Torviscosa",
    "id": "malisana",
@@ -354,7 +354,7 @@
   {
    "n": "MERETO CALCIO",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030058",
    "cr": "Mereto di Tomba",
    "id": "mereto-calcio",
@@ -364,7 +364,7 @@
   {
    "n": "MOGGESE",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030059",
    "cr": "Moggio Udinese",
    "id": "moggese",
@@ -374,7 +374,7 @@
   {
    "n": "NIU' TEAM",
    "g": "",
-   "s": "Atletica",
+   "s": "Atletiche",
    "c": "030118",
    "cr": "Tavagnacco",
    "id": "niu-team",
@@ -384,7 +384,7 @@
   {
    "n": "OVARESE",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030067",
    "cr": "Ovaro",
    "id": "ovarese",
@@ -394,7 +394,7 @@
   {
    "n": "PAGNACCO",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030068",
    "cr": "Pagnacco",
    "id": "pagnacco",
@@ -414,7 +414,7 @@
   {
    "n": "PÊL E PLUME",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": "030010",
    "cr": "Bertiolo",
    "id": "pel-e-plume",
@@ -424,7 +424,7 @@
   {
    "n": "PINTE & SPALTI",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": "030123",
    "cr": "Torviscosa",
    "id": "pinte-spalti",
@@ -434,7 +434,7 @@
   {
    "n": "PRO LOCO TEOR",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": "030188",
    "cr": "Rivignano Teor",
    "id": "pro-loco-teor",
@@ -454,7 +454,7 @@
   {
    "n": "RIVOLTO",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030027",
    "cr": "Codroipo",
    "id": "rivolto",
@@ -474,7 +474,7 @@
   {
    "n": "RYUGIN JU JITSU",
    "g": "",
-   "s": "Altri sport",
+   "s": "Altris sports",
    "c": "030027",
    "cr": "Codroipo",
    "id": "ryugin-ju-jitsu",
@@ -484,7 +484,7 @@
   {
    "n": "SANTA MARIA LA LONGA",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030104",
    "cr": "Santa Maria la Longa",
    "id": "santa-maria-la-longa",
@@ -494,7 +494,7 @@
   {
    "n": "SHIN DOJO FRIULI",
    "g": "",
-   "s": "Altri sport",
+   "s": "Altris sports",
    "c": "030010",
    "cr": "Bertiolo",
    "id": "shin-dojo-friuli",
@@ -504,7 +504,7 @@
   {
    "n": "SPILIMBERGO",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "093044",
    "cr": "Spilimbergo",
    "id": "spilimbergo",
@@ -524,7 +524,7 @@
   {
    "n": "TREPPO GRANDE",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030126",
    "cr": "Treppo Grande",
    "id": "treppo-grande",
@@ -544,7 +544,7 @@
   {
    "n": "UEB CIVIDALE",
    "g": "",
-   "s": "Basket",
+   "s": "Bale tal zei",
    "c": "030026",
    "cr": "Cividale del Friuli",
    "id": "ueb-cividale",
@@ -554,7 +554,7 @@
   {
    "n": "UNION MARTIGNACCO",
    "g": "",
-   "s": "Calcio",
+   "s": "Balon",
    "c": "030057",
    "cr": "Martignacco",
    "id": "union-martignacco",
@@ -564,7 +564,7 @@
   {
    "n": "US LAVARIANESE",
    "g": "",
-   "s": "Atletica",
+   "s": "Atletiche",
    "c": "030062",
    "cr": "Mortegliano",
    "id": "us-lavarianese",
@@ -574,7 +574,7 @@
   {
    "n": "VESPA CLUB UDINE",
    "g": "",
-   "s": "Cultura / associazionismo",
+   "s": "Culture / associazionisim",
    "c": "030129",
    "cr": "Udine",
    "id": "vespa-club-udine",
@@ -584,7 +584,7 @@
   {
    "n": "ZIO PINO BASKIN",
    "g": "",
-   "s": "Altri sport",
+   "s": "Altris sports",
    "c": "030129",
    "cr": "Udine",
    "id": "zio-pino-baskin",
