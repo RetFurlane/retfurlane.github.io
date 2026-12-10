@@ -15,6 +15,12 @@
   const cat = a => {
     const t = norm(a.n + ' ' + a.s + ' ' + a.g);
     if (/pro loco/.test(t)) return 'pro';
+    const s = norm(a.s);
+    if (s) {
+      if (/music|bande|banda|coro|cor |orchestr/.test(s)) return 'mus';
+      if (/cultur|associazion/.test(s)) return 'cult';
+      return 'sport';
+    }
     if (/music|bande|banda|coro|cor |orchestr/.test(t)) return 'mus';
     if (/cultur|associazion|fogol|ladin|club/.test(t)) return 'cult';
     return 'sport';
