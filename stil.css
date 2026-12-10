@@ -168,6 +168,11 @@ footer .note{margin-top:28px;padding-top:14px;border-top:1px solid #333d5c;font-
 .agj h3{margin:0 0 4px;font-size:22px}
 .agj p{margin:0;color:var(--soft);font-weight:700;font-size:15px}
 .agj a{font-weight:700;color:var(--blu2)}
+.agj li.conimg{grid-template-columns:96px minmax(0,1fr) 180px}
+.agj .agdesc{font-weight:400;color:var(--ink,#1A2238);margin:6px 0 4px;font-size:15px}
+.agimg{display:block;border-radius:8px;overflow:hidden;align-self:stretch}
+.agimg img{display:block;width:100%;height:100%;max-height:200px;object-fit:cover}
+@media(max-width:700px){.agj li.conimg{grid-template-columns:72px minmax(0,1fr)}.agimg{grid-column:1/-1}.agimg img{max-height:260px}}
 .agempty{background:var(--card);border-radius:10px;padding:18px 20px}
 @media(max-width:1000px){.pwall{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.pwall{grid-template-columns:repeat(2,minmax(0,1fr))}}

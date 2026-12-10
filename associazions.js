@@ -78,9 +78,12 @@
       const [y, m, d] = e.d.split('-');
       const title = L() === 'it' ? (e.it || e.fur) : e.fur;
       const link = safe(e.link);
-      return `<li><div class="agd"><b>${Number(d)}</b><span>${esc(t.mesi[Number(m) - 1])} ${esc(y)}</span></div><div>` +
+      const img = /^agjende\/[\w.\-]+$/.test(String(e.img || '')) ? e.img : safe(e.img);
+      return `<li class="${img ? 'conimg' : ''}"><div class="agd"><b>${Number(d)}</b><span>${esc(t.mesi[Number(m) - 1])} ${esc(y)}</span></div><div>` +
         `<h3>${esc(title)}</h3><p>${esc([e.h, e.luc, e.org].filter(Boolean).join(' · '))}</p>` +
-        (link ? `<a href="${esc(link)}">${esc(t.agMore)}</a>` : '') + `</div></li>`;
+        (e.desc ? `<p class="agdesc">${esc(e.desc)}</p>` : '') +
+        (link ? `<a href="${esc(link)}">${esc(t.agMore)}</a>` : '') + `</div>` +
+        (img ? `<a class="agimg" href="${esc(img)}" target="_blank" rel="noopener"><img src="${esc(img)}" alt="${esc(title)}" loading="lazy" onerror="this.closest('.agimg').remove()"></a>` : '') + `</li>`;
     }).join('');
   };
 

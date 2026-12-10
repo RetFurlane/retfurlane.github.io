@@ -6,7 +6,9 @@
   "it": "Premio Acuile Sportive Furlane 2027",
   "luc": "Sede di CREDIFRIULI, Viale Giovanni Paolo II 23, Udin",
   "org": "ASF",
-  "link": ""
+  "link": "",
+  "img": "agjende/premi-acuile-2027.jpg",
+  "desc": ""
  },
  {
   "d": "2027-04-11",
@@ -15,6 +17,8 @@
   "it": "FURL-RUN – la corsa per il friulano",
   "luc": "Di Glemone a Aquilee",
   "org": "ASF",
-  "link": ""
+  "link": "",
+  "img": "",
+  "desc": ""
  }
 ]

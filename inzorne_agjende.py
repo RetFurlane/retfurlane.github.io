@@ -44,6 +44,21 @@ def col(r, start):
     return ""
 
 
+def imagjin(v):
+    """Link a une imagjin: URL https, link di Google Drive o non di un file te cartele agjende/."""
+    v = (v or "").strip()
+    if not v:
+        return ""
+    m = re.search(r"drive\.google\.com/.*(?:/d/|id=)([\w-]{20,})", v)
+    if m:
+        return f"https://drive.google.com/thumbnail?id={m.group(1)}&sz=w1000"
+    if v.startswith("https://"):
+        return v
+    if re.fullmatch(r"[\w.\-]+\.(?:jpe?g|png|webp|gif)", v, re.I):
+        return "agjende/" + v
+    return ""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--csv")
@@ -82,7 +97,8 @@ def main():
             scartadis.append(fur or col(r, "date") or "?")
             continue
         out.append({"d": d, "h": col(r, "ore"), "fur": fur, "it": col(r, "titolo") or fur,
-                    "luc": col(r, "lûc") or col(r, "luc"), "org": col(r, "organizad"), "link": col(r, "link")})
+                    "luc": col(r, "lûc") or col(r, "luc"), "org": col(r, "organizad"), "link": col(r, "link"),
+                    "img": imagjin(col(r, "imagjin")), "desc": col(r, "descriz")[:300]})
     vis, unics = set(), []
     for x in out:
         k = (x["d"], x["fur"].strip().lower())
