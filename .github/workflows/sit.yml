@@ -1,97 +1,61 @@
-# Rêt Furlane – inzornament automatic dal sît
-# Dôs voltis al dì al lei i post di Instagram, al inzorne lis Novitâts e al publiche il sît.
-# Due volte al giorno legge i post di Instagram, aggiorna le Novità e pubblica il sito.
+Nons dai file dai loghi / Nomi dei file dei loghi
+(cartele / cartella: loghi)  —  .png o .jpg
 
-name: Sit Ret Furlane
-
-on:
-  push:
-    branches: [main]
-  schedule:
-    - cron: "17 6,17 * * *"   # 7.17 e 18.17 ore taliane (UTC+1)
-  workflow_dispatch:
-
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-
-concurrency:
-  group: sit
-  cancel-in-progress: false
-
-jobs:
-  sit:
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
-    env:
-      HAS_IG: ${{ secrets.IG_TOKEN != '' }}
-      HAS_PAT: ${{ secrets.GH_PAT != '' }}
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Lei i post di Instagram
-        if: env.HAS_IG == 'true'
-        continue-on-error: true   # se Instagram nol rispuint, il sît al ven publicât istès
-        env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: "17841461935175506"   # @retfurlane
-          IG_ESCLUDI: "#nosit"      # peraulis che a escludin un post / parole che escludono un post
-          IG_MAX_POST: "24"
-        run: python inzorne_instagram.py
-
-      - name: Lei lis associazions de Rêt (schede Public)
-        continue-on-error: true
-        env:
-          RET_CSV_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRXOdwG6Rb6LddEQP144EO_l1W31F7uUC65i8UDncigXA_JshegitEcRcm0vSY3H_sGh3yYwDQDfmnS/pub?gid=790669558&single=true&output=csv"
-        run: python inzorne_associazions.py
-
-      - name: Salve lis novitâts tal archivi
-        run: |
-          git config user.name "Rêt Furlane bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add --all
-          if git diff --cached --quiet; then
-            echo "Nissune novitât."
-          else
-            git commit -m "Novitâts: inzornament di Instagram"
-            git pull --rebase --autostash || true
-            git push || (sleep 10 && git pull --rebase --autostash && git push)
-          fi
-
-      - name: Rinnove il token di Instagram
-        if: env.HAS_IG == 'true' && env.HAS_PAT == 'true'
-        continue-on-error: true
-        env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          GH_TOKEN: ${{ secrets.GH_PAT }}
-        run: |
-          NEW=$(python inzorne_instagram.py --rinnove-token)
-          if [ -n "$NEW" ]; then
-            echo "::add-mask::$NEW"
-            gh secret set IG_TOKEN --body "$NEW" --repo "$GITHUB_REPOSITORY"
-          fi
-
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-
-      - id: deploy
-        continue-on-error: true   # a voltis GitHub al à intops temporanis: si torne a provâ sot
-        uses: actions/deploy-pages@v4
-
-      - name: Spiete un moment prime di tornâ a provâ
-        if: steps.deploy.outcome == 'failure'
-        run: sleep 30
-
-      - id: deploy2
-        if: steps.deploy.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+apd-rizzi-udine.png   ←  APD RIZZI UDINE
+ape-fun-club-pantianicco.png   ←  APE FUN CLUB PANTIANICCO
+asd-pallavolo-faedis.png   ←  Asd Pallavolo Faedis
+asf.png   ←  ASF
+ass-cult-f-a-m-furlans-a-manete.png   ←  ASS.CULT.F.A.M. FURLANS A MANETE
+ass-cult-innio.png   ←  ASS.CULT.INNIO'
+asu-1875.png   ←  ASU 1875
+atletica-2000.png   ←  ATLETICA 2000
+blessanese.png   ←  BLESSANESE
+bocciofila-del-varmo.png   ←  BOCCIOFILA DEL VARMO
+bordano.png   ←  BORDANO
+cai-cervignano.png   ←  CAI CERVIGNANO
+cda-volley.png   ←  CDA VOLLEY
+chei-di-culugne.png   ←  CHEI DI CULUGNE
+circ-cultur-ricr-trivignano.png   ←  CIRC.CULTUR.RICR TRIVIGNANO
+cjarlinsmuzane.png   ←  CJARLINSMUZANE
+codroipo.png   ←  CODROIPO
+colloredo-di-m.png   ←  COLLOREDO DI M.
+cometa-azzurra.png   ←  COMETA AZZURRA
+comunale-pocenia.png   ←  COMUNALE POCENIA
+deportivo-junior.png   ←  DEPORTIVO JUNIOR
+dolegnano.png   ←  DOLEGNANO
+factory-volley.png   ←  FACTORY VOLLEY
+fogolar-furlan-buenos-aires.png   ←  FOGOLAR FURLAN BUENOS AIRES
+friul81-softball.png   ←  FRIÛL81 SOFTBALL
+fulgor-godia.png   ←  FULGOR GODIA
+gioventu-maniaghese-calcio-amatori.png   ←  GIOVENTU' MANIAGHESE CALCIO AMATORI
+giovins-di-scluse-aps.png   ←  GIOVINS DI SCLUSE APS
+ist-ladin-furlan.png   ←  IST LADIN FURLAN
+lame-friulane.png   ←  LAME FRIULANE
+libertas-ceresetto.png   ←  LIBERTAS CERESETTO
+libertas-friul-palmanova.png   ←  LIBERTAS FRIUL PALMANOVA
+madracs.png   ←  MADRACS
+malisana.png   ←  MALISANA
+mereto-calcio.png   ←  MERETO CALCIO
+moggese.png   ←  MOGGESE
+niu-team.png   ←  NIU' TEAM
+ovarese.png   ←  OVARESE
+pagnacco.png   ←  PAGNACCO
+pasianese-academy.png   ←  PASIANESE ACADEMY
+pel-e-plume.png   ←  PÊL E PLUME
+pinte-spalti.png   ←  PINTE & SPALTI
+pro-loco-teor.png   ←  PRO LOCO TEOR
+quello-che-le-montagne-restituiscono.png   ←  Quello che le montagne restituiscono
+rivolto.png   ←  RIVOLTO
+rugby-udine.png   ←  RUGBY UDINE
+ryugin-ju-jitsu.png   ←  RYUGIN JU JITSU
+santa-maria-la-longa.png   ←  SANTA MARIA LA LONGA
+shin-dojo-friuli.png   ←  SHIN DOJO FRIULI
+spilimbergo.png   ←  SPILIMBERGO
+tais-trois.png   ←  Tàis & Tròis
+treppo-grande.png   ←  TREPPO GRANDE
+u-s-amaro.png   ←  U.S.Amaro
+ueb-cividale.png   ←  UEB CIVIDALE
+union-martignacco.png   ←  UNION MARTIGNACCO
+us-lavarianese.png   ←  US LAVARIANESE
+vespa-club-udine.png   ←  VESPA CLUB UDINE
+zio-pino-baskin.png   ←  ZIO PINO BASKIN
