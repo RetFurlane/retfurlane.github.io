@@ -4,7 +4,8 @@ Inzorne l'Agjende dal sît de Rêt Furlane de schede "Agjende" dal fuei Google.
 Aggiorna l'Agenda del sito della Rêt Furlane dalla scheda "Agjende" del foglio Google.
 
 Variabilis / Variabili:
-  AGJENDE_CSV_URL  colegament CSV de schede Agjende publicade sul web
+  AGJENDE_CSV_URL  un o plui colegaments CSV (separâts di spazi): schede Agjende
+                   e schede Public dal modul "Agjende furlane"
 
 Usi / Uso:
   python inzorne_agjende.py                 lei il fuei e inzorne agjende.json
@@ -47,25 +48,30 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--csv")
     a = ap.parse_args()
+    texts = []
     if a.csv:
-        text = pathlib.Path(a.csv).read_text(encoding="utf-8-sig")
+        texts.append(pathlib.Path(a.csv).read_text(encoding="utf-8-sig"))
     else:
-        url = os.environ.get("AGJENDE_CSV_URL", "").strip()
-        if not url:
+        urls = os.environ.get("AGJENDE_CSV_URL", "").split()
+        if not urls:
             print("AGJENDE_CSV_URL nol è stât metût: l'agjende no ven inzornade.")
             return
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "ret-furlane-sit"})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                text = r.read().decode("utf-8-sig")
-        except Exception as e:
-            print(f"ERÔR: no rivi a lei l'agjende: {e}", file=sys.stderr)
-            sys.exit(1)
+        for url in urls:
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "ret-furlane-sit"})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    texts.append(r.read().decode("utf-8-sig"))
+            except Exception as e:
+                print(f"ERÔR: no rivi a lei l'agjende ({url[:60]}…): {e}", file=sys.stderr)
+                sys.exit(1)
 
-    rows = list(csv.DictReader(io.StringIO(text)))
-    if rows and not any(k and k.lower().startswith("date") for k in rows[0]):
-        print("ERÔR: il CSV nol à la colone «Date»: ise la schede Agjende?", file=sys.stderr)
-        sys.exit(1)
+    rows = []
+    for text in texts:
+        part = list(csv.DictReader(io.StringIO(text)))
+        if part and not any(k and k.lower().startswith("date") for k in part[0]):
+            print("ERÔR: un CSV nol à la colone «Date»: ise la schede juste?", file=sys.stderr)
+            sys.exit(1)
+        rows += part
     out, scartadis = [], []
     for r in rows:
         if col(r, "publiche").lower() not in ("sì", "si", "sí", "yes"):
@@ -77,6 +83,12 @@ def main():
             continue
         out.append({"d": d, "h": col(r, "ore"), "fur": fur, "it": col(r, "titolo") or fur,
                     "luc": col(r, "lûc") or col(r, "luc"), "org": col(r, "organizad"), "link": col(r, "link")})
+    vis, unics = set(), []
+    for x in out:
+        k = (x["d"], x["fur"].strip().lower())
+        if k not in vis:
+            vis.add(k); unics.append(x)
+    out = unics
     out.sort(key=lambda x: (x["d"], x["h"]))
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"Agjende: {len(out)} apontaments.")
