@@ -22,16 +22,6 @@
    "ig": ""
   },
   {
-   "n": "Asd Pallavolo Faedis",
-   "g": "ASD",
-   "s": "Bale a svual (pallavolo)",
-   "c": "030036",
-   "cr": "Faedis",
-   "id": "asd-pallavolo-faedis",
-   "fb": "",
-   "ig": ""
-  },
-  {
    "n": "ASF",
    "g": "",
    "s": "Cultura / associazionismo",
@@ -238,6 +228,16 @@
    "c": "030070",
    "cr": "Palmanova",
    "id": "dynamic-club",
+   "fb": "",
+   "ig": ""
+  },
+  {
+   "n": "Factory Volley",
+   "g": "ASD",
+   "s": "Bale a svual (pallavolo)",
+   "c": "030036",
+   "cr": "Faedis",
+   "id": "factory-volley",
    "fb": "",
    "ig": ""
   },
