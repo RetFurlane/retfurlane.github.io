@@ -9,18 +9,16 @@ if (document.getElementById('mape')) {
   const T = {
     fur: { stat: (a, c, o) => `${a} associazions<small>in ${c} Comuns dal Friûl${o ? ' e ' + o : ''}</small>`, pick: 'Comuns cun associazions de Rêt',
       hint: 'Frache suntun Comun te mape o cîrilu chi parsore.', none: 'Ancjemò nissune associazion de Rêt chi. La tô e podarès jessi la prime!',
-      join: 'Aderìs ae Rêt', back: '← Ducj i Comuns', out: 'Fûr de mape', upd: 'Inzornât ai', one: 'associazion', many: 'associazions', err: 'La mape no je disponibile in chest moment.',
-      lay: 'Mostre:', none0: 'Lis associazions', cov: (h, n, l) => `<b>${h}</b> su ${n} ${l} a àn za almancul une associazion de Rêt.`, miss: n => `Comuns cence associazions de Rêt (${n})`, legIn: 'Cence associazions', legOut: 'Fûr' },
+      join: 'Aderìs ae Rêt', back: '← Ducj i Comuns', out: 'Fûr de mape', upd: 'Inzornât ai', one: 'associazion', many: 'associazions', err: 'La mape no je disponibile in chest moment.' },
     it: { stat: (a, c, o) => `${a} associazioni<small>in ${c} Comuni del Friuli${o ? ' e ' + o : ''}</small>`, pick: 'Comuni con associazioni della Rete',
       hint: 'Clicca su un Comune nella mappa o cercalo qui sopra.', none: 'Ancora nessuna associazione della Rete qui. La tua potrebbe essere la prima!',
-      join: 'Aderisci alla Rete', back: '← Tutti i Comuni', out: 'Fuori mappa', upd: 'Aggiornato al', one: 'associazione', many: 'associazioni', err: 'La mappa non è disponibile in questo momento.',
-      lay: 'Mostra:', none0: 'Le associazioni', cov: (h, n, l) => `<b>${h}</b> su ${n} ${l} hanno già almeno un'associazione della Rete.`, miss: n => `Comuni senza associazioni della Rete (${n})`, legIn: 'Senza associazioni', legOut: 'Fuori' }
+      join: 'Aderisci alla Rete', back: '← Tutti i Comuni', out: 'Fuori mappa', upd: 'Aggiornato al', one: 'associazione', many: 'associazioni', err: 'La mappa non è disponibile in questo momento.' }
   };
   const PROV = { UD: 'Provincie di Udin', PN: 'Provincie di Pordenon', GO: 'Provincie di Gurize', VE: 'Portogruarês' };
   const nm = c => c.f || c.n;
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const norm = s => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
-  let C = [], A = [], byC = {}, sel = null, upd = '', S = {}, lay = '';
+  let C = [], A = [], byC = {}, sel = null, upd = '';
 
   const cls = n => n >= 4 ? 'a4' : n >= 2 ? 'a2' : n === 1 ? 'a1' : '';
   const list = (as) => `<ul class="alist">${as.map(a => `<li><strong>${esc(a.n)}</strong><span>${esc([a.g, a.s].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`;
@@ -46,35 +44,6 @@ if (document.getElementById('mape')) {
       pan.querySelectorAll('.clist button').forEach(b => b.addEventListener('click', () => pick(b.dataset.id)));
     }
     document.getElementById('mnote').textContent = upd ? `${t.upd} ${upd.split('-').reverse().join('/')}` : '';
-  };
-
-  const renderLayers = () => {
-    const box = document.getElementById('mstrats');
-    if (!box) return;
-    const t = T[L()];
-    const keys = Object.keys(S).filter(k => (S[k].ids || []).length);
-    if (!keys.length) { box.innerHTML = ''; return; }
-    box.innerHTML = `<span>${esc(t.lay)}</span>` + ['', ...keys].map(k => `<button type="button" data-k="${k}" aria-pressed="${k === lay}">${esc(k ? S[k][L()] : t.none0)}</button>`).join('');
-    box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { lay = b.dataset.k; applyLayer(); }));
-    const info = document.getElementById('mstratinfo');
-    if (!lay) { info.innerHTML = ''; return; }
-    const set = new Set(S[lay].ids);
-    const inL = C.filter(c => set.has(c.id));
-    const miss = inL.filter(c => !byC[c.id]).sort((x, y) => nm(x).localeCompare(nm(y)));
-    info.innerHTML = `<p>${t.cov(inL.length - miss.length, inL.length, esc((S[lay].cov || {})[L()] || S[lay][L()]))}</p>` +
-      `<p class="fonte">${esc((S[lay].fonte || {})[L()] || '')}${S[lay].pagjine ? ` · <a href="${esc(S[lay].pagjine)}">${L() === 'it' ? 'Elenco completo' : 'Liste complete'} →</a>` : ''}</p>` +
-      `<ul class="legend"><li><i style="background:#dbe4f5"></i>${esc(t.legIn)}</li><li><i style="background:#f4f4f6;opacity:.6"></i>${esc(t.legOut)}</li></ul>` +
-      (miss.length ? `<details><summary>${esc(t.miss(miss.length))}</summary><p class="misslist">${miss.map(c => `<button type="button" data-id="${esc(c.id)}">${esc(nm(c))}</button>`).join('')}</p></details>` : '');
-    info.querySelectorAll('.misslist button').forEach(b => b.addEventListener('click', () => pick(b.dataset.id)));
-  };
-
-  const applyLayer = () => {
-    const set = lay ? new Set(S[lay].ids) : null;
-    svg.querySelectorAll('path').forEach(p => {
-      p.classList.toggle('fuor', !!set && !set.has(p.dataset.id));
-      p.classList.toggle('manca', !!set && set.has(p.dataset.id) && !byC[p.dataset.id]);
-    });
-    renderLayers();
   };
 
   const pick = id => {
@@ -108,16 +77,14 @@ if (document.getElementById('mape')) {
     if (exact) { pick(exact.id); return; }
     if (q.length >= 3) C.filter(c => norm(nm(c)).includes(q) || norm(c.n).includes(q)).forEach(c => { const p = svg.querySelector(`path[data-id="${c.id}"]`); if (p) p.classList.add('hit'); });
   });
-  document.addEventListener('ret-lang', () => { if (C.length) { renderPanel(); renderLayers(); } });
+  document.addEventListener('ret-lang', () => { if (C.length) renderPanel(); });
 
   Promise.all([
     fetch('comuns.json').then(r => r.json()),
-    fetch('associazions.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : { a: [] }).catch(() => ({ a: [] })),
-    fetch('strats.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))
-  ]).then(([geo, as, st]) => {
-    S = st || {};
+    fetch('associazions.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : { a: [] }).catch(() => ({ a: [] }))
+  ]).then(([geo, as]) => {
     C = geo.c || []; A = Array.isArray(as.a) ? as.a : []; upd = as.agg || '';
     byC = {}; A.forEach(a => { if (a.c) (byC[a.c] = byC[a.c] || []).push(a); });
-    draw(geo); renderPanel(); applyLayer();
+    draw(geo); renderPanel();
   }).catch(() => { pan.textContent = T[L()].err; });
 }
