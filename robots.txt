@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://retfurlane.github.io/sitemap.xml
+Sitemap: https://retfurlane.eu/sitemap.xml
