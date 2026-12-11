@@ -304,3 +304,6 @@ a.comcard:hover h2{text-decoration:underline}
 .tips li{margin:4px 0}
 @media(max-width:700px){.tools{grid-template-columns:minmax(0,1fr)}}
 .tools+.mapnote{margin-top:12px}
+.encour{background:var(--blu);color:#fff;border-radius:14px;padding:26px 30px;margin-bottom:26px}
+.encour p{margin:0;font-size:19px;line-height:1.6;max-width:78ch}
+.encour .motto{margin-top:14px;font:700 clamp(24px,3vw,32px)/1.2 Cambria,Caladea,Georgia,serif;color:var(--oro)}
