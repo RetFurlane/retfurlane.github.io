@@ -338,3 +338,11 @@ nav a.navcta:hover,nav a.navcta[aria-current=page]{background:var(--dk);color:#f
 #copyiban.ok::after{content:' ✓'}
 .sup.cinc h3{color:var(--dk)}
 .adhero p{margin-left:auto;margin-right:auto}
+.sups.major{grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px;margin:18px auto 0;gap:20px}
+.sups.major .sup{padding:28px 30px}
+.sups.major .sup h3{font-size:26px}
+.sups.minor{grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px;margin:20px auto 0}
+.sups.minor .sup{background:transparent;border:2px solid var(--line);padding:16px 20px}
+.sups.minor .sup p{font-size:15.5px}
+@media(max-width:700px){.sups.major,.sups.minor{grid-template-columns:minmax(0,1fr)}}
+.supsec h2,.supsec>.wrap>.lead{text-align:center;margin-left:auto;margin-right:auto}
