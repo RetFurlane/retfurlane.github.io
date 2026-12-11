@@ -346,3 +346,5 @@ nav a.navcta:hover,nav a.navcta[aria-current=page]{background:var(--dk);color:#f
 .sups.minor .sup p{font-size:15.5px}
 @media(max-width:700px){.sups.major,.sups.minor{grid-template-columns:minmax(0,1fr)}}
 .supsec h2,.supsec>.wrap>.lead{text-align:center;margin-left:auto;margin-right:auto}
+.adtime2{margin:8px 0 0;color:var(--oro);font-weight:700}
+#adesion .btn.big{margin-top:6px}
