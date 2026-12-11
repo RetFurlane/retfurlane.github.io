@@ -10,11 +10,11 @@ if (document.getElementById('mape')) {
     fur: { stat: (a, c, o) => `${a} associazions<small>in ${c} Comuns dal Friûl${o ? ' e ' + o : ''}</small>`, pick: 'Comuns cun associazions de Rêt',
       hint: 'Frache suntun Comun te mape o cîrilu chi parsore.', none: 'Ancjemò nissune associazion de Rêt chi. La tô e podarès jessi la prime!',
       join: 'Aderìs ae Rêt', back: '← Ducj i Comuns', out: 'Fûr de mape', upd: 'Inzornât ai', one: 'associazion', many: 'associazions', err: 'La mape no je disponibile in chest moment.',
-      lay: 'Mostre:', none0: 'Nuie', cov: (h, n, l) => `<b>${h}</b> su ${n} ${l} a àn za almancul une associazion de Rêt.`, miss: n => `Comuns cence associazions de Rêt (${n})`, legIn: 'Cence associazions', legOut: 'Fûr' },
+      lay: 'Mostre:', none0: 'Lis associazions', cov: (h, n, l) => `<b>${h}</b> su ${n} ${l} a àn za almancul une associazion de Rêt.`, miss: n => `Comuns cence associazions de Rêt (${n})`, legIn: 'Cence associazions', legOut: 'Fûr' },
     it: { stat: (a, c, o) => `${a} associazioni<small>in ${c} Comuni del Friuli${o ? ' e ' + o : ''}</small>`, pick: 'Comuni con associazioni della Rete',
       hint: 'Clicca su un Comune nella mappa o cercalo qui sopra.', none: 'Ancora nessuna associazione della Rete qui. La tua potrebbe essere la prima!',
       join: 'Aderisci alla Rete', back: '← Tutti i Comuni', out: 'Fuori mappa', upd: 'Aggiornato al', one: 'associazione', many: 'associazioni', err: 'La mappa non è disponibile in questo momento.',
-      lay: 'Mostra:', none0: 'Niente', cov: (h, n, l) => `<b>${h}</b> su ${n} ${l} hanno già almeno un'associazione della Rete.`, miss: n => `Comuni senza associazioni della Rete (${n})`, legIn: 'Senza associazioni', legOut: 'Fuori' }
+      lay: 'Mostra:', none0: 'Le associazioni', cov: (h, n, l) => `<b>${h}</b> su ${n} ${l} hanno già almeno un'associazione della Rete.`, miss: n => `Comuni senza associazioni della Rete (${n})`, legIn: 'Senza associazioni', legOut: 'Fuori' }
   };
   const PROV = { UD: 'Provincie di Udin', PN: 'Provincie di Pordenon', GO: 'Provincie di Gurize', VE: 'Portogruarês' };
   const nm = c => c.f || c.n;
