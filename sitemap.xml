@@ -2,7 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://retfurlane.eu/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://retfurlane.eu/associazions.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://retfurlane.eu/propuestis.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://retfurlane.eu/agjende.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://retfurlane.eu/novitats.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://retfurlane.eu/aclif.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -10,4 +9,5 @@
   <url><loc>https://retfurlane.eu/furlan-vue.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://retfurlane.eu/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://retfurlane.eu/imprescj.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://retfurlane.eu/aderis.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

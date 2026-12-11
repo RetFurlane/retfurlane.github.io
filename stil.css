@@ -307,3 +307,16 @@ a.comcard:hover h2{text-decoration:underline}
 .encour{background:var(--blu);color:#fff;border-radius:14px;padding:26px 30px;margin-bottom:26px}
 .encour p{margin:0;font-size:19px;line-height:1.6;max-width:78ch}
 .encour .motto{margin-top:14px;font:700 clamp(24px,3vw,32px)/1.2 Cambria,Caladea,Georgia,serif;color:var(--oro)}
+
+nav a.navcta{background:var(--oro);color:var(--dk);border-radius:999px;padding:8px 16px;margin:2px 0}
+nav a.navcta:hover,nav a.navcta[aria-current=page]{background:var(--dk);color:#fff;text-decoration:none}
+.propsec{margin-top:34px}
+.propsec h2{margin:0 0 6px}
+/* aderìs */
+.sups{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:14px}
+.sup{background:var(--card);border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.sup h3{margin:0}.sup p{margin:0}
+.sup .btn{align-self:flex-start;margin-top:auto}
+.sup.cinc{background:var(--oro);color:var(--dk)}
+.supn{font:700 40px/1 Cambria,Caladea,Georgia,serif}
+.sup .cf b{font-size:22px;letter-spacing:.04em}
