@@ -292,3 +292,15 @@ a.comcard:hover h2{text-decoration:underline}
 .agform>div{flex:1 1 420px}
 .agform h2{margin:0 0 6px}
 .agform p{margin:0}
+/* imprescj */
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tool{background:var(--card);border-radius:12px;padding:22px 24px;display:flex;flex-direction:column;gap:6px}
+.tool h2{margin:0;font-size:28px}
+.tool .who{margin:0;font-weight:700;color:var(--oro)}
+.tool p{margin:0 0 10px}
+.tool .btn{align-self:flex-start;margin-top:auto}
+.tips{margin-top:28px}
+.tips h2{margin:0 0 8px}
+.tips li{margin:4px 0}
+@media(max-width:700px){.tools{grid-template-columns:minmax(0,1fr)}}
+.tools+.mapnote{margin-top:12px}
