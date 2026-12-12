@@ -1,6 +1,6 @@
 /* Rêt Furlane – muri dai partners e agjende */
 {
-  const L = () => document.documentElement.dataset.lang === 'it' ? 'it' : 'fur';
+  const L = () => { const l = document.documentElement.dataset.lang; return l === 'it' || l === 'en' ? l : 'fur'; };
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safe = u => /^https:\/\//.test(String(u || '')) ? String(u) : '';
   const T = {
@@ -9,7 +9,10 @@
       mesi: ['Zen','Fev','Mar','Avr','Mai','Jug','Lui','Avo','Set','Otu','Nov','Dic'] },
     it: { all: 'Tutte', sport: 'Sport', cult: 'Cultura', mus: 'Musica', pro: 'Pro Loco', more: n => `Vedi tutte (${n})`,
       agEmpty: 'Al momento non ci sono appuntamenti in programma. Tornate a trovarci presto!', agMore: 'Più informazioni',
-      mesi: ['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'] }
+      mesi: ['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'] },
+    en: { all: 'All', sport: 'Sport', cult: 'Culture', mus: 'Music', pro: 'Pro Loco', more: n => `See all (${n})`,
+      agEmpty: 'There are no upcoming events at the moment. Check back soon!', agMore: 'More information',
+      mesi: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'] }
   };
   const norm = s => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const cat = a => {
@@ -62,6 +65,7 @@
     const nc = new Set(A.filter(a => a.c).map(a => a.c)).size;
     h.innerHTML = L() === 'it'
       ? `<div><b>${A.length}</b><span>associazioni</span></div><div><b>${nc}</b><span>Comuni</span></div>`
+      : L() === 'en' ? `<div><b>${A.length}</b><span>associations</span></div><div><b>${nc}</b><span>municipalities</span></div>`
       : `<div><b>${A.length}</b><span>associazions</span></div><div><b>${nc}</b><span>Comuns</span></div>`;
   };
 

@@ -5,14 +5,17 @@ if (document.getElementById('mape')) {
   const wrap = document.getElementById('mapwrap');
   const pan = document.getElementById('mpan');
   const inp = document.getElementById('mcir');
-  const L = () => document.documentElement.dataset.lang === 'it' ? 'it' : 'fur';
+  const L = () => { const l = document.documentElement.dataset.lang; return l === 'it' || l === 'en' ? l : 'fur'; };
   const T = {
     fur: { stat: (a, c, o) => `${a} associazions<small>in ${c} Comuns dal Friûl${o ? ' e ' + o : ''}</small>`, pick: 'Comuns cun associazions de Rêt',
       hint: 'Frache suntun Comun te mape o cîrilu chi parsore.', none: 'Ancjemò nissune associazion de Rêt chi. La tô e podarès jessi la prime!',
       join: 'Aderìs ae Rêt', back: '← Ducj i Comuns', out: 'Fûr de mape', upd: 'Inzornât ai', one: 'associazion', many: 'associazions', err: 'La mape no je disponibile in chest moment.' },
     it: { stat: (a, c, o) => `${a} associazioni<small>in ${c} Comuni del Friuli${o ? ' e ' + o : ''}</small>`, pick: 'Comuni con associazioni della Rete',
       hint: 'Clicca su un Comune nella mappa o cercalo qui sopra.', none: 'Ancora nessuna associazione della Rete qui. La tua potrebbe essere la prima!',
-      join: 'Aderisci alla Rete', back: '← Tutti i Comuni', out: 'Fuori mappa', upd: 'Aggiornato al', one: 'associazione', many: 'associazioni', err: 'La mappa non è disponibile in questo momento.' }
+      join: 'Aderisci alla Rete', back: '← Tutti i Comuni', out: 'Fuori mappa', upd: 'Aggiornato al', one: 'associazione', many: 'associazioni', err: 'La mappa non è disponibile in questo momento.' },
+    en: { stat: (a, c, o) => `${a} associations<small>in ${c} municipalities of Friûl${o ? ' and ' + o : ''}</small>`, pick: 'Municipalities with associations of the Rêt',
+      hint: 'Click a municipality on the map or search for it above.', none: 'No association of the Rêt here yet. Yours could be the first!',
+      join: 'Join the Rêt', back: '← All municipalities', out: 'Off the map', upd: 'Updated on', one: 'association', many: 'associations', err: 'The map is not available at the moment.' }
   };
   const PROV = { UD: 'Provincie di Udin', PN: 'Provincie di Pordenon', GO: 'Provincie di Gurize', VE: 'Portogruarês' };
   const nm = c => c.f || c.n;
@@ -27,9 +30,9 @@ if (document.getElementById('mape')) {
     const t = T[L()];
     const withA = C.filter(c => byC[c.id]).sort((x, y) => byC[y.id].length - byC[x.id].length || nm(x).localeCompare(nm(y)));
     const outA = A.filter(a => !a.c);
-    const PAIS = { 'buenos aires': { fur: 'Argjentine', it: 'Argentina' } };
+    const PAIS = { 'buenos aires': { fur: 'Argjentine', it: 'Argentina', en: 'Argentina' } };
     const pais = outA.length && outA.every(a => PAIS[norm(a.cr)]) && new Set(outA.map(a => norm(a.cr))).size === 1 ? PAIS[norm(outA[0].cr)][L()] : '';
-    const oTxt = !outA.length ? '' : pais ? `${outA.length} in ${pais}` : (L() === 'it' ? `${outA.length} fuori dal Friuli` : `${outA.length} fûr dal Friûl`);
+    const oTxt = !outA.length ? '' : pais ? `${outA.length} in ${pais}` : (L() === 'it' ? `${outA.length} fuori dal Friuli` : L() === 'en' ? `${outA.length} outside Friûl` : `${outA.length} fûr dal Friûl`);
     document.getElementById('mstat').innerHTML = t.stat(A.length, withA.length, esc(oTxt));
     if (sel) {
       const c = C.find(x => x.id === sel); const as = byC[sel] || [];

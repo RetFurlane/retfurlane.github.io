@@ -15,18 +15,19 @@
   <div class="wrap bar">
     <a class="brand" href="index.html"><img src="logo-64.png" alt="" width="44" height="44">Rêt Furlane</a>
     <nav aria-label="Menu">
-      <a href="agjende.html"><span class="fur">Agjende</span><span class="it">Agenda</span></a>
-      <a href="associazions.html" aria-current="page"><span class="fur">Associazions</span><span class="it">Associazioni</span></a>
-      <a href="comunicats.html"><span class="fur">Comunicâts</span><span class="it">Comunicati</span></a>
-      <a href="index.html#cui"><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span></a>
-      <a href="imprescj.html"><span class="fur">Imprescj</span><span class="it">Strumenti</span></a>
-      <a href="novitats.html"><span class="fur">Novitâts</span><span class="it">Novità</span></a>
-      <a href="aderis.html" class="navcta"><span class="fur">Aderìs</span><span class="it">Aderisci</span></a>
+      <a href="agjende.html"><span class="fur">Agjende</span><span class="it">Agenda</span><span class="en">Events</span></a>
+      <a href="associazions.html" aria-current="page"><span class="fur">Associazions</span><span class="it">Associazioni</span><span class="en">Associations</span></a>
+      <a href="comunicats.html"><span class="fur">Comunicâts</span><span class="it">Comunicati</span><span class="en">Press</span></a>
+      <a href="index.html#cui"><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span><span class="en">About us</span></a>
+      <a href="imprescj.html"><span class="fur">Imprescj</span><span class="it">Strumenti</span><span class="en">Tools</span></a>
+      <a href="novitats.html"><span class="fur">Novitâts</span><span class="it">Novità</span><span class="en">News</span></a>
+      <a href="aderis.html" class="navcta"><span class="fur">Aderìs</span><span class="it">Aderisci</span><span class="en">Join</span></a>
       <a href="aclif.html">ACLiF</a>
     </nav>
-    <div class="lang" role="group" aria-label="Lenghe / Lingua">
+    <div class="lang" role="group" aria-label="Lenghe / Lingua / Language">
       <button type="button" id="l-fur" data-l="fur" aria-pressed="true">FUR</button>
       <button type="button" id="l-it" data-l="it" aria-pressed="false">IT</button>
+      <button type="button" id="l-en" data-l="en" aria-pressed="false">EN</button>
     </div>
   </div>
 </header>
@@ -34,28 +35,28 @@
 <main id="top">
   <section class="phead band">
     <div class="wrap">
-      <h1><span class="fur">Lis associazions de Rêt</span><span class="it">Le associazioni della Rete</span></h1>
-      <p><span class="fur">La Rêt sul teritori, Comun par Comun.</span><span class="it">La Rete sul territorio, Comune per Comune.</span></p>
+      <h1><span class="fur">Lis associazions de Rêt</span><span class="it">Le associazioni della Rete</span><span class="en">The associations of the Rêt</span></h1>
+      <p><span class="fur">La Rêt sul teritori, Comun par Comun.</span><span class="it">La Rete sul territorio, Comune per Comune.</span><span class="en">The Rêt across the territory, municipality by municipality.</span></p>
     </div>
   </section>
 
   <section class="band" id="mape-sez">
     <div class="wrap">
-            <p class="lead"><span class="fur">Lis associazions partners de Rêt, Comun par Comun. Frache suntun Comun par viodi cualis che a son.</span><span class="it">Le associazioni partner della Rete, Comune per Comune. Clicca su un Comune per vedere quali sono.</span></p>
+            <p class="lead"><span class="fur">Lis associazions partners de Rêt, Comun par Comun. Frache suntun Comun par viodi cualis che a son.</span><span class="it">Le associazioni partner della Rete, Comune per Comune. Clicca su un Comune per vedere quali sono.</span><span class="en">The partner associations of the Rêt, municipality by municipality. Click a municipality to see which ones.</span></p>
       <div class="mapgrid">
         <div>
           <div class="mapwrap" id="mapwrap"><svg id="mape" role="group" aria-label="Mape dai Comuns / Mappa dei Comuni"></svg><div class="tip" id="tip"></div></div>
           <ul class="legend">
-            <li><i style="background:var(--bg)"></i><span class="fur">Nissune</span><span class="it">Nessuna</span></li>
+            <li><i style="background:var(--bg)"></i><span class="fur">Nissune</span><span class="it">Nessuna</span><span class="en">None</span></li>
             <li><i style="background:#f3d58f"></i>1</li>
             <li><i style="background:#e3a72f"></i>2–3</li>
-            <li><i style="background:#b9821a"></i><span class="fur">4 o plui</span><span class="it">4 o più</span></li>
+            <li><i style="background:#b9821a"></i><span class="fur">4 o plui</span><span class="it">4 o più</span><span class="en">4 or more</span></li>
           </ul>
         </div>
         <div class="side">
           <div class="stat" id="mstat"></div>
           <div class="search">
-            <label for="mcir"><span class="fur">Cîr un Comun</span><span class="it">Cerca un Comune</span></label>
+            <label for="mcir"><span class="fur">Cîr un Comun</span><span class="it">Cerca un Comune</span><span class="en">Search for a municipality</span></label>
             <input id="mcir" type="search" list="mlist" autocomplete="off">
             <datalist id="mlist"></datalist>
           </div>
@@ -68,8 +69,8 @@
 
   <section class="band pale" id="partners">
     <div class="wrap">
-      <h2><span class="fur">Elenc des associazions</span><span class="it">Elenco delle associazioni</span></h2>
-      <p class="lead"><span class="fur">Dutis lis associazions partners de Rêt Furlane, in ordin alfabetic.</span><span class="it">Tutte le associazioni partner della Rêt Furlane, in ordine alfabetico.</span></p>
+      <h2><span class="fur">Elenc des associazions</span><span class="it">Elenco delle associazioni</span><span class="en">List of associations</span></h2>
+      <p class="lead"><span class="fur">Dutis lis associazions partners de Rêt Furlane, in ordin alfabetic.</span><span class="it">Tutte le associazioni partner della Rêt Furlane, in ordine alfabetico.</span><span class="en">All partner associations of the Rêt Furlane, in alphabetical order.</span></p>
       <div class="filt" id="pfilt" role="group" aria-label="Filtri"></div>
       <ul class="pwall" id="pwall"></ul>
       <div class="pmore" id="pmorewrap" hidden><button type="button" class="btn blu" id="pmore"></button></div>
@@ -78,9 +79,9 @@
 
   <section class="band navy">
     <div class="wrap">
-      <h2><span class="fur">La tô associazion no je ancjemò te Rêt?</span><span class="it">La tua associazione non è ancora nella Rete?</span></h2>
-      <p class="lead"><span class="fur">L'adesion e je di bant e cence impegn: a bastin 3 minûts.</span><span class="it">L'adesione è gratuita e senza impegno: bastano 3 minuti.</span></p>
-      <a class="btn" href="https://forms.gle/pUQpv2MvZqTGbr2d9"><span class="fur">Cemût aderî (3 minûts)</span><span class="it">Come aderire (3 minuti)</span></a>
+      <h2><span class="fur">La tô associazion no je ancjemò te Rêt?</span><span class="it">La tua associazione non è ancora nella Rete?</span><span class="en">Is your association not in the Rêt yet?</span></h2>
+      <p class="lead"><span class="fur">L'adesion e je di bant e cence impegn: a bastin 3 minûts.</span><span class="it">L'adesione è gratuita e senza impegno: bastano 3 minuti.</span><span class="en">Joining is free and without commitment: it takes 3 minutes.</span></p>
+      <a class="btn" href="https://forms.gle/pUQpv2MvZqTGbr2d9"><span class="fur">Cemût aderî (3 minûts)</span><span class="it">Come aderire (3 minuti)</span><span class="en">How to join (3 minutes)</span></a>
     </div>
   </section>
 </main>
@@ -88,11 +89,11 @@
 <footer class="band">
   <div class="wrap">
     <div class="cols">
-      <div class="fbrand"><img src="logo-64.png" alt="" width="64" height="64"><div><strong>Rêt Furlane APS</strong><span class="fur">Associazion di promozion sociâl</span><span class="it">Associazione di promozione sociale</span></div></div>
-      <div><strong><span class="fur">Contats</span><span class="it">Contatti</span></strong><a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a></div>
+      <div class="fbrand"><img src="logo-64.png" alt="" width="64" height="64"><div><strong>Rêt Furlane APS</strong><span class="fur">Associazion di promozion sociâl</span><span class="it">Associazione di promozione sociale</span><span class="en">Social promotion association</span></div></div>
+      <div><strong><span class="fur">Contats</span><span class="it">Contatti</span><span class="en">Contacts</span></strong><a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a></div>
       <div><strong>Social</strong><a href="https://www.instagram.com/retfurlane/">Instagram @retfurlane</a></div>
     </div>
-    <p class="note">Rêt Furlane APS - Plaçâl Val dal But, 8 - Riçs (Udin) · <a href="imprescj.html"><span class="fur">Imprescj par scrivi par furlan</span><span class="it">Strumenti per scrivere in friulano</span></a> · <a href="privacy.html">Privacy</a></p>
+    <p class="note">Rêt Furlane APS - Plaçâl Val dal But, 8 - Riçs (Udin) · <a href="imprescj.html"><span class="fur">Imprescj par scrivi par furlan</span><span class="it">Strumenti per scrivere in friulano</span><span class="en">Tools for writing in Friulian</span></a> · <a href="privacy.html">Privacy</a></p>
   </div>
 </footer>
 

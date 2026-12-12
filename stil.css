@@ -14,7 +14,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Calibri,Carlito,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
-html[data-lang=fur] .it,html[data-lang=it] .fur{display:none}
+html[data-lang=fur] .it,html[data-lang=fur] .en,html[data-lang=it] .fur,html[data-lang=it] .en,html[data-lang=en] .fur,html[data-lang=en] .it{display:none}
 a{color:inherit}
 img{max-width:100%}
 h1,h2,h3{font-family:Cambria,Caladea,Georgia,serif;font-weight:700;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}

@@ -5,10 +5,11 @@ if (document.getElementById('amap')) {
   const wrap = document.getElementById('awrap');
   const pan = document.getElementById('apan');
   const inp = document.getElementById('acir');
-  const L = () => document.documentElement.dataset.lang === 'it' ? 'it' : 'fur';
+  const L = () => { const l = document.documentElement.dataset.lang; return l === 'it' || l === 'en' ? l : 'fur'; };
   const T = {
     fur: { si: 'Al è te ACLiF', no: 'Furlanofon: nol à ancjemò aderît ae ACLiF', fu: 'Fûr dal teritori furlanofon', x: 'Siere' },
-    it: { si: "È nell'ACLiF", no: "Friulanofono: non ha ancora aderito all'ACLiF", fu: 'Fuori dal territorio friulanofono', x: 'Chiudi' }
+    it: { si: "È nell'ACLiF", no: "Friulanofono: non ha ancora aderito all'ACLiF", fu: 'Fuori dal territorio friulanofono', x: 'Chiudi' },
+    en: { si: 'ACLiF member', no: 'Friulian-speaking: not yet an ACLiF member', fu: 'Outside the Friulian-speaking area', x: 'Close' }
   };
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const norm = s => String(s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();

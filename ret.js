@@ -6,12 +6,14 @@
   const NLIM = newsEl && newsEl.dataset.limit ? Number(newsEl.dataset.limit) : 0;
   const MESI = {
     fur: ['Zenâr','Fevrâr','Març','Avrîl','Mai','Jugn','Lui','Avost','Setembar','Otubar','Novembar','Dicembar'],
-    it: ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre']
+    it: ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'],
+    en: ['January','February','March','April','May','June','July','August','September','October','November','December']
   };
-  const CATS = { fur: ['Sport','Culture','Musiche','Pro Loco'], it: ['Sport','Cultura','Musica','Pro Loco'] };
+  const CATS = { fur: ['Sport','Culture','Musiche','Pro Loco'], it: ['Sport','Cultura','Musica','Pro Loco'], en: ['Sport','Culture','Music','Pro Loco'] };
   const TXT = {
     fur: { ig: 'Instagram', see: 'Viôt il post', inFur: 'par furlan', empty: 'Lis novitâts a rivaran ca di pôc.' },
-    it: { ig: 'Instagram', see: 'Vedi il post', inFur: 'in friulano', empty: 'Le novità arriveranno a breve.' }
+    it: { ig: 'Instagram', see: 'Vedi il post', inFur: 'in friulano', empty: 'Le novità arriveranno a breve.' },
+    en: { ig: 'Instagram', see: 'See the post', inFur: 'in Friulian', empty: 'News coming soon.' }
   };
   const small = window.matchMedia('(max-width:600px)');
   const PAGE = () => (small.matches ? 3 : 6);
@@ -20,7 +22,7 @@
   let lang = 'fur';
   let shown = NLIM || PAGE();
   let news = [];
-  try { const s = localStorage.getItem('ret-lang'); if (s === 'it' || s === 'fur') lang = s; } catch (e) {}
+  try { const s = localStorage.getItem('ret-lang'); if (s === 'it' || s === 'fur' || s === 'en') lang = s; } catch (e) {}
 
   const fmt = d => {
     const [y, m, day] = String(d).split('-');
@@ -44,7 +46,7 @@
         ? `<img src="${esc(img)}" alt="" loading="lazy">`
         : `<img class="mark" src="logo.png" alt="">`;
       const tags = (n.src === 'ig' ? `<span class="tag">${esc(T.ig)}</span>` : '') +
-        (!own && lang === 'it' ? `<span class="tag">${esc(T.inFur)}</span>` : '');
+        (!own && lang !== 'fur' ? `<span class="tag">${esc(T.inFur)}</span>` : '');
       return `<li class="card"><div class="thumb">${thumb}</div><div class="body">` +
         `<div class="meta"><time datetime="${esc(n.date)}">${esc(fmt(n.date))}</time>${tags}</div>` +
         `<h3>${esc(t.t)}</h3>${t.x ? `<p>${esc(t.x)}</p>` : ''}` +
@@ -105,6 +107,7 @@
     svg.innerHTML = lines + hubs + dots + hub + labels;
     svg.setAttribute('aria-label', lang === 'fur'
       ? 'Il logo de Rêt Furlane tal mieç, colegât a associazions di sport, culture, musiche e Pro Loco'
+      : lang === 'en' ? 'The Rêt Furlane logo in the centre, connected to sports, culture, music and Pro Loco associations'
       : 'Il logo della Rêt Furlane al centro, collegato ad associazioni di sport, cultura, musica e Pro Loco');
   };
 
@@ -128,9 +131,9 @@
     const out = document.getElementById('copied');
     try {
       await navigator.clipboard.writeText('retfurlane@gmail.com');
-      out.textContent = lang === 'fur' ? 'Copiade' : 'Copiata';
+      out.textContent = lang === 'fur' ? 'Copiade' : lang === 'en' ? 'Copied' : 'Copiata';
     } catch (e) {
-      out.textContent = lang === 'fur' ? 'Copiile a man' : 'Copiala a mano';
+      out.textContent = lang === 'fur' ? 'Copiile a man' : lang === 'en' ? 'Copy it by hand' : 'Copiala a mano';
     }
   });
 
