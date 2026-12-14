@@ -1,5 +1,5 @@
 {
- "agg": "2026-12-10",
+ "agg": "2026-12-14",
  "a": [
   {
    "n": "APD RIZZI UDINE",
@@ -430,6 +430,16 @@
    "id": "pinte-spalti",
    "fb": "",
    "ig": ""
+  },
+  {
+   "n": "Pro Loco Roveredo di Varmo APS",
+   "g": "APS",
+   "s": "Pro Loco",
+   "c": "030130",
+   "cr": "Varmo",
+   "id": "pro-loco-roveredo-di-varmo-aps",
+   "fb": "https://www.facebook.com/Proloco.Roveredo.di.Varmo",
+   "ig": "https://www.instagram.com/proloco.roveredo"
   },
   {
    "n": "PRO LOCO TEOR",
