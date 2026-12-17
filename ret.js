@@ -18,7 +18,7 @@
   const small = window.matchMedia('(max-width:600px)');
   const PAGE = () => (small.matches ? 3 : 6);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const safeUrl = u => /^(https:\/\/|assets\/)/.test(String(u || '')) ? String(u) : '';
+  const safeUrl = u => /^(https:\/\/|assets\/|foto\/)/.test(String(u || '')) ? String(u) : '';
   let lang = 'fur';
   let shown = NLIM || PAGE();
   let news = [];
@@ -146,4 +146,52 @@
     .then(r => r.ok ? r.json() : [])
     .then(d => { news = Array.isArray(d) ? d : []; renderNews(); })
     .catch(() => renderNews());
+
+  /* intestazion: trasparente sul titul, plene cuant che si scor; menù a plen schermi */
+  const site = document.getElementById('site');
+  const menuB = document.querySelector('.menubtn');
+  const menu = document.getElementById('menu');
+  if (site) {
+    const onScroll = () => site.classList.toggle('solid', window.scrollY > 24);
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  }
+  if (menuB && menu && site) {
+    const setOpen = o => {
+      menu.hidden = !o; site.classList.toggle('open', o);
+      document.documentElement.classList.toggle('noscroll', o);
+      menuB.setAttribute('aria-expanded', String(o));
+      if (o) { const a = menu.querySelector('a'); if (a) a.focus(); } else menuB.focus();
+    };
+    menuB.addEventListener('click', () => setOpen(menu.hidden));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { if (!menu.hidden) { menu.hidden = true; site.classList.remove('open'); document.documentElement.classList.remove('noscroll'); menuB.setAttribute('aria-expanded', 'false'); } }));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) setOpen(false); });
+  }
+  /* teritori furlan in filigrane tal titul des pagjinis */
+  const ph = document.querySelector('.phead:not(.phimg)');
+  if (ph) {
+    Promise.all([fetch('comuns.json').then(r => r.json()), fetch('strats.json').then(r => r.json())]).then(([g, st]) => {
+      const fu = new Set(((st || {}).furlanofon || {}).ids || []);
+      const C = (g.c || []).filter(c => fu.has(c.id)); if (!C.length) return;
+      let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+      C.forEach(c => { const p = (c.d.match(/-?\d+(?:\.\d+)?/g) || []).map(Number); for (let i = 0; i + 1 < p.length; i += 2) { x0 = Math.min(x0, p[i]); x1 = Math.max(x1, p[i]); y0 = Math.min(y0, p[i + 1]); y1 = Math.max(y1, p[i + 1]); } });
+      const NS = 'http://www.w3.org/2000/svg', s = document.createElementNS(NS, 'svg');
+      s.setAttribute('class', 'pmap'); s.setAttribute('aria-hidden', 'true');
+      s.setAttribute('viewBox', `${x0 - 10} ${y0 - 10} ${x1 - x0 + 20} ${y1 - y0 + 20}`);
+      s.innerHTML = C.map(c => `<path d="${c.d}"/>`).join('');
+      ph.prepend(s);
+    }).catch(() => {});
+  }
+  /* galarie: botons indaûr / indenant */
+  const gt = document.getElementById('gtrack');
+  if (gt) document.querySelectorAll('.gbtn').forEach(b => b.addEventListener('click', () => {
+    const li = gt.querySelector('li'); const step = li ? li.getBoundingClientRect().width + 24 : 400;
+    gt.scrollBy({ left: Number(b.dataset.d) * step, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }));
+  /* comparse dolce des sezions */
+  const rv = document.querySelectorAll('[data-rv]');
+  if (rv.length && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    root.classList.add('rv');
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    rv.forEach(el => io.observe(el));
+  }
 }

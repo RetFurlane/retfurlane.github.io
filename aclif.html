@@ -11,29 +11,43 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="index.html"><img src="logo-64.png" alt="" width="44" height="44">Rêt Furlane</a>
-    <nav aria-label="Menu">
-      <a href="agjende.html"><span class="fur">Agjende</span><span class="it">Agenda</span><span class="en">Events</span></a>
-      <a href="associazions.html"><span class="fur">Associazions</span><span class="it">Associazioni</span><span class="en">Associations</span></a>
-      <a href="comunicats.html"><span class="fur">Comunicâts</span><span class="it">Comunicati</span><span class="en">Press</span></a>
-      <a href="index.html#cui"><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span><span class="en">About us</span></a>
-      <a href="imprescj.html"><span class="fur">Imprescj</span><span class="it">Strumenti</span><span class="en">Tools</span></a>
-      <a href="novitats.html"><span class="fur">Novitâts</span><span class="it">Novità</span><span class="en">News</span></a>
-      <a href="aderis.html" class="navcta"><span class="fur">Aderìs</span><span class="it">Aderisci</span><span class="en">Join</span></a>
-      <a href="aclif.html" aria-current="page">ACLiF</a>
-    </nav>
-    <div class="lang" role="group" aria-label="Lenghe / Lingua / Language">
-      <button type="button" id="l-fur" data-l="fur" aria-pressed="true">FUR</button>
-      <button type="button" id="l-it" data-l="it" aria-pressed="false">IT</button>
-      <button type="button" id="l-en" data-l="en" aria-pressed="false">EN</button>
+<header class="site" id="site">
+  <div class="hbar">
+    <button type="button" class="menubtn" aria-expanded="false" aria-controls="menu"><span class="mbi" aria-hidden="true"></span><span class="mbl"><span class="fur">Menù</span><span class="it">Menu</span><span class="en">Menu</span></span></button>
+    <a class="brand" href="index.html"><img src="logo-64.png" alt="" width="40" height="40"><span class="bn">Rêt Furlane</span></a>
+    <div class="hright">
+      <div class="lang" role="group" aria-label="Lenghe / Lingua / Language">
+        <button type="button" id="l-fur" data-l="fur" aria-pressed="true">FUR</button>
+        <button type="button" id="l-it" data-l="it" aria-pressed="false">IT</button>
+        <button type="button" id="l-en" data-l="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="hcta" href="aderis.html"><span class="fur">Aderìs</span><span class="it">Aderisci</span><span class="en">Join</span></a>
+    </div>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <div class="menuin">
+      <nav id="mainnav" aria-label="Menu"><ol>
+        <li><a href="agjende.html"><span class="mn">01</span><span class="ml"><span class="fur">Agjende</span><span class="it">Agenda</span><span class="en">Events</span></span></a></li>
+        <li><a href="associazions.html"><span class="mn">02</span><span class="ml"><span class="fur">Associazions</span><span class="it">Associazioni</span><span class="en">Associations</span></span></a></li>
+        <li><a href="comunicats.html"><span class="mn">03</span><span class="ml"><span class="fur">Comunicâts</span><span class="it">Comunicati</span><span class="en">Press</span></span></a></li>
+        <li><a href="index.html#cui"><span class="mn">04</span><span class="ml"><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span><span class="en">About us</span></span></a></li>
+        <li><a href="imprescj.html"><span class="mn">05</span><span class="ml"><span class="fur">Imprescj</span><span class="it">Strumenti</span><span class="en">Tools</span></span></a></li>
+        <li><a href="novitats.html"><span class="mn">06</span><span class="ml"><span class="fur">Novitâts</span><span class="it">Novità</span><span class="en">News</span></span></a></li>
+        <li><a href="aderis.html" class="mcta"><span class="mn">07</span><span class="ml"><span class="fur">Aderìs</span><span class="it">Aderisci</span><span class="en">Join</span></span></a></li>
+        <li><a href="aclif.html" aria-current="page"><span class="mn">08</span><span class="ml">ACLiF</span></a></li>
+      </ol></nav>
+      <div class="menuside">
+        <p class="msl">Rêt Furlane APS</p>
+        <p><span class="fur">Associazion di promozion sociâl che e met in rêt lis associazions furlanis di sport, culture, musiche e Pro Loco.</span><span class="it">Associazione di promozione sociale che mette in rete le associazioni friulane di sport, cultura, musica e Pro Loco.</span><span class="en">A social promotion association that connects Friulian sports, cultural, music and Pro Loco associations.</span></p>
+        <p class="mcon"><a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a><a href="https://www.instagram.com/retfurlane/">Instagram @retfurlane</a></p>
+        <p class="motto">Vive il Friûl che al fevele furlan!</p>
+      </div>
     </div>
   </div>
 </header>
 
 <main id="top">
-  <section class="phead band">
+  <section class="phead band phimg" style="--ph:url(foto/udin-libertat.jpg);--phm:url(foto/udin-libertat-m.jpg)">
     <div class="wrap">
       <h1>ACLiF</h1>
       <p><span class="fur">Assemblee de Comunitât Linguistiche Furlane: i 154 Comuns aderents, inzornâts de Rêt.</span><span class="it">Assemblea di Comunità Linguistica Friulana: i 154 Comuni aderenti, aggiornati dalla Rete.</span><span class="en">Assemblee de Comunitât Linguistiche Furlane: the 154 member municipalities, kept up to date by the Rêt.</span></p>
@@ -104,14 +118,18 @@
   </section>
 </main>
 
-<footer class="band">
+<footer class="site band">
   <div class="wrap">
-    <div class="cols">
-      <div class="fbrand"><img src="logo-64.png" alt="" width="64" height="64"><div><strong>Rêt Furlane APS</strong><span class="fur">Associazion di promozion sociâl</span><span class="it">Associazione di promozione sociale</span><span class="en">Social promotion association</span></div></div>
-      <div><strong><span class="fur">Contats</span><span class="it">Contatti</span><span class="en">Contacts</span></strong><a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a></div>
-      <div><strong>Social</strong><a href="https://www.instagram.com/retfurlane/">Instagram @retfurlane</a></div>
+    <div class="fgrid">
+      <div class="fbrand">
+        <img src="logo-64.png" alt="" width="64" height="64">
+        <div><strong>Rêt Furlane APS</strong><span><span class="fur">Lenghe, dirits e rapresentance pe comunitât furlane</span><span class="it">Lingua, diritti e rappresentanza per la comunità friulana</span><span class="en">Language, rights and representation for the Friulian community</span></span></div>
+      </div>
+      <div class="fcol"><h2><span class="fur">La Rêt</span><span class="it">La Rete</span><span class="en">The Rêt</span></h2><ul><li><a href="index.html#cui"><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span><span class="en">About us</span></a></li><li><a href="associazions.html"><span class="fur">Associazions</span><span class="it">Associazioni</span><span class="en">Associations</span></a></li><li><a href="comunicats.html"><span class="fur">Comunicâts</span><span class="it">Comunicati</span><span class="en">Press</span></a></li><li><a href="aclif.html"><span class="fur">ACLiF</span><span class="it">ACLiF</span><span class="en">ACLiF</span></a></li></ul></div>
+      <div class="fcol"><h2><span class="fur">Partecipâ</span><span class="it">Partecipare</span><span class="en">Take part</span></h2><ul><li><a href="aderis.html"><span class="fur">Aderìs</span><span class="it">Aderisci</span><span class="en">Join</span></a></li><li><a href="agjende.html"><span class="fur">Agjende</span><span class="it">Agenda</span><span class="en">Events</span></a></li><li><a href="novitats.html"><span class="fur">Novitâts</span><span class="it">Novità</span><span class="en">News</span></a></li><li><a href="imprescj.html"><span class="fur">Imprescj par scrivi par furlan</span><span class="it">Strumenti per scrivere in friulano</span><span class="en">Tools for writing in Friulian</span></a></li></ul></div>
+      <div class="fcol"><h2><span class="fur">Contats</span><span class="it">Contatti</span><span class="en">Contacts</span></h2><ul><li><a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a></li><li><a href="https://www.instagram.com/retfurlane/">Instagram @retfurlane</a></li><li>Plaçâl Val dal But, 8<br>Riçs (Udin)</li></ul></div>
     </div>
-    <p class="note">Rêt Furlane APS - Plaçâl Val dal But, 8 - Riçs (Udin) · <a href="imprescj.html"><span class="fur">Imprescj par scrivi par furlan</span><span class="it">Strumenti per scrivere in friulano</span><span class="en">Tools for writing in Friulian</span></a> · <a href="privacy.html">Privacy</a></p>
+    <p class="note">© 2026 Rêt Furlane APS · <span class="fur">Codiç fiscâl</span><span class="it">Codice fiscale</span><span class="en">Tax code</span> 94166790306 · <a href="privacy.html">Privacy</a></p>
   </div>
 </footer>
 

@@ -21,162 +21,221 @@
 </head>
 <body>
 
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="index.html"><img src="logo-64.png" alt="" width="44" height="44">Rêt Furlane</a>
-    <nav aria-label="Menu">
-      <a href="agjende.html"><span class="fur">Agjende</span><span class="it">Agenda</span><span class="en">Events</span></a>
-      <a href="associazions.html"><span class="fur">Associazions</span><span class="it">Associazioni</span><span class="en">Associations</span></a>
-      <a href="comunicats.html"><span class="fur">Comunicâts</span><span class="it">Comunicati</span><span class="en">Press</span></a>
-      <a href="index.html#cui"><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span><span class="en">About us</span></a>
-      <a href="imprescj.html"><span class="fur">Imprescj</span><span class="it">Strumenti</span><span class="en">Tools</span></a>
-      <a href="novitats.html"><span class="fur">Novitâts</span><span class="it">Novità</span><span class="en">News</span></a>
-      <a href="aderis.html" class="navcta"><span class="fur">Aderìs</span><span class="it">Aderisci</span><span class="en">Join</span></a>
-      <a href="aclif.html">ACLiF</a>
-    </nav>
-    <div class="lang" role="group" aria-label="Lenghe / Lingua / Language">
-      <button type="button" id="l-fur" data-l="fur" aria-pressed="true">FUR</button>
-      <button type="button" id="l-it" data-l="it" aria-pressed="false">IT</button>
-      <button type="button" id="l-en" data-l="en" aria-pressed="false">EN</button>
+<header class="site" id="site">
+  <div class="hbar">
+    <button type="button" class="menubtn" aria-expanded="false" aria-controls="menu"><span class="mbi" aria-hidden="true"></span><span class="mbl"><span class="fur">Menù</span><span class="it">Menu</span><span class="en">Menu</span></span></button>
+    <a class="brand" href="index.html"><img src="logo-64.png" alt="" width="40" height="40"><span class="bn">Rêt Furlane</span></a>
+    <div class="hright">
+      <div class="lang" role="group" aria-label="Lenghe / Lingua / Language">
+        <button type="button" id="l-fur" data-l="fur" aria-pressed="true">FUR</button>
+        <button type="button" id="l-it" data-l="it" aria-pressed="false">IT</button>
+        <button type="button" id="l-en" data-l="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="hcta" href="aderis.html"><span class="fur">Aderìs</span><span class="it">Aderisci</span><span class="en">Join</span></a>
+    </div>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <div class="menuin">
+      <nav id="mainnav" aria-label="Menu"><ol>
+        <li><a href="agjende.html"><span class="mn">01</span><span class="ml"><span class="fur">Agjende</span><span class="it">Agenda</span><span class="en">Events</span></span></a></li>
+        <li><a href="associazions.html"><span class="mn">02</span><span class="ml"><span class="fur">Associazions</span><span class="it">Associazioni</span><span class="en">Associations</span></span></a></li>
+        <li><a href="comunicats.html"><span class="mn">03</span><span class="ml"><span class="fur">Comunicâts</span><span class="it">Comunicati</span><span class="en">Press</span></span></a></li>
+        <li><a href="index.html#cui"><span class="mn">04</span><span class="ml"><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span><span class="en">About us</span></span></a></li>
+        <li><a href="imprescj.html"><span class="mn">05</span><span class="ml"><span class="fur">Imprescj</span><span class="it">Strumenti</span><span class="en">Tools</span></span></a></li>
+        <li><a href="novitats.html"><span class="mn">06</span><span class="ml"><span class="fur">Novitâts</span><span class="it">Novità</span><span class="en">News</span></span></a></li>
+        <li><a href="aderis.html" class="mcta"><span class="mn">07</span><span class="ml"><span class="fur">Aderìs</span><span class="it">Aderisci</span><span class="en">Join</span></span></a></li>
+        <li><a href="aclif.html"><span class="mn">08</span><span class="ml">ACLiF</span></a></li>
+      </ol></nav>
+      <div class="menuside">
+        <p class="msl">Rêt Furlane APS</p>
+        <p><span class="fur">Associazion di promozion sociâl che e met in rêt lis associazions furlanis di sport, culture, musiche e Pro Loco.</span><span class="it">Associazione di promozione sociale che mette in rete le associazioni friulane di sport, cultura, musica e Pro Loco.</span><span class="en">A social promotion association that connects Friulian sports, cultural, music and Pro Loco associations.</span></p>
+        <p class="mcon"><a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a><a href="https://www.instagram.com/retfurlane/">Instagram @retfurlane</a></p>
+        <p class="motto">Vive il Friûl che al fevele furlan!</p>
+      </div>
     </div>
   </div>
 </header>
 
 <main id="top">
-  <section class="band hero">
+
+  <!-- I. Titul: la rêt dissegnade sul teritori furlan -->
+  <section class="hhero">
+    <div class="hmapwrap" aria-hidden="true"><svg id="heromap"></svg></div>
+    <div class="hin">
+      <p class="eyebrow">Rêt Furlane APS</p>
+      <h1><span class="fur">Une vôs pe comunitât furlane</span><span class="it">Una voce per la comunità friulana</span><span class="en">A voice for the Friulian community</span></h1>
+      <p class="hsub fur">La rêt des associazions di sport, culture, musiche e Pro Loco dal Friûl, adun pe lenghe furlane.</p><p class="hsub it">La rete delle associazioni di sport, cultura, musica e Pro Loco del Friuli, insieme per la lingua friulana.</p><p class="hsub en">The network of Friûl's sports, cultural, music and Pro Loco associations, together for the Friulian language.</p>
+      <div class="hctas">
+        <a class="btn" href="aderis.html"><span class="fur">Aderìs ae Rêt</span><span class="it">Aderisci alla Rete</span><span class="en">Join the Rêt</span></a>
+        <a class="btn ghost" href="#cui"><span class="fur">Cognòs la Rêt</span><span class="it">Scopri la Rete</span><span class="en">Discover the Rêt</span></a>
+      </div>
+    </div>
+    <div class="hfoot">
+      <dl class="hfig">
+        <div><dt id="f-as">58</dt><dd><span class="fur">associazions</span><span class="it">associazioni</span><span class="en">associations</span></dd></div>
+        <div><dt id="f-co">38</dt><dd><span class="fur">Comuns</span><span class="it">Comuni</span><span class="en">municipalities</span></dd></div>
+        
+      </dl>
+      <p class="hcap"><span class="fur">Ogni pont al è un Comun cun associazions de Rêt</span><span class="it">Ogni punto è un Comune con associazioni della Rete</span><span class="en">Each point is a municipality with Rêt associations</span></p>
+    </div>
+  </section>
+
+  <!-- II. Cui che o sin -->
+  <section class="sec" id="cui">
     <div class="wrap">
-      <h1><span class="fur">La rêt des associazions furlanis</span><span class="it">La rete delle associazioni friulane</span><span class="en">The network of Friulian associations</span></h1>
-      <p class="sub"><span class="fur">Lenghe, dirits e rapresentance pe comunitât furlane</span><span class="it">Lingua, diritti e rappresentanza per la comunità friulana</span><span class="en">Language, rights and representation for the Friulian community</span></p>
-      <div class="herogrid">
-        <div class="fig"><svg id="net" role="img" aria-label="Rêt Furlane"></svg></div>
-        <div class="panel">
-          <p class="fur">Une associazion di promozion sociâl che e met in rêt associazions sportivis, culturâls, musicâls e Pro Loco, par dâ plui fuarce e plui vôs ae comunitât linguistiche furlane.</p>
-          <p class="it">Un'associazione di promozione sociale che mette in rete associazioni sportive, culturali, musicali e Pro Loco, per dare più forza e più voce alla comunità linguistica friulana.</p><p class="en">A social promotion association that connects sports, cultural and music associations and Pro Loco groups, to give more strength and a stronger voice to the Friulian linguistic community.</p>
-          <div class="ctas">
-            <a class="btn blu" href="#aderis"><span class="fur">Aderìs ae Rêt</span><span class="it">Aderisci alla Rete</span><span class="en">Join the Rêt</span></a>
-            <a class="btn ghost" href="comunicats.html#propuestis"><span class="fur">Lis propuestis</span><span class="it">Le proposte</span><span class="en">Our proposals</span></a>
-          </div>
+      <p class="eyebrow dk" data-rv><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span><span class="en">About us</span></p>
+      <h2 class="statement" data-rv><span class="fur">La comunitât furlane e je la minorance linguistiche plui grande di dut l'arc alpin.</span><span class="it">La comunità friulana è la minoranza linguistica più grande di tutto l'arco alpino.</span><span class="en">The Friulian community is the largest linguistic minority in the entire Alpine arc.</span></h2>
+      <div class="cols2" data-rv>
+        <p class="fur">Però no à une rêt di rapresentance come chês dai sudtirolês, dai valdostans, dai ladins o dai slovens. La Rêt e nas par jemplâ chest vueit e par fevelâ cun dutis lis istituzions, cence jessi un partît.</p><p class="it">Eppure non ha una rete di rappresentanza come quelle di sudtirolesi, valdostani, ladini o sloveni. La Rete nasce per colmare questo vuoto e per dialogare con tutte le istituzioni, senza essere un partito.</p><p class="en">Yet it lacks a network of representation like those of the South Tyroleans, the Aosta Valley, the Ladins or the Slovenes. The Rêt was created to fill this gap and to work with every institution, without being a political party.</p>
+        <p class="fur">La Rêt Furlane e je nassude dentri di ASF – Associazion Sportive Furlane, tant che Rêt Civiche Sportive Furlane. Vuê e je une associazion di promozion sociâl vierte a dutis lis realtâts associativis dal Friûl: sport, culture, musiche e Pro Loco.</p><p class="it">La Rêt Furlane nasce all'interno di ASF – Associazion Sportive Furlane, come Rêt Civiche Sportive Furlane. Oggi è un'associazione di promozione sociale aperta a tutte le realtà associative del Friuli: sport, cultura, musica e Pro Loco.</p><p class="en">The Rêt Furlane was born within ASF – Associazion Sportive Furlane, as the Rêt Civiche Sportive Furlane. Today it is a social promotion association open to every association in Friûl: sport, culture, music and Pro Loco.</p>
+      </div>
+      <ol class="princ" data-rv>
+        <li><span class="rn">I</span><h3><span class="fur">Partners, no socis</span><span class="it">Partner, non soci</span><span class="en">Partners, not members</span></h3><p class="fur">Lis associazions a aderissin come partners e a restin indipendentis.</p><p class="it">Le associazioni aderiscono come partner e restano indipendenti.</p><p class="en">Associations join as partners and remain independent.</p></li>
+        <li><span class="rn">II</span><h3><span class="fur">Di bant e cence impegn</span><span class="it">Gratis e senza impegno</span><span class="en">Free and without commitment</span></h3><p class="fur">L'acuardi di partenariât nol coste nuie e nol oblee a nuie.</p><p class="it">L'accordo di partenariato non costa nulla e non obbliga a nulla.</p><p class="en">The partnership agreement costs nothing and creates no obligations.</p></li>
+        <li><span class="rn">III</span><h3><span class="fur">Une vôs sole</span><span class="it">Una voce sola</span><span class="en">One voice</span></h3><p class="fur">Une rêt che e fevele cu lis istituzions e cun dutis lis fuarcis politichis.</p><p class="it">Una rete che dialoga con le istituzioni e con tutte le forze politiche.</p><p class="en">A network that talks with institutions and with every political force.</p></li>
+      </ol>
+    </div>
+  </section>
+
+
+  <!-- Intermieç: la bandiere furlane sore il Tiliment -->
+  <section class="inter" aria-label="Vive il Friûl che al fevele furlan!">
+    <img src="foto/bandiere.jpg" srcset="foto/bandiere-m.jpg 1100w, foto/bandiere.jpg 2200w" sizes="100vw" alt="" loading="lazy">
+    <div class="interin wrap"><p class="motto2" data-rv>Vive il Friûl<br>che al fevele furlan!</p></div>
+  </section>
+
+  <!-- III. Risultât in prime pagjine -->
+  <section class="feat" id="risultats">
+    <div class="fphoto"><img src="risultat-ueb.jpg" alt="" loading="lazy"></div>
+    <div class="fbody" data-rv>
+      <p class="eyebrow"><span class="fur">I nestris risultâts</span><span class="it">I nostri risultati</span><span class="en">Our results</span></p>
+      <p class="fmeta"><span class="fur">Protocol firmât · Avost 2026</span><span class="it">Protocollo firmato · Agosto 2026</span><span class="en">Agreement signed · August 2026</span></p>
+      <h2><span class="fur">La UEB Cividât e conte par furlan</span><span class="it">La UEB Cividale racconta in friulano</span><span class="en">UEB Cividât tells its story in Friulian</span></h2>
+      <p class="fur">Ai 5 di Avost dal 2026, te sede de Societât Filologjiche Furlane a Udin, ASF, la United Eagles Basketball Cividât e la Filologjiche a àn firmât un protocol: i canâi social de UEB a contin ancje par furlan i risultâts de scuadre.</p><p class="it">Il 5 agosto 2026, nella sede della Società Filologica Friulana a Udine, ASF, United Eagles Basketball Cividale e la Filologica hanno firmato un protocollo: i canali social della UEB raccontano anche in friulano i risultati della squadra.</p><p class="en">On 5 August 2026, at the headquarters of the Societât Filologjiche Furlane in Udin, ASF, United Eagles Basketball Cividât and the Filologjiche signed an agreement: UEB's social media channels now also report the team's results in Friulian.</p>
+      <p class="fsrc"><span class="fur">Su la stampe:</span><span class="it">Sulla stampa:</span><span class="en">In the press:</span> <a href="https://www.udineseblog.it/altri-sport/lo-sport-parla-friulano-nasce-la-collaborazione-tra-ueb-societa-filologica-friulana-e-associazion-sportive-furlane/">Udinese Blog</a> · <a href="https://radiocapodistria.rtvslo.si/articolo/notizie/friuli-venezia-giulia/sport-e-cultura-friulana-un-protocollo-firmato-a-udine/790098">Radio Capodistria</a></p>
+      <a class="lnk lt" href="comunicats.html"><span class="fur">Ducj i comunicâts</span><span class="it">Tutti i comunicati</span><span class="en">All press releases</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    </div>
+  </section>
+
+
+  <!-- Lis lidrîs: Tiziano Tessitori e il nestri percors -->
+  <section class="sec ivory" id="lidris">
+    <div class="wrap roots">
+      <figure class="rport" data-rv><img src="foto/tessitori.jpg" alt="Tiziano Tessitori" loading="lazy" width="447" height="594"><figcaption><span class="fur">Foto: Reale, Rome</span><span class="it">Foto: Reale, Roma</span><span class="en">Photo: Reale, Rome</span></figcaption></figure>
+      <div class="rtext" data-rv>
+        <p class="eyebrow dk"><span class="fur">Lis nestris lidrîs</span><span class="it">Le nostre radici</span><span class="en">Our roots</span></p>
+        <h2>Tiziano Tessitori</h2>
+        <p class="rsub"><span class="fur">Pari de Regjon, difensôr dal Friûl</span><span class="it">Padre della Regione, difensore del Friuli</span><span class="en">Father of the Region, defender of Friûl</span></p>
+        <p class="fur">Avocat, deputât ae Assemblee Costituente e senatôr, Tiziano Tessitori (Sedean, 1895 – Udin, 1973) al è il pari de Regjon. Ai 27 di Jugn dal 1947, cul so emendament, la Costituente e à metût il Friûl-Vignesie Julie tra lis regjons a statût speciâl. Al à scrit la prime version dal Statût e al à difindût il Friûl par dute la vite.</p><p class="it">Avvocato, deputato all'Assemblea Costituente e senatore, Tiziano Tessitori (Sedegliano, 1895 – Udine, 1973) è il padre della Regione. Il 27 giugno 1947, con il suo emendamento, la Costituente inserì il Friuli-Venezia Giulia tra le regioni a statuto speciale. Scrisse la prima stesura dello Statuto e difese il Friuli per tutta la vita.</p><p class="en">A lawyer, member of the Constituent Assembly and senator, Tiziano Tessitori (Sedean, 1895 – Udin, 1973) is the father of the Region. On 27 June 1947, through his amendment, the Constituent Assembly placed Friûl–Vignesie Julie among the regions with a special statute. He wrote the first draft of the Statute and defended Friûl throughout his life.</p>
+        <p class="rquote fur">La Rêt e cjape sù la sô ereditât: une vôs unide pal Friûl.</p><p class="rquote it">La Rete ne raccoglie l'eredità: una voce unita per il Friuli.</p><p class="rquote en">The Rêt carries on his legacy: a united voice for Friûl.</p>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="eyebrow dk tlh" data-rv><span class="fur">Il nestri percors</span><span class="it">Il nostro percorso</span><span class="en">Our journey</span></p>
+      <ol class="tline" data-rv><li><b>1947</b><span class="tld"><span class="fur">27 di Jugn</span><span class="it">27 giugno</span><span class="en">27 June</span></span><p><span class="fur">Emendament Tessitori ae Costituente: il Friûl-Vignesie Julie tra lis regjons a statût speciâl.</span><span class="it">Emendamento Tessitori alla Costituente: il Friuli-Venezia Giulia tra le regioni a statuto speciale.</span><span class="en">Tessitori amendment at the Constituent Assembly: Friûl–Vignesie Julie among the regions with a special statute.</span></p></li><li><b>2025</b><span class="tld"><span class="fur">2 di Avrîl</span><span class="it">2 aprile</span><span class="en">2 April</span></span><p><span class="fur">ASF e presente la Rêt Civiche Sportive Furlane.</span><span class="it">ASF presenta la Rêt Civiche Sportive Furlane.</span><span class="en">ASF presents the Rêt Civiche Sportive Furlane.</span></p></li><li><b>2026</b><span class="tld"><span class="fur">5 di Avost</span><span class="it">5 agosto</span><span class="en">5 August</span></span><p><span class="fur">Protocol cu la UEB Cividât e la Societât Filologjiche Furlane.</span><span class="it">Protocollo con la UEB Cividale e la Società Filologica Friulana.</span><span class="en">Agreement with UEB Cividât and the Societât Filologjiche Furlane.</span></p></li><li><b>2026</b><span class="tld"><span class="fur">22 di Setembar</span><span class="it">22 settembre</span><span class="en">22 September</span></span><p><span class="fur">Nas la APS Rêt Furlane, vierte a dutis lis associazions furlanis.</span><span class="it">Nasce l'APS Rêt Furlane, aperta a tutte le associazioni friulane.</span><span class="en">The Rêt Furlane APS is born, open to all Friulian associations.</span></p></li><li><b>2026</b><span class="tld"><span class="fur">1 di Dicembar</span><span class="it">1 dicembre</span><span class="en">1 December</span></span><p><span class="fur">Presentazion «Il furlan vuê: lenghe, dirits, avignî».</span><span class="it">Presentazione «Il furlan vuê: lenghe, dirits, avignî».</span><span class="en">Presentation “Il furlan vuê: lenghe, dirits, avignî”.</span></p></li></ol>
+    </div>
+  </section>
+
+  <!-- IV. Setôrs e muri des associazions -->
+  <section class="sec" id="numars">
+    <div class="wrap">
+      <div class="shead" data-rv>
+        <div>
+          <p class="eyebrow dk"><span class="fur">La Rêt sul teritori</span><span class="it">La Rete sul territorio</span><span class="en">The Rêt across the territory</span></p>
+          <h2><span class="fur">Lis associazions de Rêt</span><span class="it">Le associazioni della Rete</span><span class="en">The Rêt's associations</span></h2>
         </div>
+        <p class="lead fur">Sport, culture, musiche e Pro Loco: associazions indipendentis che a fevelin cuntune vôs sole.</p><p class="lead it">Sport, cultura, musica e Pro Loco: associazioni indipendenti che parlano con una voce sola.</p><p class="lead en">Sport, culture, music and Pro Loco: independent associations speaking with one voice.</p>
       </div>
+      
     </div>
+    <div class="muri" data-rv><ul id="muri"></ul><ul id="muri2" class="rev"></ul></div>
+    <div class="wrap"><a class="lnk" href="associazions.html"><span class="fur">Viôt la mape e dutis lis associazions</span><span class="it">Vedi la mappa e tutte le associazioni</span><span class="en">See the map and all associations</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
   </section>
 
-  <section class="band" id="cui">
-    <div class="wrap two">
+
+  <!-- Galarie: il nestri Friûl -->
+  <section class="gal" id="friul">
+    <div class="wrap ghead" data-rv>
       <div>
-        <h2><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span><span class="en">About us</span></h2>
-        <p class="lead fur">La Rêt Furlane e je nassude dentri di ASF – Associazion Sportive Furlane, tant che Rêt Civiche Sportive Furlane. Vuê e je une associazion di promozion sociâl vierte a dutis lis realtâts associativis dal Friûl: sport, culture, musiche e Pro Loco.</p>
-        <p class="lead it">La Rêt Furlane nasce all'interno di ASF – Associazion Sportive Furlane, come Rêt Civiche Sportive Furlane. Oggi è un'associazione di promozione sociale aperta a tutte le realtà associative del Friuli: sport, cultura, musica e Pro Loco.</p><p class="lead en">The Rêt Furlane was born within ASF – Associazion Sportive Furlane, as the Rêt Civiche Sportive Furlane. Today it is a social promotion association open to every association in Friûl: sport, culture, music and Pro Loco.</p>
-        <p class="fur">La comunitât furlane e je la minorance linguistiche plui grande di dut l'arc alpin, ma no à une rêt di rapresentance come chês dai sudtirolês, dai valdostans, dai ladins o dai slovens. La Rêt e nas par jemplâ chest vueit e par fevelâ cun dutis lis istituzions, cence jessi un partît.</p>
-        <p class="it">La comunità friulana è la minoranza linguistica più grande di tutto l'arco alpino, ma non ha una rete di rappresentanza come quelle di sudtirolesi, valdostani, ladini o sloveni. La Rete nasce per colmare questo vuoto e per dialogare con tutte le istituzioni, senza essere un partito.</p><p class="en">The Friulian community is the largest linguistic minority in the entire Alpine arc, yet it lacks a network of representation like those of the South Tyroleans, the Aosta Valley, the Ladins or the Slovenes. The Rêt was created to fill this gap and to work with every institution, without being a political party.</p>
+        <p class="eyebrow"><span class="fur">Une tiere, une lenghe</span><span class="it">Una terra, una lingua</span><span class="en">One land, one language</span></p>
+        <h2><span class="fur">Il nestri Friûl</span><span class="it">Il nostro Friuli</span><span class="en">Our Friûl</span></h2>
       </div>
-      <div class="boxes">
-        <div class="box"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="12" r="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="12" r="5" fill="none" stroke="#e3a72f" stroke-width="2"/></svg></span><div><strong><span class="fur">Partners, no socis</span><span class="it">Partner, non soci</span><span class="en">Partners, not members</span></strong><span class="fur">Lis associazions a aderissin come partners e a restin indipendentis.</span><span class="it">Le associazioni aderiscono come partner e restano indipendenti.</span><span class="en">Associations join as partners and remain independent.</span></div></div>
-        <div class="box"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#e3a72f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong><span class="fur">Di bant e cence impegn</span><span class="it">Gratis e senza impegno</span><span class="en">Free and without commitment</span></strong><span class="fur">L'acuardi di partenariât nol coste nuie e nol oblee a nuie.</span><span class="it">L'accordo di partenariato non costa nulla e non obbliga a nulla.</span><span class="en">The partnership agreement costs nothing and creates no obligations.</span></div></div>
-        <div class="box"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h3l6-4v14l-6-4H4z" fill="#fff"/><path d="M16 9c1.3 1.6 1.3 4.4 0 6M18.5 6.5c2.6 3 2.6 8 0 11" fill="none" stroke="#e3a72f" stroke-width="2" stroke-linecap="round"/></svg></span><div><strong><span class="fur">Une vôs sole</span><span class="it">Una voce sola</span><span class="en">One voice</span></strong><span class="fur">Une rêt che e fevele cu lis istituzions e cun dutis lis fuarcis politichis.</span><span class="it">Una rete che dialoga con le istituzioni e con tutte le forze politiche.</span><span class="en">A network that talks with institutions and with every political force.</span></div></div>
+      <div class="gnav">
+        <button type="button" class="gbtn" data-d="-1" aria-label="&larr;"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <button type="button" class="gbtn" data-d="1" aria-label="&rarr;"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
       </div>
     </div>
+    <ul class="gtrack" id="gtrack" data-rv><li><figure><img src="foto/cividat-sere-m.jpg" alt="" loading="lazy"><figcaption><b><span class="fur">Cividât</span><span class="it">Cividale del Friuli</span><span class="en">Cividât</span></b><span><span class="fur">Natison</span><span class="it">Natisone</span><span class="en">Natison</span></span></figcaption></figure></li><li><figure><img src="foto/aquilee-m.jpg" alt="" loading="lazy"><figcaption><b><span class="fur">Aquilee</span><span class="it">Aquileia</span><span class="en">Aquilee</span></b><span><span class="fur">Basiliche</span><span class="it">Basilica</span><span class="en">Basilica</span></span></figcaption></figure></li><li><figure><img src="foto/udin-libertat-m.jpg" alt="" loading="lazy"><figcaption><b><span class="fur">Udin</span><span class="it">Udine</span><span class="en">Udin</span></b><span><span class="fur">Plaçe de Libertât</span><span class="it">Piazza Libertà</span><span class="en">Plaçe de Libertât</span></span></figcaption></figure></li><li><figure><img src="foto/vile-manin-m.jpg" alt="" loading="lazy"><figcaption><b><span class="fur">Passarian</span><span class="it">Passariano</span><span class="en">Passarian</span></b><span><span class="fur">Vile Manin</span><span class="it">Villa Manin</span><span class="en">Vile Manin</span></span></figcaption></figure></li><li><figure><img src="foto/lussari-m.jpg" alt="" loading="lazy"><figcaption><b><span class="fur">Mont Lussari</span><span class="it">Monte Lussari</span><span class="en">Mont Lussari</span></b><span><span class="fur">Val Cjanâl</span><span class="it">Val Canale</span><span class="en">Val Cjanâl</span></span></figcaption></figure></li><li><figure><img src="foto/fusine-m.jpg" alt="" loading="lazy"><figcaption><b><span class="fur">Lâts di Fusine</span><span class="it">Laghi di Fusine</span><span class="en">Lâts di Fusine</span></b><span><span class="fur">Tarvis</span><span class="it">Tarvisio</span><span class="en">Tarvis</span></span></figcaption></figure></li><li><figure><img src="foto/goriuda-m.jpg" alt="" loading="lazy"><figcaption><b><span class="fur">Fontanon di Goriuda</span><span class="it">Fontanon di Goriuda</span><span class="en">Fontanon di Goriuda</span></b><span><span class="fur">Scluse</span><span class="it">Chiusaforte</span><span class="en">Scluse</span></span></figcaption></figure></li><li><figure><img src="foto/tiliment-sere-m.jpg" alt="" loading="lazy"><figcaption><b><span class="fur">Tiliment</span><span class="it">Tagliamento</span><span class="en">Tiliment</span></b><span><span class="fur">Il flum dal Friûl</span><span class="it">Il fiume del Friuli</span><span class="en">The river of Friûl</span></span></figcaption></figure></li></ul>
   </section>
 
-  <section class="band res" id="risultats">
+  <!-- V. Propuestis -->
+  <section class="sec ivory" id="propuestis-home">
     <div class="wrap">
-      <h2><span class="fur">I nestris risultâts</span><span class="it">I nostri risultati</span><span class="en">Our results</span></h2>
-      <p class="lead"><span class="fur">Acuardis concrets che a puartin il furlan te vite di ogni dì.</span><span class="it">Accordi concreti che portano il friulano nella vita di ogni giorno.</span><span class="en">Concrete agreements that bring Friulian into everyday life.</span></p>
-      <div class="resgrid one">
-        <article class="rcard">
-          <div class="rphoto"><img src="risultat-ueb.jpg" alt="" loading="lazy"></div>
-          <div class="rbody">
-            <span class="ok2"><span class="fur">Protocol firmât · Avost 2026</span><span class="it">Protocollo firmato · Agosto 2026</span><span class="en">Agreement signed · August 2026</span></span>
-            <h3><span class="fur">La UEB Cividât e conte par furlan</span><span class="it">La UEB Cividale racconta in friulano</span><span class="en">UEB Cividât tells its story in Friulian</span></h3>
-            <p class="fur">Ai 5 di Avost dal 2026, te sede de Societât Filologjiche Furlane a Udin, ASF, la United Eagles Basketball Cividât e la Filologjiche a àn firmât un protocol: i canâi social de UEB a contin ancje par furlan i risultâts de scuadre. La Filologjiche e da la consulence linguistiche e ASF e coordene la iniziative.</p>
-            <p class="it">Il 5 agosto 2026, nella sede della Società Filologica Friulana a Udine, ASF, United Eagles Basketball Cividale e la Filologica hanno firmato un protocollo: i canali social della UEB raccontano anche in friulano i risultati della squadra. La Filologica offre la consulenza linguistica e ASF coordina l'iniziativa.</p><p class="en">On 5 August 2026, at the headquarters of the Societât Filologjiche Furlane in Udin, ASF, United Eagles Basketball Cividât and the Filologjiche signed an agreement: UEB's social media channels now also report the team's results in Friulian. The Filologjiche provides language advice and ASF coordinates the initiative.</p>
-            <ul class="chips" style="margin-top:auto"><li>ASF</li><li><span class="fur">UEB Cividât</span><span class="it">UEB Cividale</span><span class="en">UEB Cividât</span></li><li><span class="fur">Societât Filologjiche Furlane</span><span class="it">Società Filologica Friulana</span><span class="en">Societât Filologjiche Furlane</span></li></ul>
-            <p class="srcs"><span class="fur">Su la stampe:</span><span class="it">Sulla stampa:</span><span class="en">In the press:</span> <a href="https://www.udineseblog.it/altri-sport/lo-sport-parla-friulano-nasce-la-collaborazione-tra-ueb-societa-filologica-friulana-e-associazion-sportive-furlane/">Udinese Blog</a> · <a href="https://radiocapodistria.rtvslo.si/articolo/notizie/friuli-venezia-giulia/sport-e-cultura-friulana-un-protocollo-firmato-a-udine/790098">Radio Capodistria</a></p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="band pale" id="numars">
-    <div class="wrap hnumband">
-      <div>
-        <h2><span class="fur">La Rêt in numars</span><span class="it">La Rete in numeri</span><span class="en">The Rêt in numbers</span></h2>
-        <div class="hnum" id="hnum"></div>
-        <a class="btn blu" style="margin-top:22px" href="associazions.html"><span class="fur">Viôt la mape e dutis lis associazions</span><span class="it">Vedi la mappa e tutte le associazioni</span><span class="en">See the map and all associations</span></a>
-      </div>
-      <a class="hmapimg" href="associazions.html" aria-label="Mape / Mappa"><svg id="hmap" viewBox="0 0 1000 1000"></svg></a>
-    </div>
-  </section>
-
-  <section class="band" id="propuestis-home">
-    <div class="wrap">
-      <h2><span class="fur">Lis nestris propuestis</span><span class="it">Le nostre proposte</span><span class="en">Our proposals</span></h2>
-      <p class="lead"><span class="fur">Il furlan te scuele e un centri pes minorancis linguistichis: ce che la Rêt e domande a Regjon e Universitât.</span><span class="it">Il friulano nella scuola e un centro per le minoranze linguistiche: cosa chiede la Rete a Regione e Università.</span><span class="en">Friulian in schools and a centre for linguistic minorities: what the Rêt is asking of the Region and the University.</span></p>
-      <a class="seeall" href="comunicats.html#propuestis"><span class="fur">Lei lis propuestis →</span><span class="it">Leggi le proposte →</span><span class="en">Read the proposals →</span></a>
-    </div>
-  </section>
-
-  <section class="band" id="agjende">
-    <div class="wrap">
-      <h2><span class="fur">Agjende</span><span class="it">Agenda</span><span class="en">Events</span></h2>
-      <p class="lead"><span class="fur">I prossims apontaments de Rêt e des sôs associazions.</span><span class="it">I prossimi appuntamenti della Rete e delle sue associazioni.</span><span class="en">Upcoming events of the Rêt and its associations.</span></p>
-      <ul class="agj" id="agjlist" data-limit="2"></ul>
-      <a class="seeall" href="agjende.html"><span class="fur">Dute l'agjende →</span><span class="it">Tutta l'agenda →</span><span class="en">Full events calendar →</span></a>
-    </div>
-  </section>
-
-  <section class="band" id="novitats">
-    <div class="wrap">
-      <div class="newshead">
-        <h2><span class="fur">Novitâts</span><span class="it">Novità</span><span class="en">News</span></h2>
-        <a class="igl" href="https://www.instagram.com/retfurlane/"><span class="fur">Ancje su Instagram</span><span class="it">Anche su Instagram</span><span class="en">Also on Instagram</span> @retfurlane</a>
-      </div>
-      <ul class="news" id="newslist" data-limit="3"></ul>
-      <a class="seeall" href="novitats.html"><span class="fur">Dutis lis novitâts →</span><span class="it">Tutte le novità →</span><span class="en">All news →</span></a>
-    </div>
-  </section>
-
-  <section class="band navy" id="aderis">
-    <div class="wrap two">
-      <div>
-        <h2><span class="fur">Puarte la tô associazion te Rêt</span><span class="it">Porta la tua associazione nella Rete</span><span class="en">Bring your association into the Rêt</span></h2>
-        <p class="lead fur">Associazions sportivis, culturâls, musicâls e Pro Loco a puedin deventâ partners de Rêt Furlane cuntun acuardi di partenariât di bant. No si devente socis e no si cjape nissun impegn.</p>
-        <p class="lead it">Associazioni sportive, culturali, musicali e Pro Loco possono diventare partner della Rêt Furlane con un accordo di partenariato gratuito. Non si diventa soci e non si prende alcun impegno.</p><p class="lead en">Sports, cultural and music associations and Pro Loco groups can become partners of the Rêt Furlane through a free partnership agreement. You do not become a member and there is no commitment.</p>
-        <ul class="chips fur"><li>Sport</li><li>Culture</li><li>Musiche</li><li>Pro Loco</li></ul>
-        <ul class="chips it"><li>Sport</li><li>Cultura</li><li>Musica</li><li>Pro Loco</li></ul><ul class="chips en"><li>Sport</li><li>Culture</li><li>Music</li><li>Pro Loco</li></ul>
-      </div>
-      <div>
-        <ul class="steps">
-          <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="10" y="5" width="24" height="34" rx="3" fill="none" stroke="#e3a72f" stroke-width="3"/><path d="M16 15h12M16 22h12M16 29h7" stroke="#e3a72f" stroke-width="3" stroke-linecap="round"/></svg><span><span class="fur">Jemple il modul: a bastin 3 minûts</span><span class="it">Compila il modulo: bastano 3 minuti</span><span class="en">Fill in the form: it takes 3 minutes</span></span></li>
-          <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="16" cy="22" r="10" fill="none" stroke="#e3a72f" stroke-width="3"/><circle cx="28" cy="22" r="10" fill="none" stroke="#e3a72f" stroke-width="3"/></svg><span><span class="fur">O sotscrivìn l'acuardi di partenariât, di bant</span><span class="it">Sottoscriviamo l'accordo di partenariato, gratuito</span><span class="en">We sign the partnership agreement, free of charge</span></span></li>
-          <li><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M7 9h30v20H20l-8 7v-7H7z" fill="none" stroke="#e3a72f" stroke-width="3" stroke-linejoin="round"/></svg><span><span class="fur">O presentìn la tô associazion sui social de Rêt</span><span class="it">Presentiamo la tua associazione sui social della Rete</span><span class="en">We introduce your association on the Rêt's social media</span></span></li>
-        </ul>
-        <a class="btn" href="https://forms.gle/pUQpv2MvZqTGbr2d9"><span class="fur">Cemût aderî (3 minûts)</span><span class="it">Come aderire (3 minuti)</span><span class="en">How to join (3 minutes)</span></a>
-        <div class="mail">
-          <span><span class="fur">Par informazions:</span><span class="it">Per informazioni:</span><span class="en">For information:</span></span>
-          <a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a>
-          <button type="button" class="copy" id="copy"><span class="fur">Copie</span><span class="it">Copia</span><span class="en">Copy</span></button>
-          <span class="ok" id="copied" aria-live="polite"></span>
+      <div class="shead" data-rv>
+        <div>
+          <p class="eyebrow dk"><span class="fur">Lis nestris propuestis</span><span class="it">Le nostre proposte</span><span class="en">Our proposals</span></p>
+          <h2><span class="fur">Ce che o domandìn</span><span class="it">Cosa chiediamo</span><span class="en">What we are asking for</span></h2>
         </div>
+        <p class="lead fur">Ce che la Rêt e domande a Regjon e Universitât, in non de comunitât furlane.</p><p class="lead it">Cosa chiede la Rete a Regione e Università, a nome della comunità friulana.</p><p class="lead en">What the Rêt is asking of the Region and the University, on behalf of the Friulian community.</p>
+      </div>
+      <ol class="props2">
+        <li data-rv><span class="rn">I</span><div><h3><span class="fur">Il furlan te scuele</span><span class="it">Il friulano nella scuola</span><span class="en">Friulian in schools</span></h3><p class="fur">Rinfuarçâ l'insegnament opzionâl che al esist vuê e vierzi scuelis e sezions bilengâls e imersivis.</p><p class="it">Rafforzare l'insegnamento opzionale che esiste oggi e aprire scuole e sezioni bilingui e immersive.</p><p class="en">Strengthen the optional teaching that exists today, and open bilingual and immersion schools and classes.</p></div></li>
+        <li data-rv><span class="rn">II</span><div><h3><span class="fur">Un centri pes minorancis linguistichis</span><span class="it">Un centro per le minoranze linguistiche</span><span class="en">A centre for linguistic minorities</span></h3><p class="fur">A Udin, un centri internazionâl dedicât aes minorancis linguistichis. Ae Universitât dal Friûl, un cors che al studie lis minorancis in dutis lis lôr dimensions.</p><p class="it">A Udine, un centro internazionale dedicato alle minoranze linguistiche. All'Università di Udine, un corso che studi le minoranze in tutte le loro dimensioni.</p><p class="en">In Udin, an international centre devoted to linguistic minorities. At the University of Friûl, a course studying minorities in all their dimensions.</p></div></li>
+      </ol>
+      <a class="lnk" href="comunicats.html#propuestis" data-rv><span class="fur">Lei lis propuestis</span><span class="it">Leggi le proposte</span><span class="en">Read the proposals</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    </div>
+  </section>
+
+  <!-- VI. Agjende e novitâts -->
+  <section class="sec" id="agjende">
+    <div class="wrap brief">
+      <div data-rv>
+        <div class="bhead"><h2><span class="fur">Agjende</span><span class="it">Agenda</span><span class="en">Events</span></h2><a class="lnk sm" href="agjende.html"><span class="fur">Dute l'agjende</span><span class="it">Tutta l'agenda</span><span class="en">Full calendar</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+        <ul class="agj hagj" id="agjlist" data-limit="3"></ul>
+      </div>
+      <div id="novitats" data-rv>
+        <div class="bhead"><h2><span class="fur">Novitâts</span><span class="it">Novità</span><span class="en">News</span></h2><a class="lnk sm" href="novitats.html"><span class="fur">Dutis lis novitâts</span><span class="it">Tutte le novità</span><span class="en">All news</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+        <ul class="news hnews" id="newslist" data-limit="4"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- VII. Aderìs -->
+  <section class="join" id="aderis">
+    <img class="jbg" src="foto/rcsf-2025.jpg" srcset="foto/rcsf-2025-m.jpg 1000w, foto/rcsf-2025.jpg 2000w" sizes="100vw" alt="" loading="lazy">
+    <div class="wrap">
+      <p class="eyebrow" data-rv><span class="fur">Aderìs</span><span class="it">Aderisci</span><span class="en">Join</span></p>
+      <h2 class="statement lt" data-rv><span class="fur">Plui associazions, plui vôs pal furlan.</span><span class="it">Più associazioni, più voce per il friulano.</span><span class="en">More associations, a stronger voice for Friulian.</span></h2>
+      <ol class="jsteps" data-rv>
+        <li><span class="rn">I</span><span class="fur">Jemple il modul: a bastin 3 minûts</span><span class="it">Compila il modulo: bastano 3 minuti</span><span class="en">Fill in the form: it takes 3 minutes</span></li>
+        <li><span class="rn">II</span><span class="fur">O sotscrivìn l'acuardi di partenariât, di bant</span><span class="it">Sottoscriviamo l'accordo di partenariato, gratuito</span><span class="en">We sign the partnership agreement, free of charge</span></li>
+        <li><span class="rn">III</span><span class="fur">O presentìn la tô associazion sui social de Rêt</span><span class="it">Presentiamo la tua associazione sui social della Rete</span><span class="en">We introduce your association on the Rêt's social media</span></li>
+      </ol>
+      <div class="jcta" data-rv>
+        <a class="btn big" href="https://forms.gle/pUQpv2MvZqTGbr2d9"><span class="fur">Aderìs cumò</span><span class="it">Aderisci ora</span><span class="en">Join now</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+        <p><span class="fur">Di bant · 3 minûts</span><span class="it">Gratis · 3 minuti</span><span class="en">Free · 3 minutes</span> · <a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a></p>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="band">
+<footer class="site band">
   <div class="wrap">
-    <div class="cols">
-      <div class="fbrand"><img src="logo-64.png" alt="" width="64" height="64"><div><strong>Rêt Furlane APS</strong><span class="fur">Associazion di promozion sociâl</span><span class="it">Associazione di promozione sociale</span><span class="en">Social promotion association</span></div></div>
-      <div><strong><span class="fur">Contats</span><span class="it">Contatti</span><span class="en">Contacts</span></strong><a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a></div>
-      <div><strong>Social</strong><a href="https://www.instagram.com/retfurlane/">Instagram @retfurlane</a></div>
+    <div class="fgrid">
+      <div class="fbrand">
+        <img src="logo-64.png" alt="" width="64" height="64">
+        <div><strong>Rêt Furlane APS</strong><span><span class="fur">Lenghe, dirits e rapresentance pe comunitât furlane</span><span class="it">Lingua, diritti e rappresentanza per la comunità friulana</span><span class="en">Language, rights and representation for the Friulian community</span></span></div>
+      </div>
+      <div class="fcol"><h2><span class="fur">La Rêt</span><span class="it">La Rete</span><span class="en">The Rêt</span></h2><ul><li><a href="index.html#cui"><span class="fur">Cui che o sin</span><span class="it">Chi siamo</span><span class="en">About us</span></a></li><li><a href="associazions.html"><span class="fur">Associazions</span><span class="it">Associazioni</span><span class="en">Associations</span></a></li><li><a href="comunicats.html"><span class="fur">Comunicâts</span><span class="it">Comunicati</span><span class="en">Press</span></a></li><li><a href="aclif.html"><span class="fur">ACLiF</span><span class="it">ACLiF</span><span class="en">ACLiF</span></a></li></ul></div>
+      <div class="fcol"><h2><span class="fur">Partecipâ</span><span class="it">Partecipare</span><span class="en">Take part</span></h2><ul><li><a href="aderis.html"><span class="fur">Aderìs</span><span class="it">Aderisci</span><span class="en">Join</span></a></li><li><a href="agjende.html"><span class="fur">Agjende</span><span class="it">Agenda</span><span class="en">Events</span></a></li><li><a href="novitats.html"><span class="fur">Novitâts</span><span class="it">Novità</span><span class="en">News</span></a></li><li><a href="imprescj.html"><span class="fur">Imprescj par scrivi par furlan</span><span class="it">Strumenti per scrivere in friulano</span><span class="en">Tools for writing in Friulian</span></a></li></ul></div>
+      <div class="fcol"><h2><span class="fur">Contats</span><span class="it">Contatti</span><span class="en">Contacts</span></h2><ul><li><a href="mailto:retfurlane@gmail.com">retfurlane@gmail.com</a></li><li><a href="https://www.instagram.com/retfurlane/">Instagram @retfurlane</a></li><li>Plaçâl Val dal But, 8<br>Riçs (Udin)</li></ul></div>
     </div>
-    <p class="note">Rêt Furlane APS - Plaçâl Val dal But, 8 - Riçs (Udin) · <a href="imprescj.html"><span class="fur">Imprescj par scrivi par furlan</span><span class="it">Strumenti per scrivere in friulano</span><span class="en">Tools for writing in Friulian</span></a> · <a href="privacy.html">Privacy</a></p>
+    <p class="note">© 2026 Rêt Furlane APS · <span class="fur">Codiç fiscâl</span><span class="it">Codice fiscale</span><span class="en">Tax code</span> 94166790306 · <a href="privacy.html">Privacy</a></p>
   </div>
 </footer>
 
 <script src="ret.js"></script>
 <script src="associazions.js"></script>
-<script src="home-mape.js"></script>
+<script src="cjase.js"></script>
 </body>
 </html>
