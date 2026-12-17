@@ -167,7 +167,7 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) setOpen(false); });
   }
   /* teritori furlan in filigrane tal titul des pagjinis */
-  const ph = document.querySelector('.phead:not(.phimg)');
+  const ph = document.querySelector('.phead:not(.phimg):not(.phacl)');
   if (ph) {
     Promise.all([fetch('comuns.json').then(r => r.json()), fetch('strats.json').then(r => r.json())]).then(([g, st]) => {
       const fu = new Set(((st || {}).furlanofon || {}).ids || []);
