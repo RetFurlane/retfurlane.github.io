@@ -814,3 +814,11 @@ main .ghead h2::before{display:none}
 @media(prefers-reduced-motion:reduce){.aclst,.aclsc{animation:none}}
 @media(max-width:1100px){.aclsc{display:none}}
 @media(max-width:820px){.phead.phacl{min-height:460px}.aclart{right:-6%;top:72px;bottom:auto;height:60%;opacity:.35}.aclst{height:100%}.aclart::before{display:none}}
+
+/* mape des associazions: plui contrast */
+#mape path{fill:#e4e9f2;stroke:#fff;stroke-width:1.1}
+#mape path.a1{fill:#f0cf7a}#mape path.a2{fill:#cf9a2e}#mape path.a4{fill:#7f5a12}
+#mape path:hover{stroke:var(--dk);stroke-width:2}
+#mape path.sel{fill:var(--dk);stroke:#fff}
+#mape path.hit{stroke:var(--dk);stroke-width:2.4}
+.legend i{border:0}
