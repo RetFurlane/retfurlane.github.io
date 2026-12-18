@@ -831,3 +831,4 @@ main .ghead h2::before{display:none}
 .retsc>span{font:600 12.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--oro2);max-width:20ch;line-height:1.6}
 @media(max-width:1100px){.retsc{display:none}}
 @media(max-width:820px){.phret .aclart{right:20px;top:96px;height:130px;opacity:1}.phret .retst{height:130px}}
+.phead.phppl{background-position:center,center,center 62%}
