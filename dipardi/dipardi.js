@@ -9,18 +9,64 @@
   const lk = (h, c, ...k) => { const a = el('a', c, ...k); a.href = h; return a; };
   const data = d => { const [y, m, g] = d.split('-').map(Number); const w = DIS[new Date(y, m - 1, g).getDay()]; return g === 1 ? `${w} prin di ${MES[m - 1]} dal ${y}` : `${w} ai ${g} di ${MES[m - 1]} dal ${y}`; };
   const get = f => fetch(f, {cache: 'no-cache'}).then(r => { if (!r.ok) throw 0; return r.json(); });
-  let geo = [], eds = [], cur = null;
+  let geo = [], eds = [], cur = null, mont = null, foto = [];
 
-  const gnove = (g, big, bigSez) => {
+  /* ---- une imagjin par ogni gnove: foto di archivi, mape, numar o risultât ---- */
+  const NS = 'http://www.w3.org/2000/svg';
+  const sv = (t, at, txt) => { const e = document.createElementNS(NS, t); for (const k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; return e; };
+  const MW = 20000, mx = l => (l + 180) / 360 * MW, my = a => MW / 2 - MW / (2 * Math.PI) * Math.log(Math.tan(Math.PI / 4 + a * Math.PI / 360));
+  const vista = (cx, cy, w, h, ar) => { if (w / h < ar) w = h * ar; else h = w / ar; return [cx - w / 2, cy - h / 2, w, h]; };
+  const pont = (s, x, y, u, n, dir) => {
+    s.append(sv('circle', {cx: x, cy: y, r: u * 1.15, class: 'ip', 'stroke-width': u * .7}));
+    if (n) s.append(sv('text', {x: x + (dir < 0 ? -u * 2.3 : u * 2.3), y: y + u * 1.35, 'font-size': u * 4.2, 'stroke-width': u * .9, 'text-anchor': dir < 0 ? 'end' : 'start'}, n));
+  };
+  const mapeMont = (im, ar) => {
+    const on = new Set(im.p || []), sel = mont.filter(c => on.has(c.i)), L = im.l || [];
+    let b = [1e9, 1e9, -1e9, -1e9];
+    const add = (x, y, X, Y) => { b = [Math.min(b[0], x), Math.min(b[1], y), Math.max(b[2], X), Math.max(b[3], Y)]; };
+    if (im.z && L.length) { const g = im.z / 360 * MW / 2; L.forEach(p => add(mx(p[2]) - g, my(p[1]) - g * .6, mx(p[2]) + g, my(p[1]) + g * .6)); }
+    else { sel.forEach(c => add(...c.b)); L.forEach(p => add(mx(p[2]), my(p[1]), mx(p[2]), my(p[1]))); }
+    if (b[0] > b[2]) return null;
+    const v = vista((b[0] + b[2]) / 2, (b[1] + b[3]) / 2, Math.max((b[2] - b[0]) * 1.7, 520), Math.max((b[3] - b[1]) * 1.6, 290), ar);
+    const s = sv('svg', {viewBox: v.join(' '), 'aria-hidden': 'true', preserveAspectRatio: 'xMidYMid slice'}), u = v[2] / 100;
+    mont.forEach(c => { if (c.b[0] < v[0] + v[2] * 1.2 && c.b[2] > v[0] - v[2] * .2 && c.b[1] < v[1] + v[3] * 1.2 && c.b[3] > v[1] - v[3] * .2) s.append(sv('path', {d: c.d, class: on.has(c.i) ? 'ion' : '', 'stroke-width': u * .16})); });
+    L.forEach(p => pont(s, mx(p[2]), my(p[1]), u, p[0], mx(p[2]) > v[0] + v[2] * .62 ? -1 : 1));
+    if (im.n && sel.length && !L.some(p => p[0] === im.n)) s.append(sv('text', {x: v[0] + u * 4, y: v[1] + v[3] - u * 4.5, 'font-size': u * 6.4, 'stroke-width': u, class: 'in'}, im.n));
+    return s;
+  };
+  const mapeFriul = (l, ar) => {
+    const c = geo.find(x => x.f === l); if (!c) return null;
+    const v = vista(c.x, c.y, 330, 240, ar), u = v[2] / 100, s = sv('svg', {viewBox: v.join(' '), 'aria-hidden': 'true', preserveAspectRatio: 'xMidYMid slice'});
+    geo.forEach(x => s.append(sv('path', {d: x.d, class: x === c ? 'ion' : '', 'stroke-width': u * .25})));
+    pont(s, c.x, c.y, u, l, 1);
+    const k = u * 24 / 1000, m = sv('g', {transform: `translate(${v[0] + v[2] - u * 27} ${v[1] + v[3] - u * 29}) scale(${k})`, class: 'ins'});
+    geo.forEach(x => m.append(sv('path', {d: x.d, 'stroke-width': 0})));
+    m.append(sv('circle', {cx: c.x, cy: c.y, r: 42, class: 'ig'})); s.append(m);
+    return s;
+  };
+  const imagjin = g => {
+    let im = g.img || {};
+    const f = el('figure', 'dpi');
+    if (g.pont) { f.classList.add('ipt'); f.append(el('span', '', g.pont.a), el('b', '', String(g.pont.ap)), el('span', '', g.pont.b), el('b', '', String(g.pont.bp))); return f; }
+    if (im.t === 'foto') {
+      const x = foto.find(y => y.f === im.f);
+      if (x) { const p = el('img'); p.src = '../foto/' + x.f + '-m.jpg'; p.alt = ''; p.loading = 'lazy'; f.append(p, el('figcaption', '', x.n + ' · foto di archivi' + (x.a ? ' · ' + x.a : ''))); return f; }
+      im = {};
+    }
+    if (im.t === 'numar') { f.classList.add('inu'); f.append(el('b', String(im.v).length > 6 ? 'lun' : '', String(im.v)), el('span', '', im.x || '')); return f; }
+    const fas = im.t === 'mape' && mont ? ar => mapeMont(im, ar) : g.lucs?.length ? ar => mapeFriul(g.lucs[0], ar) : null;
+    if (fas && fas(1.78)) f.mape = fas; else { f.classList.add('inu'); f.append(el('b', 'lun', CURT[g.sez])); }
+    if (g.an) f.append(el('span', 'ian', String(g.an)));
+    return f;
+  };
+
+  const mapis = () => document.querySelectorAll('.dpi').forEach(f => { if (!f.mape) return; const s = f.mape(f.clientWidth / (f.clientHeight || 1) || 1.78); f.querySelector('svg')?.remove(); f.prepend(s); });
+
+  const gnove = (g, big) => {
     const a = el('article', 'dpn' + (big ? ' b' : '')); a.id = g.id;
     const k = g.lucs?.length ? el('p', 'dpk', g.lucs.join(' · ')) : null;
-    const h = el('h3', '', g.titul);
-    const pt = g.pont ? el('div', 'dppt', el('span', '', g.pont.a), el('b', '', String(g.pont.ap)), el('span', '', g.pont.b), el('b', '', String(g.pont.bp))) : null;
-    const an = g.an ? el('p', 'dpan', String(g.an)) : null;
-    const t = g.test.map(p => el('p', '', p));
     const f = el('p', 'dpf', el('span', '', g.fonts.length > 1 ? 'Fonts:' : 'Font:'), ...g.fonts.filter(x => /^https:\/\//.test(x.u)).map(x => lk(x.u, '', x.n)));
-    if (big) a.append(el('div', '', k, an, h, el('p', 'cu', g.curt), pt), el('div', '', ...t, f));
-    else a.append(...[k, an, h, pt, ...t, f].filter(Boolean));
+    a.append(imagjin(g), el('div', 'dpt', k, el('h3', '', g.titul), big ? el('p', 'cu', g.curt) : null, ...g.test.map(p => el('p', '', p)), f));
     return a;
   };
 
@@ -59,7 +105,7 @@
       const x = el('section', 'band dps' + (i % 2 ? '' : ' pale'), w); x.id = 's-' + s; return x;
     }));
     $('edizions').classList.toggle('pale', act.length % 2 === 0);
-    mape(gn);
+    mape(gn); mapis();
     $('eds').replaceChildren(...eds.slice(0, 60).map(x => { const b = el('button', '', el('span', '', data(x.d)), x.t); b.type = 'button'; if (x.d === e.date) b.setAttribute('aria-current', 'true'); b.addEventListener('click', () => { location.hash = 'ed-' + x.d; }); return el('li', '', b); }));
     if (eds.length > 7 && !$('dut')) { const b = el('button', 'btn blu dpdut', 'Dutis lis edizions'); b.id = 'dut'; b.type = 'button'; b.addEventListener('click', () => { $('eds').classList.add('dut'); b.remove(); }); $('eds').after(b); }
   };
@@ -74,11 +120,11 @@
 
   (async () => {
     try {
-      [eds, geo] = await Promise.all([get('edizions.json'), get('friul.json').catch(() => [])]);
+      [eds, geo, mont, foto] = await Promise.all([get('edizions.json'), get('friul.json').catch(() => []), get('mont.json').catch(() => null), get('foto.json').catch(() => [])]);
       eds.sort((a, b) => b.d.localeCompare(a.d));
       await vai();
       addEventListener('hashchange', () => vai().catch(() => {}));
-      let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => mape(cur.gnovis), 150); });
+      let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => { mape(cur.gnovis); mapis(); }, 150); });
     } catch {
       $('when').textContent = 'La edizion di vuê no si è cjamade';
       $('gnovis').replaceChildren(el('p', 'empty', 'No rivìn a cjamâ lis gnovis in chest moment. Torne a provâ ca di pôc.'));
