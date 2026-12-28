@@ -1,0 +1,217 @@
+{
+ "date": "2026-12-28",
+ "ore": "15:00",
+ "numars_nn": "Marcjâts, vierzidure di lunis ai 28 di Dicembar",
+ "numars": [
+  {"n": "Borse di Milan", "v": "51.208", "d": "+0,03%"},
+  {"n": "Petroli Brent", "v": "90,77 $", "d": "al baril"},
+  {"n": "Gas a Amsterdam", "v": "64,75 €", "d": "+1,4% par megawatt ore"},
+  {"n": "Spread Btp-Bund", "v": "105,6", "d": "ponts"},
+  {"n": "Euro", "v": "1,0691 $", "d": "in piçul calâ"}
+ ],
+ "gnovis": [
+  {
+   "id": "cuba", "sez": "mont", "prime": true,
+   "titul": "I Stâts Unîts a àn bombardât Cuba",
+   "curt": "Trump al dîs di vê distrut drons e missii tal puart de Avane. La Italie e domande di no lâ indenant cui atacs.",
+   "test": [
+    "Te gnot i Stâts Unîts a àn atacât Cuba. Il president Donald Trump al à fat savê sui social che l'obietîf al jere une struture militâr cuntun cantîr navâl tal puart de Avane, doprade, seont lui, par fâ sù drons e missii. Il cjâf dal Pentagon, Pete Hegseth, al à fevelât di bombardaments fats cui aeroplans F-35.",
+    "Il guvier cuban al rispuint che no je vere che al à armis par colpî i Stâts Unîts, e il president Miguel Díaz-Canel al acuse Trump di strissinâ il so paîs intune altre vuere. La Russie e l'Iran a àn condanât l'atac. Seont lis televisions americanis nol è previodût nissun altri bombardament, se Cuba no reagjìs.",
+    "Il ministri dai Afârs forescj Antonio Tajani al à domandât ai Stâts Unîts di fermâsi. I talians a Cuba a son cirche 600 e pal moment no son segnalazions di pericul. Lis fonts che o vin consultât no dan numars su muarts e ferîts."
+   ],
+   "lucs": [],
+   "fonts": [
+    {"n": "Sky TG24", "u": "https://tg24.sky.it/mondo/2026/12/28/usa-cuba-trump-news-diretta"},
+    {"n": "Il Sole 24 Ore", "u": "https://www.ilsole24ore.com/art/trump-attacca-cuba-cbs-non-previste-ulteriori-operazioni-AJMYxeyC"},
+    {"n": "Fanpage", "u": "https://www.fanpage.it/live/url-usa-attacco-cuba-raid-avana-news-in-diretta-28-dicembre/"}
+   ]
+  },
+  {
+   "id": "pnrr", "sez": "friul",
+   "titul": "Fonts dal PNRR: la Regjon e dîs di vê rivât ducj i siei obietîfs",
+   "curt": "Spindûts 2,18 miliarts di euros su 2,97. Cumò al reste di mandâ al Stât ducj i conts.",
+   "test": [
+    "La assessore regjonâl aes Financis Barbara Zilli e à presentât ae Zonte i conts dal Plan nazionâl di riprese in Friûl-Vignesie Julie, inzornâts a Novembar: 2,97 miliarts di euros assegnâts e 2,18 za spindûts, il 73%.",
+    "Pai 551 intervents che e gjestìs in mût diret, la Regjon e declare di vê rivât il 100% dai obietîfs. I Comuns e lis Comunitâts di mont a àn finît plui dal 96% dai lôr 1.400 intervents. Al reste il pas dai conts: fin cumò a son stâts mandâts al Stât documents par 616 milions."
+   ],
+   "lucs": [],
+   "fonts": [{"n": "ANSA FVG", "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/28/regione-fvg-raggiunto-il-100-dei-target-del-pnrr_afac29f3-c29b-4dc2-8c3f-9234302cdb32.html"}]
+  },
+  {
+   "id": "mont-di-cros", "sez": "friul",
+   "titul": "Mont di Crôs: de vuê si torne a passâ tai doi sens",
+   "curt": "Sul pas tra Cjargne e Austrie al torne il trafic normâl, ma i lavôrs no son finîts.",
+   "test": [
+    "Su la strade statâl 52 bis, che de Cjargne e va viers de Austrie, di lunis ai 28 di Dicembar, aes 7 di buinore, si torne a passâ tai doi sens. Lu à decidût la Anas dopo di vê slargjât il prin puint su la strade dal pas.",
+    "I lavôrs no son finîts: fin ai 15 di Març dal 2027 a restin il limit di 30 chilometris ae ore e il divît di sorpassâ e di parcâ."
+   ],
+   "lucs": ["Paluce"],
+   "fonts": [{"n": "Il Friuli", "u": "https://www.ilfriuli.it/cronaca/monte-croce-carnico-da-lunedi-torna-il-doppio-senso-di-marcia/"}]
+  },
+  {
+   "id": "lignan", "sez": "friul",
+   "titul": "Lignan: cjatâts 50 chilos di cocaine intune valîs",
+   "curt": "La droghe, platade intun apartament, e valarès cirche 5 milions di euros.",
+   "test": [
+    "La Polizie e à secuestrât a Lignan passe 50 chilos di cocaine, platâts intune valîs daûr di un armâr. Il valôr stimât al è di cirche 5 milions di euros. La inchieste e je coordenade de Direzion distretuâl antimafie di Triest e menade de Scuadre mobil di Pordenon.",
+    "Dut al è tacât cuntun control a Puart, là che la Polizie stradâl e veve fermât un furgon cun dentri imprescj par lavorâ la droghe. Un om al è in preson; lis acusis a àn di jessi provadis in tribunâl."
+   ],
+   "lucs": ["Lignan"],
+   "fonts": [{"n": "ANSA FVG", "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/28/sequestrati-50-chili-di-cocaina-in-una-valigia-un-fermato-in-friuli_51de372c-82f3-4f3c-ba78-0dee2b0bc9f5.html"}]
+  },
+  {
+   "id": "manovre", "sez": "italie",
+   "titul": "Manovre: ultin vôt in Senât",
+   "curt": "Il test al è za sierât. Il sì finâl al è spietât par martars.",
+   "test": [
+    "La leç di belanç dal 2027 e je rivade in Senât cul test za sierât ae Cjamare. Il vôt finâl al è spietât par martars ai 29 di Dicembar, cence cambiaments. Il Parlament al à timp fin ai 31: dopo al scatarès l'esercizi provisori, il regjim che al permet dome lis spesis corintis.",
+    "Lis oposizions a àn presentât 1.200 emendaments, e il Partît democratic al fevele di une leç di rese. Tal test a son, jenfri lis altris robis, misuris su la tasse de machine, un credit di impueste pe inteligjence artificiâl, il bonus Maroni e fonts pal Alzheimer."
+   ],
+   "lucs": [],
+   "fonts": [
+    {"n": "ANSA", "u": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html"},
+    {"n": "ANSA, lis misuris", "u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html"}
+   ]
+  },
+  {
+   "id": "serbie", "sez": "mont",
+   "titul": "Serbie: Radomir Saičić al è il gnûf president",
+   "curt": "Al cjape l'83,7% dai vôts, ma al è lât a votâ dome un eletôr su trê.",
+   "test": [
+    "Radomir Saičić, professôr di chimiche di 65 agns sostignût de Liste dai students, al à vinçût lis elezions presidenziâls in Serbie cul 83,7% dai vôts, seont i prins dâts de mission di osservazion Crta. A votâ al è lât il 33,2% dai eletôrs, cuintri dal 68,9% des elezions parlamentârs di Otubar: il partît di Aleksandar Vučić al à boicotât il vôt.",
+    "Il gnûf president al dîs di volê tornâ a meti in pîts lis istituzions. Al vûl rapuarts produtîfs cun Mosche, al considere il Kosovo part de Serbie e al lee la jentrade te Union europeane a progrès concrets, a tacâ dal stât di dirit."
+   ],
+   "lucs": [],
+   "fonts": [{"n": "ANSA", "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html"}]
+  },
+  {
+   "id": "ucraine-liban", "sez": "mont",
+   "titul": "Ucraine e Liban: une altre gnot di bombis",
+   "curt": "Colpît un puint de autostrade dongje Kharkiv. In Liban copât il comandant militâr di Hezbollah.",
+   "test": [
+    "In Ucraine al è stât bombardât un puint de autostrade te regjon di Kharkiv; te stesse gnot a son stâts colpîts ancje implants di energjie e puarts.",
+    "In Liban un atac israelian al à copât il comandant militâr di Hezbollah e altris dôs personis. Il moviment al promet vendete."
+   ],
+   "lucs": [],
+   "fonts": [
+    {"n": "ANSA, Ucraine", "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/bombardato-un-ponte-autostradale-nella-regione-ucraina-di-kharkiv_3b1b0bdf-fefa-49bc-a6c5-68df66f0e7be.html"},
+    {"n": "ANSA, Liban", "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html"}
+   ]
+  },
+  {
+   "id": "agricolture", "sez": "economie",
+   "titul": "Agricolture: 12,8 milions pes impresis che a trasformin i prodots",
+   "curt": "Fonts europeans FESR pes piçulis e mezanis impresis dal setôr.",
+   "test": [
+    "La Regjon e met 12,8 milions di euros dal program european FESR par rinfuarçâ lis piçulis e mezanis impresis che a lavorin e a vendin i prodots de tiere. Lu àn fat savê i assessôrs Stefano Zannier e Barbara Zilli."
+   ],
+   "lucs": [],
+   "fonts": [{"n": "ANSA FVG", "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/27/agricoltura-zannier-e-zilli-128-milioni-del-piano-pr-fesr-per-rafforzare_33652129-8bcf-4178-8900-db8986f6a259.html"}]
+  },
+  {
+   "id": "gas", "sez": "economie",
+   "titul": "Dopo dal atac a Cuba il gas al cres",
+   "curt": "A Amsterdam +1,4%, cuasi fers il petroli e la Borse di Milan.",
+   "test": [
+    "Lunis di buinore il presit dal gas a Amsterdam al jere calât sot dai 64 euros; dopo de gnove dal atac american al è tornât a cressi fin a 64,75 euros par megawatt ore. Il petroli al è restât cuasi fer. Milan e à viert in pâr, Tokyo e à pierdût il 0,49%, Hong Kong e jere in cressite."
+   ],
+   "lucs": [],
+   "fonts": [
+    {"n": "ANSA, il gas", "u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-gas-gira-al-rialzo-a-6475-euro-dopo-lattacco-usa-a-cuba_b550733f-e8ac-4429-a520-edd55062e19a.html"},
+    {"n": "ANSA, lis Borsis", "u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-asia-debole-future-contrastati-dopo-lattacco-usa-a-cuba_d0a88e65-5618-41a4-b6b6-c41aecdaa70d.html"}
+   ]
+  },
+  {
+   "id": "medisine", "sez": "scuele",
+   "titul": "Medisine: i students di Udin cuarts in Italie",
+   "curt": "Te prime prove dal semestri viert il 26,7% al à passât ducj i trê i esams.",
+   "test": [
+    "Te prime prove dal semestri viert di Medisine, ai 10 di Dicembar, il 26,7% dai 404 partecipants de Universitât dal Friûl al à passât ducj i trê i esams: biologjie, chimiche e fisiche. Al è il cuart risultât in Italie; prime e je Pavie cul 31,9%.",
+    "Il retôr Angelo Montanari al fevele di un biel risultât, che al premie students, docents e personâl. I puescj par Medisine a Udin a son lâts sù a 187, 22 di plui dal 2025. La seconde prove e je ai 11 di Zenâr e la graduatorie nazionâl e jes ai 22."
+   ],
+   "lucs": ["Udin"],
+   "fonts": [{"n": "ANSA FVG", "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/24/medicina-gli-studenti-delluniversita-di-udine-quarti-in-italia-al-primo-appello_d9ea7e5b-d64e-419d-9f62-1454933e7952.html"}]
+  },
+  {
+   "id": "dogne", "sez": "ambient",
+   "titul": "Val Dogne: la frane e siere la strade, ancje par cui che al va a pît",
+   "curt": "Il vicesindic al à visât i abitants di no traviersâ.",
+   "test": [
+    "Une grande frane e à sierât la strade comunâl de Val Dogne ae jessude de galarie di Pustoz, al chilometri 11, dopo des plois fuartis dai 19 e 20 di Dicembar.",
+    "I sbaraments a son al Riu Budiç, cirche 500 metris prime: no si passe ni in machine ni a pît. Il vicesindic Claudio Cecon al à visât i abitants di no traviersâ, parcè che la mont no je stabile e a puedin colâ altris claps."
+   ],
+   "lucs": ["Dogne"],
+   "fonts": [{"n": "Il Friuli", "u": "https://www.ilfriuli.it/cronaca/frana-in-val-dogna-strada-chiusa-anche-ai-pedoni/"}]
+  },
+  {
+   "id": "bernetti", "sez": "culture",
+   "titul": "Une cjadree vueide a Vile Manin par Sergio Bernetti",
+   "curt": "Glauco Venier e i siei compagns a àn sielt di no sostituî il trombonist, muart la vilie di Nadâl.",
+   "test": [
+    "Ae «Notte dei Confini» di Sant Stiefin, a Vile Manin, sul palc e je restade une cjadree vueide: e jere chê di Sergio Bernetti, trombonist, muart di colp la vilie di Nadâl, pôcs dîs dopo di vê fat 60 agns. Glauco Venier e i siei compagns a àn sielt di no sostituîlu.",
+    "La serade e jere dedicade al taramot e ae rinassite dal Friûl, cun leturis di Marco Paolini, la formazion di Venier e Mirko Cisilino, il Coro Natissa e Dario Zampa. Bernetti al insegnave tal Conservatori di Vibo Valentia e al veve lavorât cul Teatri Verdi di Triest."
+   ],
+   "lucs": ["Codroip"],
+   "fonts": [{"n": "Il Friuli", "u": "https://www.ilfriuli.it/cronaca/una-sedia-vuota-a-villa-manin-per-ricordare-sergio-bernetti/"}]
+  },
+  {
+   "id": "messine", "sez": "storie", "an": "1908",
+   "titul": "Ai 28 di Dicembar il taramot di Messine",
+   "curt": "Trentesiet seconts a àn distrut Messine e Regjo Calabrie.",
+   "test": [
+    "Aes 5 e 20 di buinore dai 28 di Dicembar dal 1908 un taramot di magnitudo cirche 7,1 al à distrut Messine e Regjo Calabrie. La scosse e à durât cirche 37 seconts; daûr al è rivât ancje il mâr, cun ondis che in cualchi puest a àn passât i 10 metris.",
+    "A Messine a son muartis cirche 80 mil personis su 140 mil abitants, a Regjo cirche 15 mil. I prins a rivâ in jutori, il dì dopo, a son stâts i marinârs de flote russe che e jere a Auguste."
+   ],
+   "lucs": [],
+   "fonts": [{"n": "Wikipedia", "u": "https://it.wikipedia.org/wiki/Terremoto_di_Messina_del_1908"}]
+  },
+  {
+   "id": "apu", "sez": "sport",
+   "titul": "Bale tal zei: la APU e siere l'an cuntune sconfite",
+   "curt": "Al Carnera Napoli al vinç 97 a 85.",
+   "pont": {"a": "APU Udin", "ap": "85", "b": "Napoli", "bp": "97"},
+   "test": [
+    "Te zornade numar 13 de Serie A la APU Udin e à pierdût in cjase cuintri di Napoli. A metât partide a jerin in paritât, 48 a 48; po Napoli al à fat 21 a 8 tal tierç cuart. No son bastâts i 24 ponts di Andrea Calzavara; pai ospits 29 di Jahmi'us Ramsey. La APU e torne in cjamp domenie ai 3 di Zenâr a Vignesie."
+   ],
+   "lucs": ["Udin"],
+   "fonts": [
+    {"n": "Sky Sport", "u": "https://sport.sky.it/basket/serie-a/2026/12/27/udine-napoli-highlights-serie-a-basket"},
+    {"n": "Diario FVG", "u": "https://www.diariofvg.it/2026/12/27/udine-piegata-in-casa-dalla-forza-di-napoli"}
+   ]
+  },
+  {
+   "id": "casasola", "sez": "sport",
+   "titul": "Ciclocross: Sara Casasola seconde a Namur, ma simpri in cjâf ae Cope dal mont",
+   "curt": "La atlete di Maian si ferme dopo di cinc vitoriis in file.",
+   "test": [
+    "Dopo di cinc vitoriis in file, Sara Casasola di Maian e je rivade seconde a Namur, in Belgjiche, a 26 seconts de olandese Lucinda Brand. Tierce Puck Pieterse.",
+    "Casasola e reste prime te classifiche de Cope dal mont cun 245 ponts, cuintri dai 182 di Brand. La prossime gare e je a Besançon, ai 29 di Dicembar."
+   ],
+   "lucs": ["Maian"],
+   "fonts": [
+    {"n": "Sky Sport", "u": "https://sport.sky.it/ciclismo/2026/12/27/ciclocross-sara-casasola-namur-risultato-ogg"},
+    {"n": "ANSA", "u": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/27/ciclocross-casasola-seconda-a-namur-si-ferma-la-striscia-di-vittorie-in-cdm_8b13c2df-5a13-4e2e-80a6-156d2a9a192e.html"}
+   ]
+  },
+  {
+   "id": "cine", "sez": "spetacul",
+   "titul": "Al cine «Bentornati al Sud» al bat i Avengers",
+   "curt": "7,7 milions di euros tal prin fin di setemane.",
+   "test": [
+    "Il film cun Claudio Bisio e Alessandro Siani al è il plui viodût di Nadâl tai cines talians: 7,7 milions di euros e plui di 955 mil spetatôrs tal prin fin di setemane."
+   ],
+   "lucs": [],
+   "fonts": [{"n": "ANSA", "u": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/bentornati-al-sud-con-bisio-e-siani-e-il-campione-dincassi-del-natale-al-cinema_567ba076-8cb2-43d0-b2db-35f88da905bd.html"}]
+  },
+  {
+   "id": "fellini", "sez": "spetacul",
+   "titul": "Cjatade la prime version dal finâl di «8½» di Fellini",
+   "curt": "Martars la anteprime a Rimini.",
+   "test": [
+    "E je saltade fûr la prime version dal finâl di «8½», un dai films plui famôs di Federico Fellini. E ven presentade in anteprime martars ai 29 di Dicembar tal Fellini Museum di Rimini."
+   ],
+   "lucs": [],
+   "fonts": [{"n": "ANSA", "u": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/ritrovata-la-prima-versione-del-finale-di-8-di-federico-fellini_bcf126a3-9165-45ca-81a6-3989304609a6.html"}]
+  }
+ ]
+}
