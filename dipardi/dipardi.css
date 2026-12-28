@@ -57,3 +57,11 @@ nav.dpnav{display:block;position:sticky;top:84px;z-index:20;background:#fff;bord
 @media(max-width:900px){.dpgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){nav.dpnav{top:72px}}
 @media(max-width:760px){.dpg,.dpn.b{grid-template-columns:minmax(0,1fr)}.dpeds button{grid-template-columns:minmax(0,1fr)}.dptit a{grid-template-columns:92px minmax(0,1fr)}.dpnum{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* titul cu la copertine «Dì par dì» */
+.phead.dphead{display:block;min-height:0;background:var(--dk);padding-top:calc(84px + clamp(12px,2vw,28px));padding-bottom:clamp(28px,4vw,52px)}
+.dphead .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px clamp(28px,5vw,80px);align-items:center}
+.dphead h1{font-size:clamp(38px,4.6vw,62px);max-width:14ch;margin-bottom:18px}
+.dphead h1 span:not(.dpsr){text-wrap:balance}
+.dphead img{display:block;width:auto;height:min(54vh,480px);min-height:340px}
+.dpsr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:820px){.phead.dphead{background:var(--dk);min-height:0;padding-top:calc(72px + 8px)}.dphead .wrap{grid-template-columns:minmax(0,1fr)}.dphead img{order:-1;margin-inline:auto;height:auto;min-height:0;width:min(82vw,360px)}}
