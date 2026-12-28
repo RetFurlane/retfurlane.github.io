@@ -111,7 +111,6 @@
   };
 
   const vai = async () => {
-    if (location.hash === '#cemut') { location.replace('cemut.html'); return; }
     const m = location.hash.match(/^#ed-(\d{4}-\d{2}-\d{2})$/), d = m && eds.some(x => x.d === m[1]) ? m[1] : cur && !m ? cur.date : eds[0].d;
     if (cur?.date !== d) show(await get('edizions/' + d + '.json'));
     if (m) $('when').scrollIntoView();
