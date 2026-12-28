@@ -29,7 +29,7 @@ const g=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=nul
 const k=a.querySelector('.dpk')?.textContent||a.closest('section').querySelector('h2').textContent,s=g('div');s.id='st';
 s.append(a.querySelector('.dpi'));const t=g('div','t');t.append(g('p','k',k),g('h1','',a.querySelector('h3').textContent),g('p','c',CURTS[id]));
 const f=g('div','f'),i=g('img');i.src='../logo.png';const b=g('div');b.append(g('b','','Dì par dì'),g('span','',date));
-const r=g('div','r');r.append(g('span','','retfurlane.eu/dipardi'),g('span','','cun il jutori de IA'));f.append(i,b,r);s.append(t,f);document.body.append(s);
+const r=g('div','r');r.append(g('span','','retfurlane.eu/dipardi'));f.append(i,b,r);s.append(t,f);document.body.append(s);
 const im=s.querySelector('.dpi img');if(im){im.loading='eager';im.src=im.src.replace('-m.jpg','.jpg')}
 const h=s.querySelector('h1');let z=96;do{h.style.fontSize=z+'px';z-=4}while(z>48&&t.scrollHeight>t.clientHeight);
 dispatchEvent(new Event('resize'));return t.scrollHeight>t.clientHeight?'LUNC '+id:'ok'}'''
