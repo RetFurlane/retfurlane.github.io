@@ -1,0 +1,17 @@
+[
+{"r":"\\bsbais?\\b","j":"erôr, erôrs","l":"sbaliât"},
+{"r":"\\bseont\\b","j":"daûr di ce che al dîs / e dîs / a disin; cun dâts e documents: daûr dai, daûr de","l":"sbaliât"},
+{"r":"\\bde vuê\\b","j":"di vuê","l":"sbaliât"},
+{"r":"\\bdivîts?\\b","j":"diviêt","l":"sbaliât"},
+{"r":"\\ba?er(e?o)plans?\\b","j":"avion, avions","l":"sbaliât"},
+{"r":"\\bvendet(e|is)\\b","j":"svindic","l":"sbaliât"},
+{"r":"\\bmezan(e|is) impres(e|is)\\b","j":"mediis impresis","l":"sbaliât"},
+{"r":"\\bfran(e|is)\\b","j":"slac, slacs (masculin: il slac al siere)","l":"sbaliât"},
+{"r":"\\bvi?ert in pâr\\b","j":"viert a pâr","l":"sbaliât"},
+{"r":"\\bbar(îl|il|îi|ii)\\b","j":"pal petroli: bidon","l":"avîs"},
+{"r":"\\bparitât\\b","j":"tal sport: pate","l":"avîs"},
+{"r":"\\bin cjâf\\b","j":"par dî «in testa»: da cjâf","l":"avîs"},
+{"r":"\\bin file\\b","j":"une daûr di chê altre / un daûr di chel altri","l":"avîs"},
+{"r":"\\bvê rivât\\b|\\b(à|àn) rivât\\b","j":"jessi rivât/rivade a (mai «vê rivât alc»)","l":"avîs"},
+{"r":"\\bcjatâ(t|ts)\\b|\\bcjatad(e|is)\\b","j":"se al è «ritrovato»: tornât a cjatâ / tornade a cjatâ","l":"avîs"}
+]
