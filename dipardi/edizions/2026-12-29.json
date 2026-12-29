@@ -1,0 +1,476 @@
+{
+ "date": "2026-12-29",
+ "ore": "6:59",
+ "numars_nn": "Marcjâts, sere di lunis ai 28 di Dicembar",
+ "numars": [
+  {
+   "n": "Borse di Milan",
+   "v": "51.396",
+   "d": "+0,40%"
+  },
+  {
+   "n": "Petroli Brent",
+   "v": "sot 90 $",
+   "d": "al bidon"
+  },
+  {
+   "n": "Gas a Amsterdam",
+   "v": "passe 66 €",
+   "d": "par megawatt ore"
+  },
+  {
+   "n": "Spread Btp-Bund",
+   "v": "105,8",
+   "d": "ponts"
+  },
+  {
+   "n": "Euro",
+   "v": "sot 1,07 $",
+   "d": "tal cambi cul dolar"
+  }
+ ],
+ "gnovis": [
+  {
+   "id": "cuba",
+   "sez": "mont",
+   "prime": true,
+   "titul": "Cuba e romp i rapuarts diplomatics cui Stâts Unîts",
+   "curt": "Dopo dal bombardament sul puart de Avane, vuê al è previodût il Consei di sigurece de ONU.",
+   "test": [
+    "Cuba no à rispuindût cu lis armis al atac american sul puart de Avane, ma e à rot i rapuarts diplomatics cun Washington. Lu à fat savê il ministri dai Afârs forescj Bruno Rodríguez Parrilla, che al darà un pôc di timp al personâl diplomatic american par lâ vie dal paîs.",
+    "Daûr di ce che e scrîf la ANSA, cuatri avions F-35 a àn butât 32 bombis di precision su une struture militâr e suntun cantîr navâl; al è un ferît. Donald Trump al dîs che no son previodûts altris atacs, ma al menace une rispueste fuarte se Cuba e reagjìs. Al fevele ancje di colocuis cui dirigjents cubans; la Avane e nee ogni contat.",
+    "Russie e Cine a àn domandât une riunion urgjente dal Consei di sigurece des Nazions Unidis. Il secretari gjenerâl António Guterres e il president francês Emmanuel Macron a disin che l'atac al va cuintri dal dirit internazionâl; il president argjentin Javier Milei, invezit, lu à laudât. La Italie e domande di no lâ indenant cu lis armis."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/trump-attacca-cuba-con-un-raid-mirato-ma-minaccia-laffondo_c63abc25-8b7d-4ca6-9d9a-5d092d1ec0b7.html"
+    },
+    {
+     "n": "La Voce di Venezia",
+     "u": "https://www.lavocedivenezia.it/cuba-sotto-attacco-americano-colpiti-depositi-nel-porto-dellavana-lavana-rompe-con-washington/"
+    }
+   ],
+   "img": {
+    "t": "mape",
+    "p": [
+     "CUB",
+     "USA"
+    ],
+    "l": [
+     [
+      "Washington",
+      38.9,
+      -77.04
+     ],
+     [
+      "La Avane",
+      23.13,
+      -82.38
+     ]
+    ],
+    "z": 9
+   }
+  },
+  {
+   "id": "frecis",
+   "sez": "friul",
+   "titul": "Frecce Tricolori: tal 2027 a Grau e a Lignan",
+   "curt": "Ai 18 di Lui e ai 29 di Avost. Al sarà l'ultin an cul avion MB-339.",
+   "test": [
+    "Il calendari de Aeronautiche militâr al conferme dôs esibizions des Frecce Tricolori in Friûl-Vignesie Julie: domenie ai 18 di Lui a Grau e domenie ai 29 di Avost a Lignan.",
+    "Il 2027 al sarà l'ultin an cul MB-339, l'avion storic de patulie; dopo al rivarà il gnûf M-346. Lis datis dai spetacui tal forest a vignaran fatis savê plui indenant."
+   ],
+   "lucs": [
+    "Grau",
+    "Lignan"
+   ],
+   "fonts": [
+    {
+     "n": "Telefriuli",
+     "u": "https://www.telefriuli.it/cronaca/frecce-tricolori-nel-2027-appuntamento-a-grado-e-lignano/"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "2027",
+    "x": "l'ultin an des Frecce Tricolori cul MB-339"
+   }
+  },
+  {
+   "id": "energjie",
+   "sez": "friul",
+   "titul": "Energjie: 37,8 milions par 17 edificis de Regjon",
+   "curt": "Un acuardi cui privâts che al dure 18 agns. L'obietîf: consumâ il 20,9% di mancul.",
+   "test": [
+    "La Zonte regjonâl e à declarât di interès public un progjet cui privâts par meti a gnûf 17 edificis de Regjon. L'investiment iniziâl al è di 37,8 milions di euros, IVA comprendude: 18 ju met la Regjon, il rest lu anticipe il privât, che lu torne a cjapâ cui sparagns di energjie e cui incentîfs.",
+    "La concession e dure 18 agns. I obietîfs a son un consum di energjie primarie plui bas dal 20,9% e emissions di CO2 plui bassis dal 28,9%. La propueste le à puartade in Zonte l'assessôr al Patrimoni Sebastiano Callari."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "Diario FVG",
+     "u": "https://www.diariofvg.it/2026/12/27/riqualificazione-energetica-17-immobili-regionali/"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "−20,9%",
+    "x": "di energjie: l'obietîf par 17 edificis de Regjon"
+   }
+  },
+  {
+   "id": "cavalcavie",
+   "sez": "friul",
+   "titul": "Puçui: il cavalcavie parsore de A23 sierât par almancul trê mês",
+   "curt": "Une gru suntun camion e à ruvinât doi trâfs ai 23 di Dicembar.",
+   "test": [
+    "Il cavalcavie dongje di Puçui, parsore de autostrade A23, al restarà sierât almancul trê mês. Ai 23 di Dicembar une gru cjariade suntun camion e à ruvinât doi trâfs de struture.",
+    "Il trafic su la autostrade, sot dal puint, al va indenant cence problemis."
+   ],
+   "lucs": [
+    "Puçui"
+   ],
+   "fonts": [
+    {
+     "n": "Il Friuli",
+     "u": "https://www.ilfriuli.it/cronaca/pozzuolo-cavalcavia-chiuso-per-mesi/"
+    },
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/23/chiuso-cavalcavia-in-a23-danneggiato-da-una-gru-trasportata-su-camion_bc6eed4c-c84e-4053-bee8-b6ed42c70380.html"
+    }
+   ]
+  },
+  {
+   "id": "yacht",
+   "sez": "friul",
+   "titul": "Il yacht «A» al lasse il golf di Triest dopo cuatri agns e mieç",
+   "curt": "Al va viers Ancone, simpri blocât di un provediment aministratîf.",
+   "test": [
+    "Dopo di cuatri agns e mieç il yacht «A» al à lassât il golf di Triest e al va viers Ancone. La barcje, leade al miliardari Melnichenko, e reste sot di un provediment aministratîf che le ten blocade."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/27/dopo-quattro-anni-e-mezzo-lo-yacht-a-lascia-il-golfo-di-trieste_ad0d6f84-9baf-4dfe-bf29-fdab9a65929b.html"
+    }
+   ],
+   "img": {
+    "t": "mape",
+    "p": [
+     "ITA"
+    ],
+    "l": [
+     [
+      "Triest",
+      45.65,
+      13.77
+     ],
+     [
+      "Ancone",
+      43.62,
+      13.51
+     ]
+    ],
+    "z": 5
+   }
+  },
+  {
+   "id": "manovre",
+   "sez": "italie",
+   "titul": "Manovre: il guvier al domande la fiducie, vuê il vôt finâl",
+   "curt": "In Senât si tache aes 11 cu lis declarazions di vôt; la clame viers lis 12 e mieze.",
+   "test": [
+    "Il guvier al à metût la fiducie su la leç di belanç dal 2027, za aprovade de Cjamare ai 22 di Dicembar. In Senât lis declarazions di vôt a tachin vuê aes 11; viers lis 12 e mieze e tache la clame dai senatôrs, e po al è il vôt finâl.",
+    "Lis oposizions a àn tornât a presentâ 18 emendaments in comun su pensions, scuele e sanitât. Il Partît democratic al domande di protezi i salaris de inflazion, il Moviment 5 Stelis al acuse il guvier di vê ruvinât i conts publics. Il ministri de Economie Giancarlo Giorgetti al à clamât plui voltis ae prudence pai «nûi» che al viôt denant."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "18",
+    "x": "emendaments in comun des oposizions"
+   }
+  },
+  {
+   "id": "chips",
+   "sez": "mont",
+   "titul": "Chips: Trump al dîs che nol firme i gnûfs limits pe esportazion",
+   "curt": "Daûr di lui la leç e fâs dam ai rapuarts cu la Cine, ma le lasse lâ indenant.",
+   "test": [
+    "Il president american Donald Trump al à scrit su Truth che nol firmarà l'Export Controls Modernization Act, la leç sui controi pe esportazion dai chips. Al dîs che no covente e che e fâs dam ai rapuarts cu la Cine, ma che le lassarà lâ indenant cence la sô firme.",
+    "Daûr di FIRSTonline lis gnovis regulis a jentrin in vore il prin di Zenâr e la Cine e à menaçât di rispuindi. Su la firme lis fonts no van dacuardi: chê testade e scrîf che Trump al à firmât, ancje se cence voie."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_785eeba0-67d3-42e4-a0b8-42585c3cd799.html"
+    },
+    {
+     "n": "FIRSTonline",
+     "u": "https://www.firstonline.info/borse-28-dicembre-wall-street-in-calo-con-cuba-e-chip-leuropa-tiene-milano-sale-con-leonardo/"
+    }
+   ],
+   "img": {
+    "t": "mape",
+    "p": [
+     "CHN"
+    ],
+    "n": "Cine",
+    "l": [
+     [
+      "Pechin",
+      39.9,
+      116.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "kashmir",
+   "sez": "mont",
+   "titul": "Kashmir indian: 10 muarts pe tante nêf e pes lavinis",
+   "curt": "Diviersis personis a son ancjemò dispierdudis.",
+   "test": [
+    "La nêf fuarte e lis lavinis a àn fat 10 muarts tal Kashmir indian. Daûr di ce che e scriveve la ANSA domenie, diviersis personis a jerin ancjemò dispierdudis."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/27/forti-nevicate-e-valanghe-10-i-morti-nel-kashmir-indiano_173e83bf-7037-44d7-9510-098002841da4.html"
+    }
+   ],
+   "img": {
+    "t": "mape",
+    "p": [
+     "IND"
+    ],
+    "n": "Indie",
+    "l": [
+     [
+      "Kashmir",
+      34.1,
+      75.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "danieli",
+   "sez": "economie",
+   "titul": "Danieli: vie libare pal implant in France cun Marcegaglia",
+   "curt": "Un contrat di passe 400 milions pal gnûf stabiliment siderurgjic di Fos-sur-Mer.",
+   "test": [
+    "Il contrat tra la Danieli di Buri e la Marcegaglia pal gnûf implant siderurgjic di Fos-sur-Mer, in France, al jentre te fase esecutive: lis autoritâts francesis a àn finît lis autorizazions. Al vâl passe 400 milions e al jere stât firmât ai 13 di Avrîl.",
+    "L'implant al varà un for eletric a arc, une colade continue pes bramis gruessis e une linie di laminazion a cjalt. Daûr de Danieli, cul rotam, cul fier a bas carboni e cu la eletricitât dal nucleâr e des fonts che si rinovin lis emissions a puedin calâ fin al 80% rispiet ai sistemis tradizionâi. In dut, il progjet de Marcegaglia al vâl plui di un miliart di euros."
+   ],
+   "lucs": [
+    "Buri"
+   ],
+   "fonts": [
+    {
+     "n": "Telefriuli",
+     "u": "https://www.telefriuli.it/cronaca/danieli-impianto-in-francia-con-marcegaglia-in-fase-esecutiva/"
+    }
+   ],
+   "img": {
+    "t": "mape",
+    "p": [
+     "FRA",
+     "ITA"
+    ],
+    "l": [
+     [
+      "Fos-sur-Mer",
+      43.44,
+      4.94
+     ],
+     [
+      "Buri",
+      46.01,
+      13.34
+     ]
+    ],
+    "z": 5
+   }
+  },
+  {
+   "id": "borse",
+   "sez": "economie",
+   "titul": "Borse: Milan e siere a +0,40%, cun Leonardo da cjâf",
+   "curt": "L'atac a Cuba al pese plui su Wall Street che no su la Europe.",
+   "test": [
+    "Lunis la Borse di Milan e à sierât a 51.396 ponts, +0,40%. Il miôr titul al è stât Leonardo, +1,71%: daûr di FIRSTonline lu à sburtât la pôre che la crisi di Cuba e cressi. Il piês al è stât Campari, −1,77%. A àn sierât in cressite ancje Parîs e Francfuart; Londre e jere sierade.",
+    "Il gas a Amsterdam al è tornât parsore dai 66 euros par megawatt ore, il petroli Brent al è calât sot dai 90 dolars al bidon."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-milano-chiude-a-040-con-leonardo-in-testa_84ff878a-1004-4493-be7c-759dfb1dfbdb.html"
+    },
+    {
+     "n": "FIRSTonline",
+     "u": "https://www.firstonline.info/borse-28-dicembre-wall-street-in-calo-con-cuba-e-chip-leuropa-tiene-milano-sale-con-leonardo/"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "+0,40%",
+    "x": "la Borse di Milan lunis ai 28 di Dicembar"
+   }
+  },
+  {
+   "id": "bolivie",
+   "sez": "ambient",
+   "titul": "Bolivie: almancul 13 muarts pe ondade di cjalt",
+   "curt": "A Tarija, tal sud dal paîs, si à passât i 40 grâts.",
+   "test": [
+    "Une ondade di cjalt tal sud de Bolivie e à fat almancul 13 muarts: lu scriveve domenie la ANSA. A Tarija lis temperaduris a àn passât i 40 grâts. Di chê bande dal mont cumò al è Istât."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/almeno-13-morti-per-unondata-di-caldo-nel-sud-della-bolivia_caee7128-4abb-4cb7-b69d-593499bf9219.html"
+    }
+   ],
+   "img": {
+    "t": "mape",
+    "p": [
+     "BOL"
+    ],
+    "n": "Bolivie",
+    "l": [
+     [
+      "Tarija",
+      -21.53,
+      -64.73
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cantirs",
+   "sez": "culture",
+   "titul": "La storie dai cantîrs navâi: al è fûr il secont volum",
+   "curt": "La Fondazion Fincantieri e conte i agns dal 1914 al 1932.",
+   "test": [
+    "La Fondazion Fincantieri e à publicât cun Laterza il secont volum de «Storia della navalmeccanica». Al conte i agns dal 1914 al 1932: de Prime vuere mondiâl ae crisi dal 1929."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/27/fondazione-fincantieri-pubblica-secondo-volume-della-storia-della-navalmeccanica_ee2f0811-07c5-4486-8b76-0cec4160ef98.html"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "1914-1932",
+    "x": "i agns contâts tal secont volum"
+   }
+  },
+  {
+   "id": "bombis-udin",
+   "sez": "storie",
+   "an": "1944",
+   "titul": "Udin sot des bombis: il secont dì di alarme",
+   "curt": "Ai 29 di Dicembar dal 1944 l'alarme al durà des 9.25 aes 16.",
+   "test": [
+    "Ai 28 di Dicembar dal 1944 la citât di Udin e jere stade bombardade in trê ondadis, tra lis 10.40 e lis 15.40. La cronologjie de ANPI di Udin e fevele di cirche 300 bombis, di dams ator de stazion e in vie Rome, vie Triest, vie Aquilee e viâl Palme, e di 60 muarts.",
+    "Il dì dopo l'alarme al sunà di gnûf: al durà des 9.25 aes 16, il plui lunc di chel timp, e a colarin altris bombis ator de stazion. Trops muarts che a son stâts ai 29 di Dicembar no si lu sa."
+   ],
+   "lucs": [
+    "Udin"
+   ],
+   "fonts": [
+    {
+     "n": "ANPI Udin",
+     "u": "https://www.anpiudine.org/la-resistenza-in-friuli/1944-2/"
+    }
+   ]
+  },
+  {
+   "id": "prata",
+   "sez": "sport",
+   "titul": "Volley: Prata al bat Padue e al lasse l'ultin puest",
+   "curt": "Te Superlega un 3 a 0 in cjase dopo siet sconfitis une daûr di chê altre.",
+   "pont": {
+    "a": "Tinet Prata",
+    "ap": "3",
+    "b": "Padue",
+    "bp": "0"
+   },
+   "test": [
+    "Te Superlega di volley la Tinet Prata e à vinçût 3 a 0 in cjase cuintri di Padue, il dì di Sant Stiefin: 25-23, 25-23 e 25-20. E vignive di siet sconfitis une daûr di chê altre, e cun chest risultât e lasse l'ultin puest in classifiche.",
+    "Klets al à fat 17 ponts, Bergmann 13; il miôr in cjamp al è stât Alberini. La prossime partide e je domenie ai 3 di Zenâr a Monza."
+   ],
+   "lucs": [
+    "Prata di Pordenone"
+   ],
+   "fonts": [
+    {
+     "n": "TuttoUdinese",
+     "u": "https://www.tuttoudinese.it/volley/tinet-prata-padova-3-0-superlega-volley-news-187381"
+    }
+   ]
+  },
+  {
+   "id": "udinese",
+   "sez": "sport",
+   "titul": "Udinese: al è viert il marcjât, si cîr un atacant",
+   "curt": "Cun 12 ponts e je al numar 18 de classifiche. Ai 3 di Zenâr e rive la Atalanta.",
+   "test": [
+    "Al è viert il marcjât di Zenâr dal balon, che al siere lunis prin di Fevrâr aes 20. Daûr di TuttoUdinese, la Udinese e cîr prime di dut un atacant, miôr doi; se al va vie Solet, al podarès coventâ ancje un difensôr.",
+    "In classifiche la Udinese e je al numar 18 cun 12 ponts. E torne in cjamp domenie ai 3 di Zenâr aes 15, in cjase cuintri de Atalanta."
+   ],
+   "lucs": [
+    "Udin"
+   ],
+   "fonts": [
+    {
+     "n": "TuttoUdinese",
+     "u": "https://www.tuttoudinese.it/calciomercato/ufficiale-inizia-calciomercato-gennaio-cerca-udinese-187397"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "12",
+    "x": "ponts: Udinese al numar 18 de Serie A"
+   }
+  },
+  {
+   "id": "lee",
+   "sez": "spetacul",
+   "titul": "Triest: cinc films di Lee Chang-dong al cine Ariston",
+   "curt": "La rassegne de Cappella Underground e va indenant fin ai 26 di Zenâr.",
+   "test": [
+    "La Cappella Underground e dediche une rassegne al regjist corean Lee Chang-dong, al cine Ariston di Triest: «Il peso delle cose». Cinc films in lenghe origjinâl, cu la traduzion par talian scrite sul schermi. Il prin, «Peppermint Candy», al jere in program lunis.",
+    "A vegnin dopo «Oasis» ai 4 di Zenâr, «Poetry» ai 12, «Burning» ai 18 e «Possible Love» ai 26: chest ultin al à vinçût il Grant Premi de zurie ae ultime Mostre dal cine di Vignesie."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/27/il-peso-delle-cose-rassegna-del-maestro-sudcoreano-lee-chang-dong_a04c55a3-e7b7-4293-aec0-3c63f1e3ca33.html"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "5",
+    "x": "films di Lee Chang-dong a Triest"
+   }
+  }
+ ]
+}
