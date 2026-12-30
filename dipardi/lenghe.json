@@ -13,5 +13,7 @@
 {"r":"\\bin cjâf\\b","j":"par dî «in testa»: da cjâf","l":"avîs"},
 {"r":"\\bin file\\b","j":"une daûr di chê altre / un daûr di chel altri","l":"avîs"},
 {"r":"\\bvê rivât\\b|\\b(à|àn) rivât\\b","j":"jessi rivât/rivade a (mai «vê rivât alc»)","l":"avîs"},
-{"r":"\\bcjatâ(t|ts)\\b|\\bcjatad(e|is)\\b","j":"se al è «ritrovato»: tornât a cjatâ / tornade a cjatâ","l":"avîs"}
+{"r":"\\bcjatâ(t|ts)\\b|\\bcjatad(e|is)\\b","j":"se al è «ritrovato»: tornât a cjatâ / tornade a cjatâ","l":"avîs"},
+{"r":"\\bvuê di sere\\b","j":"usgnot","l":"sbaliât"},
+{"r":"\\bsacile\\b","j":"Sacîl","l":"sbaliât"}
 ]

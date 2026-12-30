@@ -16,3 +16,5 @@ Correzions di Gabriele Violino. Di lei prime di scrivi. Lis stessis regulis, par
 - in testa (classifica): da cjâf
 - di fila: une daûr di chê altre; masculin un daûr di chel altri
 - ritrovato: tornât a cjatâ, tornade a cjatâ
+- stasera, questa sera: usgnot (mai «vuê di sere»)
+- Sacile: Sacîl
