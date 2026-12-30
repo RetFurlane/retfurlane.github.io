@@ -1,0 +1,505 @@
+{
+ "date": "2026-12-30",
+ "ore": "7:00",
+ "numars_nn": "Marcjâts, sere di martars ai 29 di Dicembar",
+ "numars": [
+  {
+   "n": "Borse di Milan",
+   "v": "51.582",
+   "d": "+0,36%"
+  },
+  {
+   "n": "Petroli Brent",
+   "v": "cirche 88 $",
+   "d": "al bidon"
+  },
+  {
+   "n": "Euro",
+   "v": "1,0643 $",
+   "d": "−0,28%"
+  }
+ ],
+ "gnovis": [
+  {
+   "id": "manovre",
+   "sez": "italie",
+   "prime": true,
+   "titul": "La manovre dal 2027 e je leç: 107 sì e 60 no in Senât",
+   "curt": "Prime dal vôt finâl il guvier al à vût la fiducie, cun 112 vôts a pro e 66 cuintri.",
+   "test": [
+    "Il Senât al à aprovât martars in mût definitîf la leç di belanç dal 2027: 107 vôts a pro, 60 cuintri e nissune astension. Pôc prime il guvier al veve vude la fiducie, cun 112 sì e 66 no. La Cjamare e veve za dât il so sì la setemane passade; cussì si scjampe l'esercizi provisori, che al sarès scatât cence une leç dentri dai 31 di Dicembar.",
+    "Stefania Craxi, di Forza Italia, e met in lûs il tai dal Irpef pai redits fin a 55 mil euros, la fin de tasse de machine e i bêçs in plui pe sanitât. Nicola Calandrini, di Fratelli d'Italia, al fevele di misuris struturâls e no eletorâls.",
+    "Lis oposizions a son cuintri. Matteo Renzi, di Italia Viva, al dîs che la leç e je une liste cence fin di favôrs e che il guvier al à spindût mâl i fonts europeans. Daûr di ce che al dîs Francesco Boccia, dal Partît democratic, no si frontin i problemis struturâi: il cost de vite, la casse integrazion, la sanitât publiche."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "Open",
+     "u": "https://www.open.online/2026/12/29/manovra-senato-approva-legge-bilancio-2027/"
+    },
+    {
+     "n": "Alanews",
+     "u": "https://www.alanews.it/2026/12/29/politica/governo-incassa-fiducia-manovra-aula-senato-sono-stati-112"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "107 a 60",
+    "x": "il vôt finâl in Senât su la manovre dal 2027"
+   }
+  },
+  {
+   "id": "carburants",
+   "sez": "friul",
+   "titul": "Carburants: i sconts de Regjon a restin ancje in Zenâr",
+   "curt": "Fin a 39 centesims al litri pe benzine e 30 pal gasoli tai Comuns dongje dal confin.",
+   "test": [
+    "La Zonte regjonâl e à confermât, dal prin ai 31 di Zenâr dal 2027, i contribûts di cumò par comprâ benzine e gasoli. Te zone 1, chê dai Comuns di mont e di chei disvantazâts, il scont al è di 29 centesims al litri pe benzine e di 20 pal gasoli; te zone 2 al è di 22 e di 16.",
+    "Tai Comuns che a son a mancul di 10 chilometris dal confin di Stât si zontin altris 10 centesims, par ducj i doi i carburants. Tal 2026 la Regjon e à metût fin cumò 64,9 milions di euros. L'assessôr regjonâl ae Difese dal ambient, Fabio Scoccimarro, al dîs che la Zonte e ten cont di ce che lis fameis a spindin pai spostaments di ogni dì."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/29/regione-fvg-confermati-gli-sconti-carburanti-fino-al-31-gennaio_7214d65d-0434-478a-98eb-53f434bdfe5c.html"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "39 cent",
+    "x": "al litri: il scont plui alt pe benzine, dongje dal confin"
+   }
+  },
+  {
+   "id": "cjasis",
+   "sez": "friul",
+   "titul": "Cjasis popolârs: 4.400 domandis ancjemò in spiete",
+   "curt": "Lis Ater di Udin e di Pordenon a gjestissin 12.539 cjasis, cun 23.081 abitants.",
+   "test": [
+    "Ater Udin e Ater Pordenon a àn presentât il lôr belanç sociâl. In dut a gjestissin 12.539 cjasis, 8.745 la prime e 3.794 la seconde, là che a vivin 23.081 personis. Lis domandis validis a jerin 5.764: plui di 1.300 fameis a àn vude une cjase, plui di 4.400 a son ancjemò in spiete.",
+    "Tal 2025 lis dôs aziendis a àn spindût 35,91 milions di euros, il 74% cun impresis furniduris dal Friûl-Vignesie Julie. Par consumâ mancul energjie a son previodûts lavôrs in 844 cjasis, par plui di 70 milions. Vanessa Colosetti, presidente di Ater Udin, e dîs che il dirit ae cjase al è une des grandis cuistions sociâls dal nestri timp."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/29/ater-a-udine-e-pordenone-gestiti-12.539-alloggi-per-oltre-23mila-residenti_e3fdf2d8-3aa9-4e7e-8865-d0137e241fca.html"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "12.539",
+    "x": "cjasis popolârs tra Udin e Pordenon"
+   }
+  },
+  {
+   "id": "ultin-dal-an",
+   "sez": "friul",
+   "titul": "Ultin dal an a Udin: 1.500 drons sore dal Cjiscjel, cence fûcs",
+   "curt": "Joibe di sere la fieste in place Prin di Mai: il spetacul al tache aes 23.40.",
+   "test": [
+    "Joibe ai 31 di Dicembar il Comun di Udin al fâs la fieste dal ultin dal an in place Prin di Mai, des 22 aes 2, cun jentrade libare. Aes 23.40 dal plaçâl dal Cjiscjel a jevaran sù 1.500 drons, che a contaran la storie de citât: l'acuile, il leon, l'Agnul dal Cjiscjel, Giambattista Tiepolo e Arturo Malignani. No son previodûts fûcs artificiâi.",
+    "Des 19 di joibe aes 4 dal prin di Zenâr e vâl la ordenance dal sindic Alberto Felice De Toni: in place no si puedin puartâ contignidôrs di veri e nancje doprâ petarts e altris fûcs. De matine dai 31 a son ancje limits al trafic te place e tes stradis dongje."
+   ],
+   "lucs": [
+    "Udin"
+   ],
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/udine/capodanno-udine-droni-programma-divieti-viabilita/"
+    }
+   ],
+   "img": {
+    "t": "foto",
+    "f": "udin-libertat"
+   }
+  },
+  {
+   "id": "coriere",
+   "sez": "friul",
+   "titul": "Pavie: scuintri tra une coriere e une machine, feride une femine",
+   "curt": "Al è sucedût martars dopomisdì. Ducj sans chei che a jerin su la coriere.",
+   "test": [
+    "Martars dopomisdì a Pavie une coriere di linie de TPL FVG e une machine si son scuintradis front cuintri front. La femine che e guidave la machine e je restade feride: le àn puartade tal ospedâl di Udin, ma no je in pericul di vite. I passizîrs e cui che al guidave la coriere no si son fats mâl."
+   ],
+   "lucs": [
+    "Pavie"
+   ],
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/29/scontro-frontale-tra-bus-e-auto-in-friuli-grave-una-donna_61b716a7-c821-4765-8e58-58834b9c292d.html"
+    },
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/cronaca/incidente-scontro-frontale-autobus-auto-pavia-di-udine-ferita-donna-29-dicembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "pnrr-rate",
+   "sez": "italie",
+   "titul": "PNRR: rivade la ultime rate, cirche 28 miliarts di euros",
+   "curt": "E je la decime. In dut a son rivâts in Italie 194 miliarts.",
+   "test": [
+    "La Italie e à cjapade la decime e ultime rate dal Plan nazionâl di riprese: cirche 28 miliarts di euros. Cun cheste, e scrîf la ANSA, a son stâts incassâts ducj i 194 miliarts de Union europeane.",
+    "In Friûl-Vignesie Julie, daûr dai conts de Regjon inzornâts a Novembar, i fonts assegnâts a son 2,97 miliarts, e 2,18 a jerin za spindûts."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/allitalia-lultima-rata-del-pnnr.-fitto-un-percorso-importante-per-il-paese_e8689017-6011-4f3e-9fc3-4b68074dec0c.html"
+    },
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/28/regione-fvg-raggiunto-il-100-dei-target-del-pnrr_afac29f3-c29b-4dc2-8c3f-9234302cdb32.html"
+    }
+   ],
+   "img": {
+    "t": "mape",
+    "p": [
+     "ITA"
+    ],
+    "l": [
+     [
+      "Brussel",
+      50.85,
+      4.35
+     ],
+     [
+      "Rome",
+      41.9,
+      12.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ucraine",
+   "sez": "mont",
+   "titul": "Ucraine: vuê di sere e tache la seconde tregue di 48 oris",
+   "curt": "La vilie no à fermât i bombardaments: i muarts a son almancul 11.",
+   "test": [
+    "Vuê aes 23 ore di Kiev, lis 22 in Italie, e tache la seconde tregue di 48 oris tra Russie e Ucraine, fin ae sere dal prin di Zenâr. Une tierce e je previodude dai 6 ai 8 di Zenâr, pal Nadâl ortodòs. Te prime, chê di Nadâl, Mosche e Kiev si son dadis la colpe une cun chê altre par miârs di violazions.",
+    "Ai 29 di Dicembar la ANSA e contave almancul 11 muarts pai bombardaments rus: cuatri a Zaporizhzhia, trê a Shostka e cuatri a Barvinkove. Il president de Ucraine Volodymyr Zelensky al à visât che Mosche e prepare un altri grant atac, cun cirche 70 missii.",
+    "Vuê e joibe i doi paîs a àn ancje di fâ un scambi di 700 presonîrs par bande: lu à fat savê Vladimir Medinsky, che al trate par Mosche."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_fb4a7756-2f86-4c2e-bdc3-87de1b9b99d5.html"
+    },
+    {
+     "n": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-29/ucraina-russia-scambio-prigionieri-40710468/"
+    }
+   ],
+   "img": {
+    "t": "mape",
+    "p": [
+     "UKR"
+    ],
+    "n": "Ucraine",
+    "l": [
+     [
+      "Kiev",
+      50.45,
+      30.52
+     ],
+     [
+      "Zaporizhzhia",
+      47.84,
+      35.14
+     ],
+     [
+      "Shostka",
+      51.86,
+      33.47
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cuba-onu",
+   "sez": "mont",
+   "titul": "Cuba: il Consei di sigurece de ONU al siere cence un vôt",
+   "curt": "Russie e Cine a condanin l'atac american; Washington al dîs di vê difindude la sô sigurece.",
+   "test": [
+    "La riunion di emergjence dal Consei di sigurece des Nazions Unidis su Cuba, martars, si è sierade cence risoluzions e cence une declarazion in comun. La vevin domandade Cuba, Russie e Cine, dopo dal atac american sul puart de Avane.",
+    "Il secretari gjenerâl António Guterres al à condanât l'atac e al à clamadis lis dôs bandis ae prudence. Daûr di ce che al dîs l'ambassadôr american Mike Waltz, la operazion e à distrut struturis militârs leadis a drons e missii. L'ambassadôr cuban Ernesto Soberón Guzmán al nee che Cuba e sedi une menace. Il Ream Unît al dîs di no vê viodudis provis avonde par justificâ l'atac. Panamà al à ufiert di ospitâ un incuintri tra Washington e La Avane."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "Reuters, Internazionale",
+     "u": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes"
+    },
+    {
+     "n": "CiberCuba",
+     "u": "https://en.cibercuba.com/noticias/2026-12-29-u1-e135253-s27061-nid349561-consejo-seguridad-onu-concluye-aprobar-resolucion"
+    }
+   ],
+   "img": {
+    "t": "mape",
+    "p": [
+     "CUB",
+     "USA"
+    ],
+    "l": [
+     [
+      "New York",
+      40.71,
+      -74.01
+     ],
+     [
+      "La Avane",
+      23.13,
+      -82.38
+     ]
+    ],
+    "z": 14
+   }
+  },
+  {
+   "id": "industriis",
+   "sez": "economie",
+   "titul": "Agrusti: tal 2027 lis industriis de regjon a tignaran dûr",
+   "curt": "Il president di Confindustria Alto Adriatico al fevele di otimisim, ma cun prudence.",
+   "test": [
+    "Michelangelo Agrusti, president di Confindustria Alto Adriatico, al à tignude martars la conference stampe di fin dal an. Daûr di ce che al dîs, lis vueris, il cost de energjie e la concorince de Cine a puartin incertece, ma lis industriis de regjon a puedin frontâ il 2027 cuntun otimisim prudent. Lis ocasions a son lis impresis gnovis, lis piçulis e mediis impresis che a cressin e la formazion di tecnics specializâts.",
+    "Agrusti al propon une societât regjonâl pe energjie idroeletriche e la partecipazion al secont reatôr nucleâr di Krško, in Slovenie. Ae Union europeane al domande dazis e cuotis su lis importazions de Cine. La assemblee publiche e sarà ai 19 di Fevrâr ae Fiere di Pordenon."
+   ],
+   "lucs": [
+    "Pordenon"
+   ],
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/29/agrusti-il-2027-sara-un-anno-di-tenuta-per-le-industrie-del-fvg_8dffcfc3-e206-4eea-985c-75abdcf56549.html"
+    }
+   ]
+  },
+  {
+   "id": "borse",
+   "sez": "economie",
+   "titul": "Borse di Milan: siet zornadis in cressite une daûr di chê altre",
+   "curt": "Martars e à sierât a +0,36%, cun Saipem e Eni da cjâf.",
+   "test": [
+    "Martars la Borse di Milan e à sierât a 51.582 ponts, +0,36%: Borse.it e scrîf che e je la setime zornade in cressite une daûr di chê altre. I miôrs a son stâts i titui dal petroli, Saipem (+2,07%) e Eni (+1,89%); il piês al è stât Brunello Cucinelli (−1,38%). Francfuart e à vuadagnât il 0,21%, Parîs e je restade cuasi ferme (−0,06%).",
+    "Il petroli Brent al è calât a cirche 88 dolars al bidon. L'euro al vâl 1,0643 dolars, un pôc di mancul di lunis."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "Borse.it",
+     "u": "https://www.borse.it/articolo/ultime-notizie/chiusura-cauta-per-le-borse-ue-in-attesa-dei-verbali-fed-milano-al-settimo-rialzo-di-fila-con-i-petroliferi"
+    },
+    {
+     "n": "SoldiOnline",
+     "u": "https://www.soldionline.it/notizie/azioni-italia/piazza-affari-chiude-in-verde-ftse-mib-036-cosa-ha-detto-il-listino"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "7",
+    "x": "zornadis in cressite une daûr di chê altre pe Borse di Milan"
+   }
+  },
+  {
+   "id": "scuelis",
+   "sez": "scuele",
+   "titul": "Scuelis: 57 lavôrs in 45 Comuns de regjon",
+   "curt": "La Zonte e à aprovât il plan: contribûts fin a cuasi 88 milions di euros.",
+   "test": [
+    "La Zonte regjonâl e à aprovât il Plan pe edilizie scolastiche: 57 lavôrs in 45 Comuns, tra scuelis gnovis, sigurece cuintri dai taramots, sparagn di energjie, mensis e palestris. In dut lis oparis a costin 149,9 milions di euros; i contribûts a puedin rivâ fin a 87,98 milions.",
+    "Prime te graduatorie e je Çopule, cun passe 6,2 milions par une scuele gnove al puest de medie Dante Alighieri. Daûr a vegnin Tavagnà, Glemone, San Zorç di Noiâr, Fontanefrede, Sacile e Cordenons, chest ultin cun 8 milions pe medie gnove. Il plan lu àn presentât lis assessoris Cristina Amirante e Alessia Rosolen."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/friuli-venezia-giulia/nuove-scuole-lavori-45-comuni-friuli-venezia-giulia-piano-mappa-interventi-29-dicembre-2026/"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "57",
+    "x": "lavôrs tes scuelis di 45 Comuns"
+   }
+  },
+  {
+   "id": "timp",
+   "sez": "ambient",
+   "titul": "Il timp: vuê ploie, te gnot nêf sore dai mil metris",
+   "curt": "Lis plois a tachin dopomisdì e a cressin tra vuê di sere e joibe.",
+   "test": [
+    "Daûr des previsions de Osmer Arpa, vuê il cîl al sarà nûl o cuviert in dute la regjon. Dopomisdì al è probabil che al plovi, ma pôc, soredut a jevât e dilunc de cueste. Di sere e te gnot viers joibe lis plois a cressaran, e in mont al tornarà a neveâ, ator dai 1.000 metris in sù.",
+    "Su lis Alps Juliis, in alt, al tirarà fuart il garbin. In plane la minime e sarà tra 3 e 6 grâts, la massime tra 6 e 9; su la cueste tra 5 e 8 di buinore e tra 8 e 11 di dì."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/meteo-friuli-venezia-giulia/meteo-friuli-mercoledi-30-dicembre-pioggia-neve-1000-metri-29-dicembre-2026/"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "1.000 m",
+    "x": "la cuote de nêf tra miercus e joibe"
+   }
+  },
+  {
+   "id": "pordenon-2027",
+   "sez": "culture",
+   "titul": "Pordenon 2027: 569 mil euros a 12 progjets",
+   "curt": "Dal cine mut ai negozis vueits che a tornin a vierzi pe art.",
+   "test": [
+    "Il Comun di Pordenon al à dât 569.200 euros a 12 progjets, in viste dal an di Capitâl taliane de culture: 80 mil pal 2026 e 489.200 pal 2027. Ju à sielts la Zonte, su propueste dal assessôr ae Culture Alberto Parigi.",
+    "A Casa Base, un puest di musiche pai zovins, a van 75 mil euros; a Casa Blu, cun ativitâts leadis ae mostre su Joan Miró, 65 mil; aes Zornadis dal cine mut, par cuatri apontaments cu la orchestre dal vîf, 60 mil. Cun altris 55 mil, «Vetrine aperte» al tornarà a doprâ par un timp i negozis vueits. Tal program a son ancje un coro viert a ducj e un film di animazion su la storie dal sport in citât."
+   ],
+   "lucs": [
+    "Pordenon"
+   ],
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/28/verso-pordenone-2027-oltre-mezzo-milione-a-12-progetti-di-promozione_24d36b79-a208-40ff-9c43-bbe6a2a49ba2.html"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "569.200",
+    "x": "euros par 12 progjets di Pordenon 2027"
+   }
+  },
+  {
+   "id": "urss",
+   "sez": "storie",
+   "an": "1922",
+   "titul": "Ai 30 di Dicembar e nas la Union sovietiche",
+   "curt": "Russie, Ucraine, Bielorussie e Transcaucasie si metin dongje intun Stât sôl.",
+   "test": [
+    "Ai 30 di Dicembar dal 1922 al fo aprovât il tratât che al faseve nassi la Union des republichis socialistis sovietichis. A jentrarin Russie, Ucraine, Bielorussie e la federazion de Transcaucasie, cuntun guvier federâl a Mosche.",
+    "Tal 1940 lis republichis a jerin 16. La fin e rivà tal 1991: ai 8 di Dicembar i presidents di Russie, Ucraine e Bielorussie a disdiserin il tratât, e ai 26 la Union no esisteve plui."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Treaty_on_the_Creation_of_the_Union_of_Soviet_Socialist_Republics"
+    }
+   ],
+   "img": {
+    "t": "mape",
+    "p": [
+     "RUS",
+     "UKR",
+     "BLR"
+    ],
+    "l": [
+     [
+      "Mosche",
+      55.75,
+      37.62
+     ]
+    ],
+    "z": 22
+   }
+  },
+  {
+   "id": "casasola",
+   "sez": "sport",
+   "titul": "Ciclocross: Casasola seste a Besançon, ma simpri da cjâf de Cope",
+   "curt": "Dôs coladis e un probleme mecanic, po la rimonte. E à 53 ponts plui di Brand.",
+   "test": [
+    "Sara Casasola di Maian e je rivade seste a Besançon, in France, te otave prove de Cope dal mont di ciclocross. E à vinçût la britaniche Zoe Backstedt; seconde la olandese Lucinda Brand, a 34 seconts, tierce la francese Lison Desprez. Casasola e je rivade a 1 minût e 32 seconts.",
+    "Al inizi e je colade dôs voltis e e à vût un probleme cu la trasmission: e jere lade jù fin al puest numar 15, po e je tornade sù. In classifiche e reste prime cun 265 ponts, denant di Brand (212) e di Backstedt (176). Tra i Under 23 al à vinçût Viezzi."
+   ],
+   "lucs": [
+    "Maian"
+   ],
+   "fonts": [
+    {
+     "n": "OA Sport",
+     "u": "https://www.oasport.it/2026/12/ciclocross-sara-casasola-sfiora-la-top-5-a-besancon-assolo-di-backstedt-nel-fango-francese/amp/"
+    },
+    {
+     "n": "Giornale L'Ora",
+     "u": "https://www.giornalelora.it/coppa-del-mondo-ciclocross-a-besancon-viezzi-u23-chiude-con-un-successo-il-2026/"
+    }
+   ],
+   "img": {
+    "t": "mape",
+    "p": [
+     "FRA"
+    ],
+    "n": "France",
+    "l": [
+     [
+      "Besançon",
+      47.24,
+      6.02
+     ]
+    ]
+   }
+  },
+  {
+   "id": "udinese",
+   "sez": "sport",
+   "titul": "Udinese: prime la Atalanta, po il marcjât",
+   "curt": "Domenie ai 3 di Zenâr aes 15 si zuie a Udin. Inler: cuasi ducj a disposizion.",
+   "test": [
+    "Il diretôr de aree tecniche de Udinese, Gokhan Inler, al à fevelât ai microfons di TV12. Sul marcjât al dîs che a son nons ancjemò segrets e che tratâ nol è facil, ma prime si scuen pensâ ae Atalanta. I zuiadôrs che a jerin ferîts a son cuasi ducj tornâts disponibii; al mancje ancjemò Keinan Davis.",
+    "La scuadre, che dopo dal esoneri di Kosta Runjaic e je passade a Paolo Zanetti, e je al numar 18 de classifiche cun 12 ponts; la Atalanta e je none cun 23."
+   ],
+   "lucs": [
+    "Udin"
+   ],
+   "fonts": [
+    {
+     "n": "Pianeta Atalanta",
+     "u": "https://www.pianetatalanta.it/primo-piano/udinese-inler-mercato-dobbiamo-pensare-atalanta-dura-5371"
+    },
+    {
+     "n": "TuttoAtalanta",
+     "u": "https://www.tuttoatalanta.com/l-avversario/udinese-infortunati-vista-atalanta-punto-recuperi-144553"
+    }
+   ]
+  },
+  {
+   "id": "trieste-film-festival",
+   "sez": "spetacul",
+   "titul": "Trieste Film Festival: sîs films su cine e podê",
+   "curt": "Di Lenin a Putin, dai 15 ai 23 di Zenâr a Triest.",
+   "test": [
+    "La edizion numar 38 dal Trieste Film Festival, dai 15 ai 23 di Zenâr, e varà une rassegne di sîs films sul cult de personalitât te Europe centrâl e orientâl. Le à curade il critic Călin Boto, cuntun titul ironic: «Cinema's Most Beloved».",
+    "Tal program a son «Tre canti su Lenin» di Dziga Vertov, «Funerale di Stato» di Sergei Loznitsa, che al sarà in sale, e i lavôrs di Andrei Ujică su Ceaușescu, di Želimir Žilnik su Tito, di Vitalij Manskij su Putin e di Aleksandr Sokurov. Fûr de rassegne si viodarà ancje «Imperium», il gnûf film di Loznitsa."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/29/da-lenin-a-putin-al-trieste-film-festival-il-rapporto-tra-cinema-e-potere_cf14f737-770a-4130-9352-e9c0046ba850.html"
+    }
+   ],
+   "img": {
+    "t": "mape",
+    "p": [
+     "ITA"
+    ],
+    "l": [
+     [
+      "Triest",
+      45.65,
+      13.77
+     ]
+    ],
+    "z": 6
+   }
+  }
+ ]
+}
