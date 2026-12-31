@@ -1,0 +1,530 @@
+{
+ "date": "2026-12-31",
+ "ore": "6:59",
+ "numars_nn": "Marcjâts, sere di miercus ai 30 di Dicembar",
+ "numars": [
+  {
+   "n": "Borse di Milan",
+   "v": "51.683",
+   "d": "+0,19%"
+  },
+  {
+   "n": "Petroli Brent",
+   "v": "84-85 $",
+   "d": "al bidon"
+  },
+  {
+   "n": "Gas a Amsterdam",
+   "v": "sot 64 €",
+   "d": "par megawatt ore"
+  },
+  {
+   "n": "Spread Btp-Bund",
+   "v": "viers 110",
+   "d": "ponts"
+  },
+  {
+   "n": "Euro",
+   "v": "1,06 $",
+   "d": "tal cambi cul dolar"
+  }
+ ],
+ "gnovis": [
+  {
+   "id": "provinciis",
+   "sez": "friul",
+   "prime": true,
+   "titul": "Di doman a tornin lis cuatri Provinciis, cuntune comissarie",
+   "curt": "Gabriella Lugarà lis guidarà fin che no saran i orghins elets, no plui in là dai 30 di Jugn.",
+   "test": [
+    "Doman, prin di Zenâr dal 2027, a tachin a lavorâ lis gnovis Provinciis di Udin, Pordenon, Gurize e Triest. Te ultime sentade dal an la Zonte regjonâl e à nomenade Gabriella Lugarà, diretore centrâl pes autonomiis locâls, comissarie straordenarie di dutis e cuatri. Il so vice al è Paolo Viola, za diretôr centrâl des Financis. A restaran in cjarie fin che no saran i orghins elets, no plui in là dai 30 di Jugn.",
+    "Cu la leç regjonâl 7 dal 2026 lis Provinciis a cjapin il puest dai EDR, i ents di decentrament de Regjon, cui lôr bens, dirits e dovês, e a puartin indenant lis pratichis viertis.",
+    "Il font unic provinciâl al vâl cirche 107,8 milions di euros pal 2027 e altretant pal 2028. Daûr di ce che al dîs l'assessôr regjonâl Pierpaolo Roberti, lis Provinciis a son impuartantis parcè che cun lôr i citadins a puedin decidi in mût diret cemût spindi i bêçs. I articui che o vin let no disin la date des elezions."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "4",
+    "x": "Provinciis dal prin di Zenâr: Udin, Pordenon, Gurize e Triest"
+   },
+   "fonts": [
+    {
+     "n": "Trieste All News",
+     "u": "https://www.triesteallnews.it/2026/12/province-roberti-nominati-commissario-e-vice-operativi-dal-1-gennaio/"
+    },
+    {
+     "n": "Diario FVG",
+     "u": "https://www.diariofvg.it/2026/12/30/nuove-province-commissaria-lugara"
+    },
+    {
+     "n": "Telefriuli",
+     "u": "https://www.telefriuli.it/cronaca/ultima-giunta-regionale-senza-bini/"
+    }
+   ]
+  },
+  {
+   "id": "pertegade",
+   "sez": "friul",
+   "titul": "Pertegade: vie l'ultin semafar su la strade par Lignan",
+   "curt": "Di martars si passe par une rotonde provisorie; i lavôrs a finissaran tal 2028.",
+   "test": [
+    "Te gnot di martars ai 29 di Dicembar, viers lis 0.40, e je stade vierte une rotonde provisorie a Pertegade, tal Comun di Tisane, su la strade regjonâl 354. E cjape il puest dal ultin incrôs cul semafar su la strade par Lignan, là che d'Istât si formavin codis lungjis.",
+    "L'intervent, di Fvg Strade, al coste 3,5 milions di euros. Il progjet al jere fer dal 2015, par vie dai problemis cul passaç pedonâl sot de strade, previodût de bande di misdì; cumò al è previodût di fâlu de bande di tramontane, par pedons e bicicletis. I lavôrs si fermaran te Vierte, a tornaran a tacâ ae fin dal Istât e a varessin di finî tal 2028. Il sindic Lanfranco Sette al à ringraziât la Regjon e Fvg Strade."
+   ],
+   "lucs": [
+    "Tisane"
+   ],
+   "fonts": [
+    {
+     "n": "Telefriuli",
+     "u": "https://www.telefriuli.it/cronaca/pertegada-addio-a-ultimo-incrocio-semaforico-verso-lignano/"
+    }
+   ]
+  },
+  {
+   "id": "ciclovie",
+   "sez": "friul",
+   "titul": "Ciclovie FVG2: 60 chilometris gnûfs tra plane, lagune e mâr",
+   "curt": "Un progjet di 33 milions di euros, 25 dal PNRR, contât cumò intun calendari.",
+   "test": [
+    "Tal 2026 a son stâts finîts cirche 60 chilometris gnûfs de ciclovie FVG2, che e passe pe Basse e pe lagune. Si à lavorât tra San Canzian d'Isonzo e Grau, tra Tor di Zuin e San Zorç di Noiâr, e tai Comuns di Cjarlins, Palaçûl, Muçane, Prissinins, Tisane e Lignan. Il percors al dopre pistis pes bicicletis, stradis secondariis e stradis di campagne.",
+    "L'investiment al è di 33 milions di euros: 25 a rivin dal PNRR e 8 dal Stât. Lis bicicletis cjariadis su lis liniis di mâr a son cressudis di plui dal 20%. Cumò si vûl colegâ miôr la ciclovie cul aeropuart di Triest, cun Grau, Aquilee e Palme e cu la riserve naturâl des bocjis dal Lusinç. A Pordenon, te sede de Regjon, al è stât presentât un calendari di fotografiis che al conte il percors."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "60 km",
+    "x": "di ciclovie gnove finîts tal 2026"
+   },
+   "fonts": [
+    {
+     "n": "Il Friuli",
+     "u": "https://www.ilfriuli.it/territorio/ciclovia-fvg2-un-calendario-per-raccontare-lopera/"
+    }
+   ]
+  },
+  {
+   "id": "salis-zuc",
+   "sez": "friul",
+   "titul": "Udin: il TAR al da reson al Comun sui oraris des salis di zûc",
+   "curt": "Une societât e veve fat ricors: a restin i limits di 13 e di 8 oris in dì.",
+   "test": [
+    "Il Tribunâl aministratîf regjonâl al à dât reson al Comun di Udin sui oraris dal zûc cun vincitis in bêçs. Une societât dal setôr e veve fat ricors cuintri de ordenance dal sindic dai 17 di Dicembar dal 2025: i judiçs lu àn in part respint e in part declarât no amissibil.",
+    "Lis salis a puedin stâ viertis al massim 13 oris in dì, tra lis 7 e la une di gnot; lis machinutis tai bars e tai tabachins 8 oris, tra lis 9 e lis 23. Par ducj a son dôs pausis, des 13 aes 14 e des 19 aes 20. Pai judiçs la ordenance e rispiete la leç regjonâl, e lis pausis a van daûr dal parê de Aziende sanitarie universitarie Friûl centrâl."
+   ],
+   "lucs": [
+    "Udin"
+   ],
+   "img": {
+    "t": "foto",
+    "f": "udin-sanjacum"
+   },
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/28/il-tar-fvg-da-ragione-al-comune-sui-limiti-orari-per-le-sale-giochi_bbbe69b6-3db7-43e2-bf15-c45ec13f4bbf.html"
+    }
+   ]
+  },
+  {
+   "id": "ucraine",
+   "sez": "mont",
+   "titul": "Ucraine: e je tacade la tregue di fin dal an",
+   "curt": "Prime a son stâts altris bombardaments, cun muarts di dutis dôs lis bandis, e un scambi di presonîrs.",
+   "test": [
+    "Miercus aes 22, ore taliane, e je jentrade in vore la seconde tregue di doi dîs tra Russie e Ucraine. Tes primis oris no jerin segnalazions di violazions.",
+    "Prime la Russie e veve atacât cun cirche 55 missii e cuasi 350 drons, daûr di ce che al dîs il president Volodymyr Zelensky: almancul un muart a Kiev e plui di 420 mil fameis cence corint. A Kryvyi Rih 223 minadôrs restâts blocâts sot tiere a son tornâts sù ducj, al dîs il sindic. Te regjon russe di Kursk, al dîs il governadôr, un atac di drons de Ucraine al à fat 18 muarts.",
+    "Mosche e Kiev a àn liberât 350 presonîrs par bande; in dut a varessin di jessi 700 par bande. Donald Trump al à fevelât cun Vladimir Putin e al dîs di vê la impression che al vueli finî la vuere; pal Cremlin l'obietîf al è une pâs complete, no une tregue."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "UKR"
+    ],
+    "n": "Ucraine",
+    "l": [
+     [
+      "Kiev",
+      50.45,
+      30.52
+     ],
+     [
+      "Kryvyi Rih",
+      47.91,
+      33.39
+     ],
+     [
+      "Kursk",
+      51.73,
+      36.19
+     ]
+    ]
+   },
+   "fonts": [
+    {
+     "n": "Reuters, Internazionale",
+     "u": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/31/russian-air-attack-strikes-buildings-in-kyiv-mayor-says"
+    },
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-al-via-lo-scambio-di-prigionieri_293d6e4e-1bd8-4a75-8e56-d86298200398.html"
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "sez": "mont",
+   "titul": "Cuba: Trump al fevele di tratativis, La Avane e nee",
+   "curt": "Il president american nol lasse fûr un altri atac; il Pape al domande un dialic sincîr.",
+   "test": [
+    "Donald Trump al dîs che il secretari di Stât Marco Rubio al fevele ogni dì cul guvier cuban e che i colocuis a van ben, ma che, se al covente, al sarà un altri atac. Rubio al conferme i contats, cence dî cun cui. L'ambassadôr di Cuba aes Nazions Unidis, Ernesto Soberón Guzmán, al nee ogni tratative, prime e dopo dal bombardament dai 28 di Dicembar.",
+    "Miercus il Pape Leon XIV al à domandât un dialic sincîr tra i doi paîs e il rispiet de sovranitât. La Cine e à tornât a condanâ l'atac. Daûr de Reuters, il Messic al sarès pront a dâ acet a cualchi dirigjent cuban, se al coventàs pe pâs.",
+    "Ancje in regjon a son stadis manifestazions par Cuba: Telefriuli e conte tra 200 e 300 personis a Udin e cirche 150 a Pordenon."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "CUB"
+    ],
+    "n": "Cuba",
+    "l": [
+     [
+      "La Avane",
+      23.13,
+      -82.38
+     ]
+    ]
+   },
+   "fonts": [
+    {
+     "n": "Il Post",
+     "u": "https://www.ilpost.it/2026/12/30/trump-cuba-dialogo/"
+    },
+    {
+     "n": "Alanews",
+     "u": "https://www.alanews.it/2026/12/30/esteri/trump-minaccia-nuovi-raid-cuba-avana-nega-colloqui"
+    },
+    {
+     "n": "Telefriuli",
+     "u": "https://www.telefriuli.it/cronaca/manifestazione-per-cuba-a-udine-tra-le-200-e-le-300-persone/"
+    },
+    {
+     "n": "Telefriuli",
+     "u": "https://www.telefriuli.it/cronaca/pordenone-in-150-in-piazza-per-cuba-fermate-lamerica/"
+    }
+   ]
+  },
+  {
+   "id": "spagne",
+   "sez": "mont",
+   "titul": "Spagne: il re al à dât a Feijóo l'incaric di fâ il guvier",
+   "curt": "Il vôt di fiducie al sarà ai 12 e ai 13 di Zenâr. L'acuardi cun Vox nol è ancjemò sierât.",
+   "test": [
+    "Martars il re Felipe VI al à dât l'incaric di formâ il gnûf guvier a Alberto Núñez Feijóo, il cjâf dal Partît popolâr, che al à acetât. La presidente dal Congrès, Cayetana Álvarez de Toledo, e à fissât il vôt di fiducie pai 12 e 13 di Zenâr.",
+    "Daûr di ce che e scrîf la ANSA, la diestre e je pronte a tornâ al guvier dopo di vot agns di socialiscj, ma l'acuardi cun Vox nol è ancjemò sierât: di decidi al reste il rûl dal so cjâf, Santiago Abascal."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "ESP"
+    ],
+    "n": "Spagne",
+    "l": [
+     [
+      "Madrid",
+      40.42,
+      -3.7
+     ]
+    ]
+   },
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/spagna-il-re-incarica-feijoo-ma-lintesa-con-vox-ancora-non-e-chiusa_db622c78-3fbe-4710-b5ec-0fcab95fec22.html"
+    },
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/fissato-per-il-12-e-13-gennaio-il-voto-di-fiducia-per-feijoo_13306735-5fe1-41bc-8bf2-9bd48c3993e1.html"
+    }
+   ]
+  },
+  {
+   "id": "informatics",
+   "sez": "italie",
+   "titul": "Atacs informatics: 1.422 in Italie in mancul di trê mês",
+   "curt": "Tal stes periodi dal 2025 a jerin stâts 137. Il guvier al domande atenzion ancje in dì di fieste.",
+   "test": [
+    "Dal prin di Otubar ai 28 di Dicembar in Italie a son stâts 1.422 atacs informatics cun efiets confermâts; tal stes periodi dal 2025 a jerin stâts 137. Dome tra i 23 e i 28 di Dicembar a son stâts 101, cuintri dai 6 dal an prime. I dâts a son stâts presentâts intune riunion a Palaç Chigi, cul sotsegretari Alfredo Mantovano e cui responsabii de Agjenzie pe sigurece informatiche e dai servizis di informazion.",
+    "Tal 60,6% dai câs cui che al atache al jentre dai ponts debui dai programs informatics: l'an prime al jere il 7,1%. A preocupin soredut lis bancjis, lis assicurazions, la energjie e lis telecomunicazions. Il guvier al domande di inzornâ subit i programs, ancje sui dispositîfs personâi."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "1.422",
+    "x": "atacs informatics in Italie dal prin di Otubar"
+   },
+   "fonts": [
+    {
+     "n": "Il Friuli",
+     "u": "https://www.ilfriuli.it/italia-e-mondo/cybersicurezza-palazzo-chigi-in-italia-1-422-attacchi-da-ottobre-al-28-dicembre/"
+    }
+   ]
+  },
+  {
+   "id": "militars",
+   "sez": "italie",
+   "titul": "«Strade Sicure»: tal 2027 i militârs a saran 10 mil",
+   "curt": "Di chescj, 800 a controlaran lis stazions dai trens.",
+   "test": [
+    "Un comitât guidât dal ministri dai Internis Matteo Piantedosi al à decidût cemût doprâ i militârs de operazion «Strade Sicure». Cu la leç di belanç dal 2027 a rivin a 10 mil, e 800 di lôr a controlaran lis stazions dai trens. Chei che a controlin i puescj sensibii a passin di 6.000 a 8.700.",
+    "I 500 militârs in plui par Milan a restin fin ai 31 di Dicembar dal 2027. Cemût dividiju tal teritori lu decidaran i comitâts provinciâi."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "ITA"
+    ],
+    "n": "Italie",
+    "l": [
+     [
+      "Rome",
+      41.9,
+      12.5
+     ],
+     [
+      "Milan",
+      45.46,
+      9.19
+     ]
+    ]
+   },
+   "fonts": [
+    {
+     "n": "Il Friuli",
+     "u": "https://www.ilfriuli.it/italia-e-mondo/viminale-deciso-il-nuovo-piano-dimpiego-dei-militari-di-strade-sicure/"
+    }
+   ]
+  },
+  {
+   "id": "salaris",
+   "sez": "economie",
+   "titul": "Salaris in regjon: +13% dal 2018, ma i presits +18,9%",
+   "curt": "Daûr dal Ires FVG cui che al lavore a timp plen al à pierdût il 5% dal podê di acuist.",
+   "test": [
+    "L'Ires FVG al à studiât i dâts dal INPS sui lavoradôrs dai privâts in regjon, cence contâ agricolture e lavôr domestic. Tra il 2018 e il 2025 la paie di cui che al lavore a timp plen e je cressude dal 13%, ma i presits dal 18,9%: al vûl dî un 5% di mancul di podê di acuist.",
+    "I puescj di lavôr invezit a cressin: tal 2025 cirche 2.600 di plui (+0,7%), dal 2018 36.500 di plui (+10,5%). La paie medie, prime des tassis, e je di 25.885 euros, seste in Italie: 30.143 pai oms e 20.394 pes feminis. I lavoradôrs cun plui di 55 agns a son cressûts dal 56,3%, chei forescj dal 65,1%."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "−5%",
+    "x": "di podê di acuist tra il 2018 e il 2025, a timp plen"
+   },
+   "fonts": [
+    {
+     "n": "Il Friuli",
+     "u": "https://www.ilfriuli.it/economia/ires-crescono-occupazione-e-stipendi-ma-inflazione-pesa-di-piu/"
+    }
+   ]
+  },
+  {
+   "id": "borse",
+   "sez": "economie",
+   "titul": "La Borse di Milan e siere il 2026 cun cirche il 15% in plui",
+   "curt": "Miercus, ultime zornade dal an, e à sierât a 51.683 ponts, +0,19%.",
+   "test": [
+    "Miercus, te ultime zornade di marcjât dal an, la Borse di Milan e à sierât a 51.683 ponts, +0,19%. In dut il 2026 e à vuadagnât cirche il 15%: FIRSTonline e scrîf che tra lis borsis europeanis principâls dome Amsterdam e à fat miôr, cun cirche il 20%. Madrid e à fat cirche +13%, Londre +10%, Parîs cuasi nuie. Il titul che al è cressût di plui al è Saipem, +122%.",
+    "Tal stes an la energjie e je deventade plui cjare: il gas al è un pôc sot dai 64 euros par megawatt ore, cirche il 127% in plui, e il petroli Brent al vâl 84-85 dolars al bidon, cirche il 40% in plui."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "+15%",
+    "x": "cirche: la Borse di Milan tal 2026"
+   },
+   "fonts": [
+    {
+     "n": "FIRSTonline",
+     "u": "https://www.firstonline.info/borse-30-dicembre-piazza-affari-al-top-deuropa-nel-2026-con-un-rialzo-annuo-del-15-milano-ha-fatto-meglio-di-nasdaq-e-sp/"
+    },
+    {
+     "n": "Money.it",
+     "u": "https://www.money.it/piazza-affari-chiude-in-lieve-rialzo-30-12-2026"
+    }
+   ]
+  },
+  {
+   "id": "timp",
+   "sez": "ambient",
+   "titul": "Ultin dal an cu la ploie, soredut a jevât",
+   "curt": "La nêf e reste in alt: viers misdì la cuote e va sù fin a 1.500-1.700 metris.",
+   "test": [
+    "Daûr des previsions, vuê al plûf su dute la regjon, e a jevât lis plois a puedin jessi fuartis. Su lis Prealps Juliis, dongje dal confin cu la Slovenie, a puedin colâ plois une vore intensis, ancje cun temporâi. La nêf e tache sore dai 1.000-1.200 metris; viers misdì la cuote e va sù a cirche 1.500 metris su lis Prealps Cjargnelis e a 1.700 su chês Juliis, po e torne a calâ.",
+    "Dopomisdì a soreli a mont il cîl si vierç un pôc. Usgnot al pues ancjemò plovi alc a jevât e in mont; di chês altris bandis al è probabil il caligo. In plane la massime e sarà tra 8 e 11 grâts, su la cueste tra 11 e 14."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "1.700 m",
+    "x": "la cuote de nêf viers misdì su lis Prealps Juliis"
+   },
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/meteo-friuli-venezia-giulia/previsioni-meteo-friuli-venezia-giulia-31-dicembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "camporosso",
+   "sez": "culture",
+   "titul": "Tarvis: sabide e tache la rassegne «Camporosso Racconta»",
+   "curt": "Doi dîs di libris ai 2 e ai 3 di Zenâr, cul teme «Altri Orizzonti».",
+   "test": [
+    "Sabide ai 2 e domenie ai 3 di Zenâr e torne, te Vicinie di Camporosso, la edizion di Invier di «Camporosso Racconta». Si tache sabide aes 16: Greta Sclaunich e presente il so romanç pai zovins «La notte in cui la terra tremò», Marisa Sestito «Torte di guerra» e Marilisa Bombi la vite di Joža Sedmak Finney.",
+    "Domenie di buinore si fevele di mâr. Des 16.30 a son in program Pietro Nicolaucich, Raffaella Cargnelutti, cuntune storie vere dal cjamp di Buchenwald, e Andrea Nagele. La rassegne e met dongje libris, musiche, teatri e tradizions, tes trê culturis e tes trê lenghis de Val Cjanâl."
+   ],
+   "lucs": [
+    "Tarvis"
+   ],
+   "img": {
+    "t": "foto",
+    "f": "lussari"
+   },
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/28/la-rassegna-letteraria-camporosso-racconta-indaga-gli-altri-orizzonti_7fc82911-ff4e-4e19-94f8-8d3ac632fb8f.html"
+    }
+   ]
+  },
+  {
+   "id": "tolar",
+   "sez": "storie",
+   "an": "2006",
+   "titul": "Ai 31 di Dicembar l'ultin dì dal tolar sloven",
+   "curt": "Il dì dopo la Slovenie e passà al euro: a son vincj agns juscj.",
+   "test": [
+    "Ai 31 di Dicembar dal 2006 al fo l'ultin dì dal tolar tant che monede uficiâl de Slovenie. Dal prin di Zenâr dal 2007 si passà al euro: par un euro a coventavin 239,64 tolars. Fin ai 14 di Zenâr si podeve ancjemò paiâ in contants cui tolars, ma il rest lu davin in euros.",
+    "Il tolar al jere nassût ai 8 di Otubar dal 1991, l'an de indipendence, al puest dal dinar jugoslâf. Cul 2007, di ca e di là dal confin tra Friûl e Slovenie, si tacà a paiâ cu la stesse monede."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "SVN"
+    ],
+    "n": "Slovenie",
+    "l": [
+     [
+      "Lubiane",
+      46.05,
+      14.51
+     ]
+    ],
+    "z": 6
+   },
+   "fonts": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Slovenian_tolar"
+    }
+   ]
+  },
+  {
+   "id": "ueb",
+   "sez": "sport",
+   "titul": "Bale tal zei: la UEB Cividât e bat Cremona 94 a 80",
+   "curt": "Sot di trê ponts a metât partide, e à ribaltât dut tal tierç cuart.",
+   "test": [
+    "Miercus al PalaGesteco la UEB Cividât e à vinçût 94 a 80 cuintri de JuVi Cremona, denant di 2.638 spetatôrs. Dopo di un bon inizi, 25 a 17 tal prin cuart, a metât partide e jere sot 45 a 48; po la scuadre di Stefano Pillastrini e je tornade denant, e ae fin dal tierç cuart e jere sul 74 a 64.",
+    "Sîs zuiadôrs di Cividât a àn fat almancul 10 ponts. L'an gnûf al tacarà cuntune trasfierte dificile a Brindisi."
+   ],
+   "lucs": [
+    "Cividât"
+   ],
+   "pont": {
+    "a": "UEB Cividât",
+    "ap": "94",
+    "b": "JuVi Cremona",
+    "bp": "80"
+   },
+   "fonts": [
+    {
+     "n": "TuttoUdinese",
+     "u": "https://www.tuttoudinese.it/basket/ueb-cividale-batte-juvi-cremona-94-80-uomini-doppia-cifra-187449"
+    }
+   ]
+  },
+  {
+   "id": "musetti",
+   "sez": "sport",
+   "titul": "Tenis: Musetti al bat Djokovic e al vinç il Six Kings Slam",
+   "curt": "A Riyadh e je finide 6-2, 5-7, 7-6, dopo di plui di dôs oris e mieze.",
+   "test": [
+    "Lorenzo Musetti al à vinçût miercus a Riyadh, in Arabie Saudite, il Six Kings Slam: in finâl al à batût Novak Djokovic 6-2, 5-7, 7-6. Prime al veve batût Daniil Medvedev e Carlos Alcaraz. Il premi al è di 6 milions di dolars.",
+    "Cuintri di Djokovic Musetti al veve vinçût une volte sole, a Monte Carlo tal 2023, e al veve pierdût dîs voltis. Djokovic al dîs che Musetti al meretave di vinci. Lis primis dôs edizions dal torneu lis veve vinçudis Jannik Sinner, che chest an nol jere. Tierç al è rivât Alcaraz."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "SAU"
+    ],
+    "n": "Arabie Saudite",
+    "l": [
+     [
+      "Riyadh",
+      24.71,
+      46.68
+     ]
+    ]
+   },
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html"
+    },
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/djokovic-lorenzo-ha-giocato-in-modo-incredibile-meritava-di-vincere_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html"
+    }
+   ]
+  },
+  {
+   "id": "fenice",
+   "sez": "spetacul",
+   "titul": "Concert di prin dal an ae Fenice: doman su Rai 1 aes 12.20",
+   "curt": "Al dirêç Gianandrea Noseda, cu la sopran Asmik Grigorian e il tenôr Martin Muehle.",
+   "test": [
+    "Doman Rai 1 e trasmet in direte dal Teatri La Fenice di Vignesie la seconde part dal concert di prin dal an, rivât ae edizion numar 24. In teatri si tache aes 11.15, in television aes 12.20. Gianandrea Noseda al dirêç la orchestre e il coro de Fenice.",
+    "La prime part e je dome pe orchestre, cun Verdi e Respighi. Te seconde a cjantin la sopran Asmik Grigorian e il tenôr Martin Muehle; si siere cul «Va, pensiero» e cul brindis de «Traviata». Radio3 al trasmet il concert aes 20.30, Rai 5 lu torne a dâ domenie aes 8."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "ITA"
+    ],
+    "l": [
+     [
+      "Vignesie",
+      45.44,
+      12.33
+     ]
+    ],
+    "z": 6
+   },
+   "fonts": [
+    {
+     "n": "Connessi all'Opera",
+     "u": "https://www.connessiallopera.it/news/2026/capodanno-alla-fenice-su-rai1-il-concerto-con-noseda-grigorian-e-muehle/"
+    }
+   ]
+  }
+ ]
+}
