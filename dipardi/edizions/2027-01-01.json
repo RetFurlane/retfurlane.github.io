@@ -1,0 +1,494 @@
+{
+ "date": "2027-01-01",
+ "ore": "7:01",
+ "numars_nn": "Marcjâts, joibe ai 31 di Dicembar a buinore; Borse di Milan e spread, sieradure di miercus",
+ "numars": [
+  {
+   "n": "Borse di Milan",
+   "v": "51.683",
+   "d": "+0,19%"
+  },
+  {
+   "n": "Petroli Brent",
+   "v": "87,97 $",
+   "d": "al bidon"
+  },
+  {
+   "n": "Gas a Amsterdam",
+   "v": "65,6 €",
+   "d": "+2,7% par megawatt ore"
+  },
+  {
+   "n": "Spread Btp-Bund",
+   "v": "passe 107",
+   "d": "ponts"
+  },
+  {
+   "n": "Euro",
+   "v": "1,0588 $",
+   "d": "in piçul calâ"
+  }
+ ],
+ "gnovis": [
+  {
+   "id": "pordenon-capital",
+   "sez": "friul",
+   "prime": true,
+   "titul": "Vuê al tache l'an di Pordenon Capitâl taliane de culture",
+   "curt": "La vierzidure uficiâl e sarà ai 22 di Zenâr in Fiere, cul president Mattarella.",
+   "test": [
+    "Cul an gnûf la Capitâl taliane de culture e je Pordenon, dopo di L'Aquila. Il passaç di consegnis al sarà ai 16 di Zenâr tal teatri comunâl de citât abrucese. La vierzidure uficiâl e je fissade pai 22 di Zenâr in Fiere, cul president de Republiche Sergio Mattarella e cul svol des Frecce Tricolori; la fieste in citât e larà indenant fin ai 24.",
+    "Il program al à 51 progjets e plui di 30 mostris. Si tache ai 14 di Zenâr tal Palaç dal Fumet, cu lis taulis di Dino Buzzati. Ai 22 e vierç te Galarie Bertoia la mostre su Joan Miró: 37 oparis, 17 mai viodudis in Italie, fin ai 30 di Mai.",
+    "Ai 29 di Mai e partirà di Pordenon la penultime tape dal Zîr di Italie, cu la rivade sul Zoncolan. In Jugn e in Lui a son previodûts i concerts al Parc San Valentin, cun Queens of the Stone Age, Billy Idol e Carlos Santana."
+   ],
+   "lucs": [
+    "Pordenon"
+   ],
+   "img": {
+    "t": "numar",
+    "v": "51",
+    "x": "progjets pal an di Pordenon Capitâl taliane de culture"
+   },
+   "fonts": [
+    {
+     "n": "PordenoneOggi",
+     "u": "https://pordenoneoggi.it/evidenza/pordenone-accende-il-2027-planet-funk-a-capodanno-poi-un-anno-da-capitale-della-cultura/"
+    },
+    {
+     "n": "Sbircia la Notizia",
+     "u": "https://www.sbircialanotizia.it/articoli/2026/12/28/pordenone-capitale-cultura-2027-programma-mostre-d6r9p/"
+    }
+   ]
+  },
+  {
+   "id": "drons",
+   "sez": "friul",
+   "titul": "Udin: 1.550 drons sore dal Cjiscjel, ancje cu la ploie",
+   "curt": "Il spetacul al è tacât aes 23.40, cence fûcs, ancje par no spaurî i nemâi.",
+   "test": [
+    "Joibe di gnot, prime de miezegnot, 1.550 drons luminôs a son partîts dal plaçâl dal Cjiscjel di Udin. La ploie e po il caligo no àn fermât il spetacul, che il Comun al à sielt al puest dai fûcs ancje par protezi i nemâi di cjase.",
+    "Tal cîl si son viodûts i simbui de citât: la acuile, il leon, i doi Moros, l'Agnul dal Cjiscjel, cun omaçs a Giambattista Tiepolo e a Arturo Malignani. Il Messaggero Veneto nol da il numar dai spetatôrs di chest an; te edizion di prime a jerin stâts cirche 7.000."
+   ],
+   "lucs": [
+    "Udin"
+   ],
+   "img": {
+    "t": "numar",
+    "v": "1.550",
+    "x": "drons sore dal Cjiscjel di Udin la gnot dal ultin dal an"
+   },
+   "fonts": [
+    {
+     "n": "Messaggero Veneto",
+     "u": "https://www.messaggeroveneto.it/cronaca/udine-capodanno-droni-spettacolo-video-piazza-primo-maggio-palp35ta"
+    },
+    {
+     "n": "Comun di Udin",
+     "u": "https://www.comune.udine.it/Novita/Comunicati/Capodanno-a-Udine-1.550-droni-illumineranno-il-cielo-della-citta"
+    }
+   ]
+  },
+  {
+   "id": "regeni",
+   "sez": "friul",
+   "titul": "Milan: une strade e cjape il non di Giulio Regeni",
+   "curt": "La cerimonie e sarà ai 15 di Zenâr, dongje de Universitât Statâl.",
+   "test": [
+    "A Milan une strade e varà il non di Giulio Regeni, il ricercjadôr di Flumisel rapît e copât in Egjit tal 2016. Lu à scrit su Instagram il sindic Giuseppe Sala. E je la strade tra vie Festa del Perdono e larc Dario Fo, dongje de Universitât Statâl.",
+    "La cerimonie e sarà vinars ai 15 di Zenâr aes 11 e mieze. Te strade a metaran ancje une bancje zale, simbul de campagne par Giulio."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "ITA"
+    ],
+    "l": [
+     [
+      "Milan",
+      45.46,
+      9.19
+     ]
+    ],
+    "z": 6
+   },
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/31/milano-intitolera-una-strada-a-giulio-regeni-ci-sara-anche-una-panchina_77c89260-cd6f-4c57-9d36-0982bf331a18.html"
+    }
+   ]
+  },
+  {
+   "id": "reats",
+   "sez": "friul",
+   "titul": "Provincie di Pordenon: reâts jù dal 19% in doi agns",
+   "curt": "Di plui di 7.600 tal 2024 a cuasi 6.200 tal 2026. I arescj a cressin.",
+   "test": [
+    "Te provincie di Pordenon i reâts a son passâts di plui di 7.600 tal 2024 a cuasi 6.200 tal 2026, il 19% di mancul. Rispiet al an prime il calâ al è dal 10%. I dâts ju à presentâts il comandant provinciâl dai carabinîrs, il colonel Emanuele Spiller.",
+    "A calin il spaç di droghe, lis robariis tes cjasis e tes machinis, lis rapinis e lis estorsions. A cressin invezit i ats di persecuzion e la difusion di imagjins intimis cence consens. Lis personis arestadis a son 131, il 72,4% in plui, e lis denunciis passe 2.800."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "−19%",
+    "x": "reâts in doi agns te provincie di Pordenon"
+   },
+   "fonts": [
+    {
+     "n": "Il Friuli",
+     "u": "https://www.ilfriuli.it/cronaca/friuli-occidentale-in-due-anni-i-reati-sono-scesi-del-19/"
+    },
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/31/a-pordenone-reati-in-calo-del-10-rispetto-a-un-anno-fa_d3c3fed6-2901-432a-b262-9d1c764fccea.html"
+    }
+   ]
+  },
+  {
+   "id": "ucraine",
+   "sez": "mont",
+   "titul": "Ucraine: acusis di violazions, e usgnot la tregue e finìs",
+   "curt": "Kiev e fevele di 3 muarts e 11 ferîts. In Zenâr a son previodudis gnovis tratativis.",
+   "test": [
+    "La tregue di 48 oris di fin dal an e dure fin usgnot aes 22, ore taliane. Russie e Ucraine si acusin une cun chê altre di no vêle rispietade. Daûr di ce che e dîs Kiev, tes violazions de bande dai rus a son stâts 3 muarts e 11 ferîts; a Kharkiv, al dîs il sindic, i drons rus a àn copât un frut.",
+    "Fin cumò nol è stât anunziât nissun acuardi di pâs. Daûr dal Cremlin, Vladimir Putin e Donald Trump a son d'acuardi su gnovis tratativis in Zenâr tai Emirâts Araps, cun Russie, Ucraine e une delegazion americane."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "UKR"
+    ],
+    "n": "Ucraine",
+    "l": [
+     [
+      "Kharkiv",
+      49.99,
+      36.23
+     ]
+    ]
+   },
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_c25e6a4f-1f60-4280-8064-e8fb7eaeddd8.html"
+    },
+    {
+     "n": "Il Sole 24 Ore",
+     "u": "https://www.ilsole24ore.com/art/guerra-ucraina-ultime-notizie-sale-19-morti-bilancio-attacco-kursk-xi-stretti-rapporti-putin-anche-2027-AJct4Y1C"
+    },
+    {
+     "n": "Diario del Web",
+     "u": "https://diariodelweb.it/esteri/russia/guerra-ucraina-russia-diretta-1-gennaio-2027"
+    },
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/cremlino-putin-e-trump-hanno-concordato-nuovi-negoziati-negli-emirati-in-gennaio_4ac0a6af-15d1-452c-b7fc-115dacc06772.html"
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "sez": "mont",
+   "titul": "Cuba si dîs pronte a un dialic, se i Stâts Unîts le rispietin",
+   "curt": "Par cumò nissune tratative no je stade anunziade.",
+   "test": [
+    "Joibe di sere il viceministri dai Esteris cuban Carlos Fernández de Cossío al à dit ae Associated Press che un dialic cui Stâts Unîts al è pussibil, ancje in presince, se Washington e rispiete Cuba. Par cumò però nol è stât anunziât nissun negoziât.",
+    "Tal messaç di fin dal an il president Miguel Díaz-Canel al à ripetût che lis menacis no son finidis. Intant a son tornâts a partî i svoi charter di Miami viers de isule: daûr de ANSA cuatri a jerin za partîts e altris sîs a jerin in program par joibe."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "CUB"
+    ],
+    "n": "Cuba",
+    "l": [
+     [
+      "La Avane",
+      23.13,
+      -82.38
+     ],
+     [
+      "Miami",
+      25.76,
+      -80.19
+     ]
+    ]
+   },
+   "fonts": [
+    {
+     "n": "Diario del Web",
+     "u": "https://diariodelweb.it/esteri/usa/crisi-usa-cuba-in-diretta-gli-aggiornamenti-del-1-gennaio-2027"
+    },
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/riprendono-i-voli-charter-da-miami-a-cuba_f0b09d12-00fb-4f8e-8f78-d850cbafd91f.html"
+    }
+   ]
+  },
+  {
+   "id": "lituanie",
+   "sez": "mont",
+   "titul": "La Lituanie e cjape la presidence dal Consei de Union europeane",
+   "curt": "Tes prioritâts a son la difese de Ucraine e il slargjament de Union.",
+   "test": [
+    "Di vuê e par sîs mês la Lituanie e à la presidence dal Consei de Union europeane, dopo de Irlande. E je la plui popolade des trê republichis sul Mâr Baltic, cun 2,9 milions di abitants, e e confine cu la Bielorussie e cul teritori rus di Kaliningrad.",
+    "Il guvier di Vilnius al vûl fâ lâ plui di corse la jentrade de Ucraine te Union, e lâ indenant cun Moldavie, Albanie e Montenegro, che al podarès firmâ il tratât za in Jugn. Tal program a son ancje sanzions plui duris cuintri de Russie, l'ûs dai bens rus blocâts in Belgjiche e fonts europeans pe difese dai confins a jevât."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "LTU"
+    ],
+    "n": "Lituanie",
+    "l": [
+     [
+      "Vilnius",
+      54.69,
+      25.28
+     ]
+    ]
+   },
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/31/la-lituania-prende-il-timone-ue-punta-sulla-difesa-ucraina_b813c45e-4d74-45ea-8573-6251a860c30a.html"
+    }
+   ]
+  },
+  {
+   "id": "mattarella",
+   "sez": "italie",
+   "titul": "Il discors di Mattarella: pâs, zovins e inteligjence artificiâl",
+   "curt": "«O vivìn une stagjon dificile», al à dit joibe di sere il president de Republiche.",
+   "test": [
+    "Tal so dodicesim messaç di fin dal an il president de Republiche Sergio Mattarella al à dit che il mont al vîf «un timp di vueris» e che l'ordin internazionâl al riscje di lâ in tocs. La pâs, al à dit, no à di jessi confondude cu la sotmission e no esist cence rispiet de vite.",
+    "Il president al à ricuardât i zovins muarts a Crans tal Prin dal an dal 2026 e cui che, par vie dai bêçs, al à di rimandâ lis curis. Su la inteligjence artificiâl al à visât dai pericui e dal podê tecnologjic in pocjis mans. Ai zovins al à dit che il mont al à bisugne di lôr, e a ducj di lassâsi daûr l'odi. Al à fevelât ancje de Costituzion, scrite otante agns indaûr."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "ITA"
+    ],
+    "n": "Italie",
+    "l": [
+     [
+      "Rome",
+      41.9,
+      12.5
+     ]
+    ]
+   },
+   "fonts": [
+    {
+     "n": "Open",
+     "u": "https://www.open.online/2026/12/31/discorso-fine-anno-2026-mattarella-testo-integrale/"
+    },
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html"
+    }
+   ]
+  },
+  {
+   "id": "bolete",
+   "sez": "italie",
+   "titul": "Bolete de lûs: di vuê −7,6% pai clients plui debui",
+   "curt": "Al vâl par cirche 3 milions di clients, ancje par cui che al à plui di 75 agns.",
+   "test": [
+    "Tai prins trê mês dal 2027 la bolete de lûs e cale dal 7,6% pai clients plui debui, i «vulnerabili» de «Maggior tutela», e dîs la Arera, la autoritât pe energjie. A son cirche 3 milions: tra chescj cui che al à plui di 75 agns o il bonus sociâl, lis personis cun disabilitât e cui che al dopre machinaris che a tegnin in vite. Di vuê il presit al è di 40,12 centesims par chilowatt ore, tassis comprendudis.",
+    "Daûr de Arera al conte soredut il gas mancul cjâr, cul clime dolç e cun tante energjie dal aiar. La cressite di prime e jere stade però dal 37,3%, e la associazion di consumadôrs Unc e fâs notâ che il presit al reste il setim plui alt di simpri."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "−7,6%",
+    "x": "la bolete de lûs pai clients plui debui, di Zenâr a Març"
+   },
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/cala-la-bolletta-della-luce-76-nel-primo-trimestre-2027-per-vulnerabili_9ffac15e-ea34-4ddd-832f-f0c16bee5e4c.html"
+    }
+   ]
+  },
+  {
+   "id": "gas-rus",
+   "sez": "economie",
+   "titul": "Gas licuit rus: il diviêt european al vâl ancje pai contrats luncs",
+   "curt": "Pal gas che al rive pai condots il tiermin al è ai 30 di Setembar.",
+   "test": [
+    "Di vuê il diviêt european di impuartâ gas naturâl licuit de Russie al vâl ancje pai contrats a lunc tiermin, fûr che in cualchi câs. Pai contrats curts al jere in vore dai 25 di Avrîl dal 2026. Pal gas che al rive pai condots la date e je chê dai 30 di Setembar dal 2027, che in ciertis condizions e pues lâ al prin di Novembar.",
+    "Daûr de Comission europeane la part russe dal gas impuartât e je calade dal 45% dal 2021 al 13% dal 2026. Di Zenâr a Novembar a son rivadis 14,2 milions di toneladis di gas licuit dal implant di Yamal, in Siberie. La vilie dal diviêt lis riservis di gas de Union a jerin al 55%, sot de medie de stagjon."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "13%",
+    "x": "la part russe dal gas impuartât de Union tal 2026"
+   },
+   "fonts": [
+    {
+     "n": "Eunews",
+     "u": "https://www.eunews.it/2026/12/30/dal-primo-gennaio-stop-al-gnl-russo-in-ue-chiude-lultimo-contratto-con-mosca/"
+    },
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/stoccaggi-di-gas-ue-al-55-alla-vigilia-dello-stop-al-gnl-russo_fe5c3ac3-c155-469b-ba43-82ed4ab05512.html"
+    }
+   ]
+  },
+  {
+   "id": "puart-triest",
+   "sez": "economie",
+   "titul": "Puart di Triest: trê progjets europeans di 6,67 milions",
+   "curt": "Energjie, informatiche e sigurece, cun puarts di altris paîs.",
+   "test": [
+    "La Autoritât dai puarts dal Mâr Adriatic orientâl e vuide trê progjets europeans, che in dut a valin 6,67 milions di euros. I bêçs a rivin dai programs Interreg Euro-MED e Italie-Cravuazie. Ai puarts di Triest e di Monfalcon a van cuasi 1,1 milions.",
+    "Doi progjets a son za finîts: cun «Mileport» e je stade inzornade la plateforme informatiche Sinfomar, che cumò e gjestìs ancje i prodots pericolôs; «Renewport» al jude i puarts a calcolâ trope energjie rinovabile che a puedin produsi. Il tierç, «Shieldport», al è tacât in Otubar e al finirà in Març dal 2029: al à di protezi i puarts de Adriatic dai pericui fisics e informatics."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "ITA"
+    ],
+    "l": [
+     [
+      "Triest",
+      45.65,
+      13.77
+     ]
+    ],
+    "z": 5
+   },
+   "fonts": [
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/30/porto-trieste-tre-progetti-europei-da-67-milioni-per-digitalizzazione-e-sicurezza_ecd51e5b-6132-44b7-8eee-40cc7ef4fb69.html"
+    }
+   ]
+  },
+  {
+   "id": "legambiente",
+   "sez": "ambient",
+   "titul": "Legambiente: 350 events meteorologjics estrems in Italie tal 2026",
+   "curt": "Cuasi un in dì. Il 31% al è stât tes regjons des Alps.",
+   "test": [
+    "Tal 2026 l'osservatori «Città Clima» di Legambiente al à contât in Italie 350 events meteorologjics estrems, cuasi un in dì. Il 31% al è stât tes regjons des Alps, il 36,8% tai Comuns su la cueste. Lis regjons plui colpidis a son la Toscane, il Lazi e la Lombardie; tra lis citâts e je prime Rome, cul 175% di câs grâfs in plui che no tal 2025.",
+    "Tra i fats plui impuartants Legambiente e met l'uragan dal Mediterani «Harry», cinc ondadis di cjalt tal Istât e il puint colât sul flum Trigno. Il zero termic al è lât plui voltis sore dai 4.000 metris. L'articul de ANSA nol da il dât dal Friûl."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "350",
+    "x": "events meteorologjics estrems in Italie tal 2026"
+   },
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/legambiente-350-eventi-meteo-estremi-in-italia-nel-2026.-roma-e-firenze_3c6a0a4a-df8d-4057-a1a8-32416d4b6487.html"
+    }
+   ]
+  },
+  {
+   "id": "fiacolade",
+   "sez": "culture",
+   "titul": "Tarvis: usgnot la fiacolade dal Lussari, cun 250 torcis",
+   "curt": "Si tache aes 18 a Camporosso; prime a tocjin i fruts.",
+   "test": [
+    "Usgnot aes 18 a Camporosso, tal Comun di Tarvis, 250 personis cui costums de tradizion a vignaran jù cu lis torcis pe piste «Di Prampero» dal Lussari: cirche 4 chilometris e mieç, par mil metris di dislivel. Ae fin si impiarà un grant «2027». Prime e je la fiacolade dai fruts: sul orari lis fonts no van dacuardi, aes 16 e mieze o aes 17.",
+    "La tradizion e je dal prin di Zenâr dal 1974, cuant che cirche vincj zovins dal paîs a lerin sul Lussari e a tornarin jù cu lis torcis. Le inmanee la Unione Sportiva Camporosso. Daûr des previsions, vuê il cîl si vierç tes oris centrâls; di sere a rivin plois debulis di bande di soreli a mont, cun nêf in mont sore dai 600-1.000 metris."
+   ],
+   "lucs": [
+    "Tarvis"
+   ],
+   "fonts": [
+    {
+     "n": "Il Friuli",
+     "u": "https://www.ilfriuli.it/territorio/fiaccolata-del-lussari-il-1-gennaio-camporosso-saluta-il-2027/"
+    },
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/meteo-friuli-venezia-giulia/previsioni-meteo-friuli-venezia-giulia-1-gennaio-2027/"
+    }
+   ]
+  },
+  {
+   "id": "costituzion",
+   "sez": "storie",
+   "an": "1948",
+   "titul": "Prin di Zenâr dal 1948: e jentre in vore la Costituzion",
+   "curt": "Tal articul 116 al è ancje il Friûl, ma il so statût speciâl al rivà dome tal 1963.",
+   "test": [
+    "Il prin di Zenâr dal 1948 e jentrà in vore la Costituzion de Republiche taliane, che e puarte la date dai 27 di Dicembar dal 1947. Par dut il 1948 il test al veve di restâ te sale comunâl di ogni Comun, par che i citadins lu podessin lei.",
+    "L'articul 116 al met il Friûl-Vignesie Julie tra lis regjons cun autonomie speciâl. La disposizion transitorie numar X però e diseve che, in mût provisori, chi a valevin lis normis gjenerâls des altris regjons, cu la tutele des minorancis linguistichis dal articul 6. Il statût speciâl al rivà cu la leç costituzionâl dai 31 di Zenâr dal 1963."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "Art. 116",
+    "x": "de Costituzion: al nomene ancje il Friûl-Vignesie Julie"
+   },
+   "fonts": [
+    {
+     "n": "Filodiritto",
+     "u": "https://www.filodiritto.com/codici/costituzione-della-repubblica-italiana/disposizioni-transitorie-e-finali"
+    },
+    {
+     "n": "Normattiva",
+     "u": "https://www.normattiva.it/eli/id/1963/02/01/063C0001/ORIGINAL"
+    }
+   ]
+  },
+  {
+   "id": "battocletti",
+   "sez": "sport",
+   "titul": "Atletiche: Battocletti e vinç la BOclassic pe cuarte volte",
+   "curt": "A Bolzan e à batût tai ultins metris dôs atletis de Etiopie.",
+   "test": [
+    "Nadia Battocletti e à vinçût joibe a Bolzan la BOclassic, la corse di Sant Silvestri: e je la sô cuarte vitorie une daûr di chê altre. E à fat i 5 chilometris in 15:39 e e à vinçût tai ultins metris. Seconde e je rivade Adanu Nenko, a un secont, tierce Dahdi Dube, a cinc, dutis dôs de Etiopie.",
+    "Tra i oms, sui 10 chilometris, al à vinçût Keranso Degefa, ancje lui de Etiopie, in 28:55, denant dal talian Francesco Guerra. Yeman Crippa al è colât su lis pieris bagnadis cuant che al mancjave pôc ae fin, ma al à rimontât fin al cuint puest. Battocletti e tornarà a cori ai 6 di Zenâr al Campaccio."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "15:39",
+    "x": "il timp di Battocletti sui 5 chilometris a Bolzan"
+   },
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/31/atletica-battocletti-cala-il-poker-e-vince-la-sua-quarta-boclassic_2fdf3c3a-80eb-4272-90fe-2efd44da062a.html"
+    }
+   ]
+  },
+  {
+   "id": "udinese",
+   "sez": "sport",
+   "titul": "Udinese-Napoli: nissun biliet par cui che al sta a Napoli",
+   "curt": "La Prefeture di Udin e à decidût pe partide dai 11 di Zenâr.",
+   "test": [
+    "Pe partide dai 11 di Zenâr al stadi Friûl la Prefeture di Udin e à vietât la vendite dai biliets a cui che al sta te provincie di Napoli. Tal setôr dai ospits a puedin lâ dome i tifôs di altris provinciis che a àn la tessare dal Napoli. Il provediment al rive dopo di un decret dal Ministeri dai Internis.",
+    "Prime, domenie ai 3 di Zenâr, la Udinese e zuie in cjase cu la Atalanta. I zuiadôrs che a jerin fûr par problemis fisics a son di gnûf disponibii, fûr che Keinan Davis, e al reste un dubi sôl: cui che al zuiarà in atac dongje di Zaniolo, tra Gueye e Bayo. Ekkelenkamp al va indaûr a centricjamp."
+   ],
+   "lucs": [
+    "Udin"
+   ],
+   "fonts": [
+    {
+     "n": "Il Friuli",
+     "u": "https://www.ilfriuli.it/cronaca/udinese-napoli-trasferta-vietata-ai-tifosi-partenopei/"
+    },
+    {
+     "n": "ANSA FVG",
+     "u": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/31/udinese-infermeria-svuotata-unico-dubbio-il-partner-di-zaniolo-in-attacco_4b08ecee-8482-4ef0-8482-29d791104f67.html"
+    }
+   ]
+  }
+ ]
+}
