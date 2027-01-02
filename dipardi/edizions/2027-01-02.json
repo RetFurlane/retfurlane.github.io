@@ -1,0 +1,498 @@
+{
+ "date": "2027-01-02",
+ "ore": "7:02",
+ "numars_nn": "Marcjâts, joibe ai 31 di Dicembar dopomisdì; vinars e vuê lis Borsis a son sieradis",
+ "numars": [
+  {
+   "n": "Petroli Brent",
+   "v": "passe 89 $",
+   "d": "al bidon"
+  },
+  {
+   "n": "Gas a Amsterdam",
+   "v": "passe 66,5 €",
+   "d": "par megawatt ore"
+  },
+  {
+   "n": "Borse di Paris",
+   "v": "−0,32%",
+   "d": "ultin dì dal an"
+  },
+  {
+   "n": "Borse di Londre",
+   "v": "+0,05%",
+   "d": "ultin dì dal an"
+  }
+ ],
+ "gnovis": [
+  {
+   "id": "autostrade",
+   "sez": "friul",
+   "titul": "A4: tal 2027 lis tarifis de autostrade no cressin",
+   "curt": "Autostrade Alto Adriatico e rinunzie al aument dal 2,1% pe inflazion.",
+   "test": [
+    "Ancje tal 2027 par lâ su la A4 tra Triest e Vignesie si paiarà come prime. Autostrade Alto Adriatico, la societât des Regjons Friûl-Vignesie Julie e Venit, e à rinunziât al adeguament dal 2,1% pe inflazion che e varès podût domandâ. Daûr di ce che e dîs la societât, lis tarifis a son fermis dal 2018, intant che la inflazion e je cressude dal 26%. I transits a son cuasi 55 milions ad an.",
+    "Il president Marco Monaco al dîs che cussì no si pese su fameis e impresis. Il plan finanziari gnûf, aprovât in Avost dal 2026, al ponte a tignî lis stessis tarifis almancul fin tal 2029. In Novembar al è tacât il lavôr plui grant de storie de societât: la tierce corsie tra Puart e San Donà, di 870 milions di euros."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "ITA"
+    ],
+    "l": [
+     [
+      "Triest",
+      45.65,
+      13.77
+     ],
+     [
+      "Vignesie",
+      45.44,
+      12.33
+     ]
+    ],
+    "z": 4
+   },
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/friuli/autostrade-alto-adriatico-nessun-aumento-pedaggi-2027-1-gennaio-2027/"
+    }
+   ]
+  },
+  {
+   "id": "nassuts",
+   "sez": "friul",
+   "titul": "Nassûts: a Udin il numar plui alt di almancul dîs agns",
+   "curt": "Tal 2026 a son nassûts 1.769 fruts tal ospedâl di Udin e 627 in chel di San Denêl.",
+   "test": [
+    "Tal ospedâl di Udin tal 2026 a son stâts 1.745 parts e a son nassûts 1.769 fruts: la diference e je par vie dai zimui. Tal 2025 i parts a jerin stâts 1.640. Daûr dai dâts de cliniche che e dirêç Lorenza Driul al è il numar plui alt di almancul dîs agns, e tai ultins dodis mês in regjon nol è stât sierât nissun pont nassite. A San Denêl i nassûts a son stâts 627, plui dal 2025.",
+    "Il prin frut dal 2027 in regjon al è nassût a Monfalcon, 22 minûts dopo di miezegnot. Te provincie di Udin la prime e je stade une frute, aes 2.53 a San Denêl."
+   ],
+   "lucs": [
+    "Udin",
+    "San Denêl",
+    "Monfalcon"
+   ],
+   "fonts": [
+    {
+     "n": "Messaggero Veneto",
+     "u": "https://www.messaggeroveneto.it/cronaca/primo-nato-2027-friuli-venezia-giulia-maschietto-monfalcone-ospedali-trieste-udine-kfleh66y"
+    },
+    {
+     "n": "Il Goriziano",
+     "u": "https://www.ilgoriziano.it/articolo/e-yusuf-il-primo-nato-del-2027-in-fvg-alle-0022-il-fiocco-azzurro-a-monfalcone-01-gennaio-2027"
+    }
+   ]
+  },
+  {
+   "id": "amiant",
+   "sez": "friul",
+   "titul": "Amiant e biliets de coriere: ce che al cambie in regjon",
+   "curt": "Il contribût par gjavâ l'amiant al passe dal 50% al 70%; cualchi aument pai abonaments.",
+   "test": [
+    "Tal 2027 il contribût de Regjon par gjavâ l'amiant des cjasis privadis al passe dal 50% al 70%. Lu puedin domandâ i parons, cui che al è a fit e i condominis. L'amiant al à di jessi segnât tal archivi regjonâl e i lavôrs a àn di jessi za finîts cuant che si fâs la domande. Lis datis no son ancjemò fissadis.",
+    "Su lis corieris di citât il biliet di 60 minûts al reste a 1,50 euros e chel di 75 a 1,85. Il biliet par dute la zornade al passe di 3,35 a 3,40 euros; l'abonament di un an su une linie di 320 a 324 euros, chel par dute la rêt di 392 a 397. Al reste il scont dal 50% sui abonaments pe scuele e su chei luncs par cui che al à plui di 65 agns."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "70%",
+    "x": "il contribût de Regjon par gjavâ l'amiant des cjasis"
+   },
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/friuli-venezia-giulia/pensioni-bollette-bonus-primo-gennaio-friulani-novita-2027-1-gennaio-2027/"
+    }
+   ]
+  },
+  {
+   "id": "pompirs",
+   "sez": "friul",
+   "titul": "Pompîrs de provincie di Udin: 9.791 intervents tal 2026",
+   "curt": "Cirche 27 in dì, un ogni 54 minûts. Ultin dal an cence problemis grâfs.",
+   "test": [
+    "Tal 2026 i pompîrs dal comant di Udin a àn fat 9.791 intervents di socors: cirche 27 in dì, un ogni 54 minûts. L'articul di Friuli Oggi nol da il paragon cul 2025.",
+    "La gnot dal ultin dal an no son stâts problemis grâfs, ma lis clamadis a son stadis tantis. I pompîrs a àn distudât soredut contignidôrs e rescj di fûcs di artifici che a continuavin a brusâ, e a son lâts ancje a vierzi puartis. Viers lis sîs di buinore, tal Comun di Attimis, a àn judât a cirî un zovin che al jere lât tal bosc e che nol rispuindeve plui ai amîs: lu àn tornât a cjatâ in pôc timp."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "9.791",
+    "x": "intervents dai pompîrs te provincie di Udin tal 2026"
+   },
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/cronaca/capodanno-friuli-bilancio-interventi-vigili-del-fuoco-provincia-udine-1-gennaio-2027/"
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "sez": "mont",
+   "prime": true,
+   "titul": "Cuba e conferme: tal sît bombardât si fasevin drons",
+   "curt": "«Par difese», al dîs un responsabil cuban. Daûr dal Wall Street Journal i Stâts Unîts si prontin par altris pussibii atacs.",
+   "test": [
+    "Cuba e à ametût che tal implant dal puart de Avane, bombardât lunis ai 28 di Dicembar dai Stâts Unîts, si fasevin drons, ma «par difese». Lu à dit ai gjornaliscj, intune visite al sît, Lazaro Hernandez Gomez, diretôr de imprese militâr Granma: daûr di lui a jerin tra 20 e 30 drons aeris, ancjemò in lavorazion, e une cincuantine di drons navâi.",
+    "Il Wall Street Journal, che al cite funzionaris american, al scrîf che i Stâts Unîts a stan sistemant i mieçs par une pussibile seconde ondade di atacs. Donald Trump però nol à ancjemò decidût, e al vorès lassâ spazi ae diplomazie. Daûr di une font dal gjornâl il secretari di Stât Marco Rubio al à fevelât un moment cuntun nevôt di Raúl Castro, ma cence rivâ a nuie di concret.",
+    "Tal messaç pal an gnûf Raúl Castro al à dit che Cuba e superarà ogni ostacul, cence fevelâ in mût diret dal atac. I servizis consolârs de ambassade americane a tornin lunis ai 4 di Zenâr."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "CUB"
+    ],
+    "n": "Cuba",
+    "l": [
+     [
+      "La Avane",
+      23.13,
+      -82.38
+     ]
+    ]
+   },
+   "fonts": [
+    {
+     "n": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2027/01/02/cuba-attacco-usa-news-diretta"
+    },
+    {
+     "n": "AGI",
+     "u": "https://www.agi.it/estero/news/2027-01-01/cuba-sito-colpito-usa-droni-40772904/"
+    },
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_676de1b7-9539-44a8-a1ef-f31365d84918.html"
+    },
+    {
+     "n": "Diario del Web",
+     "u": "https://diariodelweb.it/esteri/usa/crisi-usa-cuba-in-diretta-gli-aggiornamenti-del-2-gennaio-2027"
+    }
+   ]
+  },
+  {
+   "id": "ucraine",
+   "sez": "mont",
+   "titul": "Ucraine: finide la tregue, a Kiev a tornin lis sirenis",
+   "curt": "Lis dôs bandis si acusin di miârs di violazions. Une altre tregue e je previodude dai 6 ai 8 di Zenâr.",
+   "test": [
+    "La tregue di fin dal an tra Russie e Ucraine e je finide vinars di sere, e nissun slungjament nol è stât confermât. Subit dopo, e scrîf la Adnkronos, a Kiev a son tornadis a sunâ lis sirenis cuintri dai missii.",
+    "Daûr di ce che e dîs Kiev, in chescj dîs i atacs rus a àn copât almancul sîs personis e a àn ferît altris 15. Kiev e fevele di plui di 5.000 violazions, Mosche di cirche 4.000: a son numars des dôs bandis, no verificâts in mût indipendent.",
+    "Une altre tregue e je previodude pal Nadâl ortodòs, dai 6 ai 8 di Zenâr. Il Cremlin al ponte a un gnûf zîr di tratativis a Abu Dhabi dentri di Zenâr. I inviâts american Steve Witkoff e Jared Kushner no àn ancjemò fat progrès impuartants."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "UKR"
+    ],
+    "n": "Ucraine",
+    "l": [
+     [
+      "Kiev",
+      50.45,
+      30.52
+     ]
+    ]
+   },
+   "fonts": [
+    {
+     "n": "Il Quotidiano del Sud / Adnkronos",
+     "u": "https://www.quotidianodelsud.it/2027/01/02/ucraina-russia-tregua-finita-sirene-anti-missile-suonano-a-kiev"
+    },
+    {
+     "n": "Diario del Web",
+     "u": "https://diariodelweb.it/esteri/russia/guerra-ucraina-russia-diretta-2-gennaio-2027"
+    },
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/kiev-6-morti-e-15-feriti-in-violazioni-della-tregua-da-parte-dei-russi_2ac626a8-677d-4ae0-937b-9a4b02d71a33.html"
+    }
+   ]
+  },
+  {
+   "id": "pensions",
+   "sez": "italie",
+   "titul": "Pensions, tassis e maris che a lavorin: ce che al cambie tal 2027",
+   "curt": "Pensions sù dal 3,2%, mancul tassis sore dai 50 mil euros, 100 euros in mês pes maris.",
+   "test": [
+    "Di Zenâr lis pensions a cressin in mût provisori dal 3,2%, mancul par chês plui altis. Une pension di 1.000 euros, prime des tassis, e va a 1.032. Par lâ in pension di vecjaie a coventin cumò 67 agns e un mês, cun almancul 20 agns di contribûts.",
+    "Cu la leç di belanç la tasse Irpef dal 33% e rive fin a 55 mil euros di redit; prime, sore dai 50 mil euros, si paiave il 43%. Il sparagn al rive al massim a 500 euros ad an.",
+    "Il bonus pes maris che a lavorin al passe di 60 a 100 euros in mês. Cun doi fîs al vâl fin ai dîs agns dal secont, cuntun redit di lavôr fin a 40 mil euros; cun trê o plui, fin ai 18 agns dal plui piçul. Si scuen domandâlu al Inps."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "+3,2%",
+    "x": "l'aument provisori des pensions di Zenâr dal 2027"
+   },
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/friuli-venezia-giulia/pensioni-bollette-bonus-primo-gennaio-friulani-novita-2027-1-gennaio-2027/"
+    }
+   ]
+  },
+  {
+   "id": "saldis",
+   "sez": "economie",
+   "titul": "Saldis: in Friûl-Vignesie Julie si tache martars ai 5 di Zenâr",
+   "curt": "Une associazion di consumadôrs e calcole une spese di 110 euros par persone.",
+   "test": [
+    "Te Val di Aoste i saldis a tachin vuê; in Friûl-Vignesie Julie, come in cuasi dute la Italie, martars ai 5 di Zenâr, e a van indenant fin ai 31 di Març. Daûr di une indagjin dal Movimento Difesa del Cittadino dal Friûl-Vignesie Julie la spese medie e sarà di 110 euros par persone, e cirche une famee su cuatri e larà a comprâ tai saldis.",
+    "La associazion e consee di cjalâ il presit di paiâ e no dome la percentuâl dal scont, di stâ atents cuant che il scont al passe il 30-40%, e di tignî cont dal scontrin. Su la etichete a àn di jessi il presit di prime, il scont e il presit finâl. Il presit di prime al è il plui bas dai ultins 30 dîs. Se il prodot al à un difiet, e vâl la garanzie di leç di doi agns."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "110 €",
+    "x": "la spese medie par persone previodude pai saldis"
+   },
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/friuli-venezia-giulia/saldi-invernali-friuli-quanto-spenderanno-famiglie-come-evitare-fregature-1-gennaio-2027/"
+    },
+    {
+     "n": "Confcommercio",
+     "u": "https://www.confcommercio.it/notizie/saldi-invernali-regole-e-calendario"
+    },
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/31/saldi-al-via-il-2-gennaio-giro-daffari-di-6-miliardi_b46b2fd2-0e20-499e-91f7-fc1d17124e3d.html"
+    }
+   ]
+  },
+  {
+   "id": "dazis",
+   "sez": "economie",
+   "titul": "Dazis: i Stâts Unîts a vuelin lâ al 35% su lis machinis dal Canadà",
+   "curt": "Il prin ministri canadês Mark Carney al dîs che no àn nissune justificazion.",
+   "test": [
+    "I Stâts Unîts a àn anunziât che a vuelin alçâ al 35% i dazis su lis machinis e sui components impuartants che a rivin dal Canadà. Prime al jere previodût il 25%. La date no je ancjemò fissade: la misure e à di jentrâ in vore une setemane dopo de publicazion te Gazete uficiâl american.",
+    "Il prin ministri canadês Mark Carney al à rispuindût suntun lunc messaç su X: daûr di lui la misure no à nissune justificazion e e va cuintri dal acuardi di cumierç tra Canadà, Stâts Unîts e Messic. Se i dazis a jentrassin in vore, al dîs, a fasaressin dam a dut il setôr, che al da lavôr a 125 mil personis in Canadà, a 800 mil in Messic e a un milion tai Stâts Unîts."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "CAN",
+     "USA"
+    ],
+    "l": [
+     [
+      "Ottawa",
+      45.42,
+      -75.7
+     ]
+    ],
+    "z": 45
+   },
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html"
+    },
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/31/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada_1a832072-c8d2-4ca2-a724-3f67de13de0e.html"
+    },
+    {
+     "n": "FIRSTonline",
+     "u": "https://www.firstonline.info/dazi-trump-alza-al-35-le-tariffe-su-auto-e-componenti-canadesi-carney-aumento-ingiustificato-e-la-cina-minaccia-ritorsioni-al-bando-auto/"
+    }
+   ]
+  },
+  {
+   "id": "petris",
+   "sez": "scuele",
+   "titul": "Universitât di Udin: premi a Gianluca Petris pai studis sui cromosomis",
+   "curt": "Al lavore a une tecnologjie par trasferî e sostituî cromosomis intîrs tes celulis umanis.",
+   "test": [
+    "Gianluca Petris, professôr di biochimiche ae Universitât di Udin, al à vût il premi dedicât a Guido Tarone, studiôs des celulis. Jal à dât la Associazion taliane di biologjie e gjenetiche gjenerâl e molecolâr, te categorie sot dai 45 agns. La comission e à cjalât i siei risultâts te ricercje e te didatiche, i finanziaments e lis publicazions.",
+    "Petris al dirêç il laboratori di inzegnerie gjenomiche e biotecnologjiis dal Dipartiment di Medisine. Al studie cemût trasferî, cambiâ e sostituî cromosomis intîrs tes celulis umanis: un doman al podarès judâ a curâ lis malatiis gjenetichis. Il progjet al à vût 1,27 milions di euros dal Ministeri de Universitât e de Ricercje. Prime di tornâ a Udin al à lavorât tal Ream Unît, ancje a Cambridge."
+   ],
+   "lucs": [],
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/udine/ricerca-genetica-universita-udine-gianluca-petris/"
+    }
+   ],
+   "img": {
+    "t": "numar",
+    "v": "1,27 M€",
+    "x": "dal Ministeri pal progjet sui cromosomis"
+   }
+  },
+  {
+   "id": "timp",
+   "sez": "ambient",
+   "titul": "Il timp: ploie e buere, usgnot la nêf e podarès calâ a 400 metris",
+   "curt": "Nol è di escludi che al neveedi ancje sul Cjars. La evoluzion però e je une vore incierte.",
+   "test": [
+    "Daûr des previsions de Osmer Arpa vuê di buinore la ploie e cale par un pôc, po e torne: di debile a moderade a soreli a mont, plui insistente a jevât, cun cuantitâts ancje une vore grandis. La cuote de nêf vie pal dì e sarà su par jù a mil metris, 1.400 su lis Prealps; di sere e podarès calâ a 400-600 metris.",
+    "Su la cueste al sofle un aiar di buere fuart, e la nêf no je di escludi sul Cjars. In plane la minime e sarà tra 3 e 7 grâts, la massime tra 8 e 11. La evoluzion però e je une vore incierte: prime di metisi in viaç al è miôr cjalâ lis ultimis previsions."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "400 m",
+    "x": "di cuote: fin li e podarès calâ la nêf usgnot"
+   },
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/meteo-friuli-venezia-giulia/previsioni-meteo-friuli-pioggia-possibili-nevicate-bassa-quota-2-gennaio-2027/"
+    }
+   ]
+  },
+  {
+   "id": "pan-e-vin",
+   "sez": "culture",
+   "titul": "Epifanie: a Gjalarian il Pan e Vin si vierç cu la pive furlane",
+   "curt": "Miercus ai 6 di Zenâr il grant fûc te frazion di Listize; a Tarcint il Pignarûl Grant.",
+   "test": [
+    "Miercus ai 6 di Zenâr aes 17 e mieze i sunadôrs di pive furlans a vierzaran il Pan e Vin di Gjalarian, frazion di Listize. Si tache te place denant de glesie di San Martin; po la int si sposte tal parc dongje de gleseute di San Zuan, dulà che al è prontât il fûc. Lu inmanee la Pro Loco.",
+    "Cuant che il fogaron al è impiât si cjale di ce bande che a van il fum e lis faliscjis: daûr de tradizion di li si capìs cemût che a laran i racolts e l'an de comunitât.",
+    "Simpri ai 6 di Zenâr a Tarcint si va sù sul cuel di Coia, dulà che si impie il Pignarûl Grant e il Vecjo Venerando al da lis sôs previsions. Doman di buinore e je la cjaminade «A tôr par i Pignarûi»."
+   ],
+   "lucs": [
+    "Listize",
+    "Tarcint"
+   ],
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/lestizza/galleriano-falo-pan-e-vin-note-zampognari-friulani-1-gennaio-2027/"
+    },
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/friuli/dai-krampus-ai-concerti-sul-mare-primo-weekend-2027-friuli-1-gennaio-2027/"
+    }
+   ]
+  },
+  {
+   "id": "glac-1979",
+   "sez": "storie",
+   "an": "1979",
+   "titul": "Zenâr dal 1979: il glaç al rive tes barachis dai taramotâts",
+   "curt": "Une ondade di frêt in Europe e in Italie: in Friûl tantis barachis no si podeve plui doprâlis.",
+   "test": [
+    "Ai 2 di Zenâr dal 1979 une ondade di frêt une vore fuarte e colpì la Europe e la Italie. In Friûl, a passe doi agns e mieç dal taramot dai 6 di Mai dal 1976, tantis barachis dulà che a vivevin i taramotâts a forin ruvinadis, e no si podeve plui stâ dentri. Lu ricuarde il lunari di UdineToday.",
+    "Te stesse ondade, a Claviere, in Piemont, la temperadure e rivà a 26 grâts sot dal zero."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "mape",
+    "p": [
+     "ITA"
+    ],
+    "l": [
+     [
+      "Friûl",
+      46.1,
+      13.1
+     ],
+     [
+      "Claviere",
+      44.94,
+      6.75
+     ]
+    ],
+    "z": 10
+   },
+   "fonts": [
+    {
+     "n": "UdineToday",
+     "u": "https://www.udinetoday.it/attualita/almanacco-fvg-2-gennaio-2022.html"
+    }
+   ]
+  },
+  {
+   "id": "udinese",
+   "sez": "sport",
+   "titul": "Udinese: doman aes 15 la Atalanta, Zanetti al domande ponts",
+   "curt": "Daûr dal alenadôr la scuadre e je te condizion miôr di cuant che al è rivât lui.",
+   "test": [
+    "Doman, domenie ai 3 di Zenâr, aes 15 tal stadi di Udin la Udinese e zuie la prime partide dal 2027, cuintri de Atalanta di Maurizio Sarri. Denant dai gjornaliscj l'alenadôr Paolo Zanetti al à dit che la scuadre e à un bisugne disperât di ponts, ma che e je te condizion miôr di cuant che al è rivât lui. Il probleme plui grant al reste la mancjance di continuitât.",
+    "L'atacant Gueye al è in cressite, ma al è stât fûr a lunc: al è di viodi trop che al podarà zuiâ. Zanoli al sta miorant, ma nol è ancjemò pront par partî tai prins undis. Prime di cheste zornade la Udinese e je tierçultime, cun 12 ponts in 16 partidis."
+   ],
+   "lucs": [
+    "Udin"
+   ],
+   "fonts": [
+    {
+     "n": "Trivenetogoal",
+     "u": "https://www.trivenetogoal.it/2027/01/01/udinese-atalanta-zanetti-abbiamo-bisogno-disperato-di-punti-oggi-siamo-nella-condizione-migliore-da-quando-sono-qui/271850"
+    },
+    {
+     "n": "Tutto Udinese",
+     "u": "https://www.tuttoudinese.it/primo-piano/udinese-atalanta-zanetti-conferenza-stampa-187474"
+    },
+    {
+     "n": "Il Friuli",
+     "u": "https://www.ilfriuli.it/cronaca/udinese-2026-40-punti-e-una-salvezza-tutta-da-conquistare/"
+    }
+   ]
+  },
+  {
+   "id": "ciclocross",
+   "sez": "sport",
+   "titul": "Ciclocross: Casasola no cor a Baal, al vinç ancjemò van der Poel",
+   "curt": "Pal olandês e je la vitorie numar 28 une daûr di chê altre.",
+   "test": [
+    "Sara Casasola di Maian no à cjapât part vinars ae gare di Baal, in Belgjiche, par vie de fiere. Tra lis feminis e à vinçût la olandese Brand. Casasola e reste da cjâf de classifiche de Cope dal mont: ai 29 di Dicembar, dopo de prove di Besançon, e veve 53 ponts plui di Brand. ANSA e scrîf che ancje chê di Baal e jere une prove di Cope dal mont; OA Sport e Bicisport le metin invezit tal X2O Trofee.",
+    "Tra i oms al à dominât un altri viaç l'olandês Mathieu van der Poel, une vore denant di ducj: par lui e je la vitorie numar 28 une daûr di chê altre."
+   ],
+   "lucs": [],
+   "img": {
+    "t": "numar",
+    "v": "28",
+    "x": "vitoriis une daûr di chê altre par van der Poel"
+   },
+   "fonts": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/sport/ciclismo/2027/01/01/ciclocross-van-der-poel-imbattibile-28o-successo-di-fila-in-coppa-del_e285441e-5f23-41dc-9a41-d2eabacda4f1.html"
+    },
+    {
+     "n": "OA Sport",
+     "u": "https://www.oasport.it/2027/01/ciclocross-mathieu-van-der-poel-centra-la-28ma-vittoria-consecutiva-a-baal/"
+    },
+    {
+     "n": "Bicisport",
+     "u": "https://www.quibicisport.it/2027/01/01/ciclocross-x2o-trofee-van-der-poel-domina-a-baal-quinto-van-aert-tra-le-donne-vince-brand/"
+    }
+   ]
+  },
+  {
+   "id": "fin-setemane",
+   "sez": "spetacul",
+   "titul": "Krampus, cjançons e coros: ce fâ usgnot e doman in Friûl",
+   "curt": "A Buie la sfilade dai Krampus, a Codroip il concert dal an gnûf, a Vençon lis lûs sul Domo.",
+   "test": [
+    "Usgnot aes 18 a Buie e je la sfilade dai Krampus cul grup Flagellum di Fusine, e il finâl al è in Place dal Marcjât. A Lignan, vuê aes 16 e mieze, lis cjançons di Battisti cun Gianni Donzelli e Phil Palmer. A Vençon, des 18 indenant, su la façade dal Domo si viodin lis imagjins di «Le Pietre Ricordano».",
+    "Doman aes 16 e mieze tal teatri Benois De Cecco di Codroip al cjante il coro Freevoices. Aes 18 te glesie di Bottenicco, tal Comun di Muimans, al è il concert «Lusive la Lune» di Trivàl, cun Alvise Nodale, Luca Boschetti e Veronica Urban. Cu la ploie previodude al è miôr controlâ prime i programs."
+   ],
+   "lucs": [
+    "Buie",
+    "Lignan",
+    "Vençon",
+    "Codroip",
+    "Muimans"
+   ],
+   "fonts": [
+    {
+     "n": "Friuli Oggi",
+     "u": "https://www.friulioggi.it/friuli/dai-krampus-ai-concerti-sul-mare-primo-weekend-2027-friuli-1-gennaio-2027/"
+    }
+   ]
+  }
+ ]
+}
