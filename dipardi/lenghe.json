@@ -15,5 +15,10 @@
 {"r":"\\bvê rivât\\b|\\b(à|àn) rivât\\b","j":"jessi rivât/rivade a (mai «vê rivât alc»)","l":"avîs"},
 {"r":"\\bcjatâ(t|ts)\\b|\\bcjatad(e|is)\\b","j":"se al è «ritrovato»: tornât a cjatâ / tornade a cjatâ","l":"avîs"},
 {"r":"\\bvuê di sere\\b","j":"usgnot","l":"sbaliât"},
-{"r":"\\bsacile\\b","j":"Sacîl","l":"sbaliât"}
+{"r":"\\bsacile\\b","j":"Sacîl","l":"sbaliât"},
+{"r":"\\bprontin\\b","j":"si preparin","l":"sbaliât"},
+{"r":"\\bpront(â|ât|âts|ade|adis)\\b","j":"preparâ, preparât","l":"avîs"},
+{"r":"\\btregu(e|is)\\b","j":"padin, masculin: il padin al è finît","l":"sbaliât"},
+{"r":"\\bsaldis?\\b","j":"licuidazions, feminin: lis licuidazions a tachin","l":"sbaliât"},
+{"r":"\\bepifani(e|is|a)\\b","j":"Pifanie","l":"sbaliât"}
 ]

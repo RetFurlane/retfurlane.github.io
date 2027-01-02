@@ -18,3 +18,7 @@ Correzions di Gabriele Violino. Di lei prime di scrivi. Lis stessis regulis, par
 - ritrovato: tornât a cjatâ, tornade a cjatâ
 - stasera, questa sera: usgnot (mai «vuê di sere»)
 - Sacile: Sacîl
+- prepararsi: preparâsi. «I Stâts Unîts si preparin» (mai «si prontin»)
+- tregua: padin, masculin. «Al è finît il padin» (mai «tregue»)
+- saldi (dai negozis): licuidazions, feminin. «Lis licuidazions a tachin vuê» (mai «saldis»)
+- Epifania: Pifanie
